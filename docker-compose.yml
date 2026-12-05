@@ -6,7 +6,10 @@ services:
     build: .
     container_name: dosync-hub
     ports:
-      - "47200:47200"
+      # Only this computer: the demo token below is public (it is in this file).
+      # To reach the hub from other devices, publish "47200:47200" AND set your
+      # own DOSYNC_TOKEN (and DOSYNC_OPERATOR_TOKEN) instead of the demo token.
+      - "127.0.0.1:47200:47200"
     volumes:
       - dosync-data:/data
     environment:

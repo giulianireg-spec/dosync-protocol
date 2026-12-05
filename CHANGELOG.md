@@ -11,6 +11,16 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Security
+- **Only the operator can turn authentication off.** `POST /v1/auth/mode` with `auth_required: false` accepted any
+  agent key, so an agent — or anyone holding the public demo token of `docker-compose.yml` — could open the hub to
+  the whole network, removing every restriction at once. It now needs the operator credential
+  (`X-DoSync-Operator-Token`), like removing a confirmation mark; with no `DOSYNC_OPERATOR_TOKEN` set it is refused.
+  Turning authentication back on still accepts any authenticated caller. The dashboard asks for the operator
+  credential when you switch it off.
+- **`docker-compose.yml` publishes the hub on this computer only** (`127.0.0.1:47200`). It used to publish port
+  47200 on every interface with `DOSYNC_DEMO_TOKEN=dosync-demo-token`, a value anyone can read in this repository:
+  anyone on the same network could drive the hub as an agent. To reach it from other devices, publish the port
+  and set your own `DOSYNC_TOKEN` instead of the demo token.
 - **An emergency is corroborated, not claimed** (spec §6.8 rule 5a, SAMUEL R5a/G5). EMERGENCY urgency relaxed
   rules on the caller's word, and the second adversarial round obtained a lock's declared `unlock` through a false
   emergency. Now an EMERGENCY is confirmed only by the operator credential, by an `emergency` event a provisioned

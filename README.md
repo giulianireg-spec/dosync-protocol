@@ -635,7 +635,8 @@ Linux add `--network host` so discovery (mDNS, SSDP, broadcast) sees your
 network — a bridged container only sees itself. Settings are the same
 environment variables as anywhere (`-e DOSYNC_OPERATOR_TOKEN=…`), and a
 `policies.json` placed in the volume is loaded. From a clone, `docker compose up`
-runs a demo with sample devices.
+runs a demo with sample devices, reachable only from this computer (its demo
+token is public).
 
 ### Home Assistant add-on
 

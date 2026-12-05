@@ -2925,7 +2925,9 @@ def auth_mode(auth: str = Depends(require_auth)):
 
 
 @app.post("/v1/auth/mode", tags=["Security"])
-def set_auth_mode(req: dict, auth: str = Depends(require_auth)):
+def set_auth_mode(req: dict, auth: str = Depends(require_auth),
+                  x_operator_token: str | None = Header(default=None),
+                  x_dosync_operator_token: str | None = Header(default=None)):
     """Turn the token requirement on or off, without editing a unit file.
 
     Requiring a shell for this put a wall in front of exactly the person least
@@ -2947,6 +2949,17 @@ def set_auth_mode(req: dict, auth: str = Depends(require_auth)):
             status_code=409,
             detail="DOSYNC_AUTH is set in this hub's environment and takes precedence. "
                    "Remove it from the service configuration to manage the mode here.")
+
+    # Turning it OFF removes every restriction at once, so it is the operator's,
+    # like removing a confirmation mark: an agent key (or a leaked demo token)
+    # must not be able to open the hub to the whole network. Turning it ON stays
+    # with any authenticated caller — adding a restriction is always welcome.
+    if not desired and not any(_operator_credential_ok(t) for t in (x_operator_token, x_dosync_operator_token) if t):
+        raise HTTPException(
+            status_code=403,
+            detail="operator_credential_required: turning authentication off opens the hub "
+                   "to anyone on the network, so it is the operator's. Send "
+                   "X-DoSync-Operator-Token. If the hub has no DOSYNC_OPERATOR_TOKEN, set one first.")
 
     if not desired and not req.get("confirm"):
         raise HTTPException(

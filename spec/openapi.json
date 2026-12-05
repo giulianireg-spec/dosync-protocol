@@ -1914,6 +1914,11 @@
         "summary": "Auth Mode",
         "description": "Whether a token is required, and which source decided that.",
         "operationId": "auth_mode_v1_auth_mode_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
         "responses": {
           "200": {
             "description": "Successful Response",
@@ -1923,12 +1928,7 @@
               }
             }
           }
-        },
-        "security": [
-          {
-            "HTTPBearer": []
-          }
-        ]
+        }
       },
       "post": {
         "tags": [
@@ -1937,17 +1937,56 @@
         "summary": "Set Auth Mode",
         "description": "Turn the token requirement on or off, without editing a unit file.\n\nRequiring a shell for this put a wall in front of exactly the person least\nable to climb it: someone running DoSync at home, behind a router, for whom\na token protects against nobody already inside the house. That is a\nlegitimate configuration and it should not need systemd.\n\nTurning it OFF is a security-relevant act, so it is treated as one: the\ncaller must be authenticated (when auth is on), must confirm explicitly, and\nthe change lands in the tamper-evident chain. An operator who later asks\n\"when did this hub become open, and who did it\" gets an answer.",
         "operationId": "set_auth_mode_v1_auth_mode_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "x-operator-token",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Operator-Token"
+            }
+          },
+          {
+            "name": "x-dosync-operator-token",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Dosync-Operator-Token"
+            }
+          }
+        ],
         "requestBody": {
+          "required": true,
           "content": {
             "application/json": {
               "schema": {
-                "additionalProperties": true,
                 "type": "object",
+                "additionalProperties": true,
                 "title": "Req"
               }
             }
-          },
-          "required": true
+          }
         },
         "responses": {
           "200": {
@@ -1968,12 +2007,7 @@
               }
             }
           }
-        },
-        "security": [
-          {
-            "HTTPBearer": []
-          }
-        ]
+        }
       }
     },
     "/v1/auth/token": {

@@ -791,7 +791,7 @@ async function openAccess() {
                    "the network will be able to control your devices. Reasonable on " +
                    "a home network behind a router; not for a hub reachable from " +
                    "outside it.\n\nThis is recorded in the audit log.")) return;
-      await api('POST', '/v1/auth/mode', { auth_required: false, confirm: true });
+      await call('POST', '/v1/auth/mode', { auth_required: false, confirm: true }, true);
       alert("Authentication is off. Recorded in the audit log.");
     } else if (choice.trim().toLowerCase() === 'on') {
       await api('POST', '/v1/auth/mode', { auth_required: true });

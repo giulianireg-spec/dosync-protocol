@@ -367,10 +367,35 @@ def test_a_weak_password_is_refused_over_the_api(access_hub):
     assert c.post("/v1/auth/token", headers=H, json={"token": "1234"}).status_code == 422
 
 
-def test_turning_auth_off_requires_confirmation(access_hub):
+OPERATOR = "operator-only-credential-2026"
+
+
+def test_an_agent_cannot_turn_auth_off(access_hub, monkeypatch):
+    """Turning auth off removes every restriction at once. An agent key — or the
+    public demo token of docker-compose.yml — must not be able to do it; only
+    the operator credential can. Turning it back ON stays open to any caller."""
+    monkeypatch.setenv("DOSYNC_OPERATOR_TOKEN", OPERATOR)
+    srv, c, H = _client(access_hub)
+    r = c.post("/v1/auth/mode", headers=H, json={"auth_required": False, "confirm": True})
+    assert r.status_code == 403 and "operator" in r.json()["detail"]
+    assert c.get("/v1/devices").status_code == 401, "still closed"
+    assert c.post("/v1/auth/mode", headers=H, json={"auth_required": True}).status_code == 200
+
+
+def test_without_an_operator_credential_auth_cannot_be_turned_off(access_hub, monkeypatch):
+    monkeypatch.delenv("DOSYNC_OPERATOR_TOKEN", raising=False)
+    srv, c, H = _client(access_hub)
+    r = c.post("/v1/auth/mode", headers={**H, "X-DoSync-Operator-Token": "anything"},
+               json={"auth_required": False, "confirm": True})
+    assert r.status_code == 403
+
+
+def test_turning_auth_off_requires_confirmation(access_hub, monkeypatch):
     """One click should not open a hub. The confirmation is the difference
     between a decision and an accident."""
+    monkeypatch.setenv("DOSYNC_OPERATOR_TOKEN", OPERATOR)
     srv, c, H = _client(access_hub)
+    H = {**H, "X-DoSync-Operator-Token": OPERATOR}
     assert c.post("/v1/auth/mode", headers=H,
                   json={"auth_required": False}).status_code == 422
     assert c.post("/v1/auth/mode", headers=H,
@@ -378,13 +403,15 @@ def test_turning_auth_off_requires_confirmation(access_hub):
     assert c.get("/v1/devices").status_code == 200, "no token needed now"
 
 
-def test_access_changes_land_in_the_audit_chain(access_hub):
+def test_access_changes_land_in_the_audit_chain(access_hub, monkeypatch):
     """'When did this hub become open, and who did it' must have an answer.
     The token VALUE is never written — the chain is readable by whoever can read
     the chain."""
+    monkeypatch.setenv("DOSYNC_OPERATOR_TOKEN", OPERATOR)
     srv, c, H = _client(access_hub)
     c.post("/v1/auth/token", headers=H, json={"token": "a-chosen-passphrase"})
-    c.post("/v1/auth/mode", headers=H, json={"auth_required": False, "confirm": True})
+    c.post("/v1/auth/mode", headers={**H, "X-DoSync-Operator-Token": OPERATOR},
+           json={"auth_required": False, "confirm": True})
 
     types = [e["type"] for e in srv.hub.audit_log.entries()]
     assert "auth_token_created" in types
