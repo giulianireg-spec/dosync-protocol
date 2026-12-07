@@ -1162,6 +1162,11 @@ class VersionHeaderMiddleware(BaseHTTPMiddleware):
 
 app.add_middleware(VersionHeaderMiddleware)
 
+# DNS rebinding: a request must name this machine in its Host header (dosync/hostcheck.py).
+# Added last, so it runs first.
+from dosync.hostcheck import HostCheckMiddleware
+app.add_middleware(HostCheckMiddleware)
+
 
 # ── Endpoints ─────────────────────────────────────────────────────────────────
 

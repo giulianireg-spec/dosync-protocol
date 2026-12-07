@@ -11,6 +11,13 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Security
+- **The hub refuses requests that don't name this machine** (DNS rebinding). Publishing on `127.0.0.1` stops other
+  computers, not a web page open on this one: the page can point a name it controls at `127.0.0.1` and reach the
+  hub through the browser, and with the public demo token fire intents as an agent. Every HTTP request and
+  WebSocket handshake must now carry a `Host` of `localhost`, a loopback address, one of the machine's own
+  addresses or its host name; anything else gets `400`. `DOSYNC_ALLOWED_HOSTS` adds names (comma-separated) — a
+  container sees its own addresses, so a hub published on the network from Docker needs the address phones use —
+  and `*` turns the check off. `docker-compose.yml` allows `dosync-hub`, the name the seed uses.
 - **Only the operator can turn authentication off.** `POST /v1/auth/mode` with `auth_required: false` accepted any
   agent key, so an agent — or anyone holding the public demo token of `docker-compose.yml` — could open the hub to
   the whole network, removing every restriction at once. It now needs the operator credential

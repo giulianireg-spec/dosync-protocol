@@ -35,6 +35,10 @@ os.environ.setdefault("DOSYNC_DB", ":memory:")
 # require_auth reads the setting per request.
 os.environ.setdefault("DOSYNC_AUTH", "false")
 
+# Starlette's TestClient sends "Host: testserver". The Host check (dosync/hostcheck.py)
+# reads this per request, so test_host_check.py can still exercise the real rule.
+os.environ.setdefault("DOSYNC_ALLOWED_HOSTS", "testserver")
+
 
 # ── Automatic test taxonomy (parada técnica 2026-07-21, Morales) ─────────────
 # Rather than tag 54 test files by hand (and let the tags rot), classify each

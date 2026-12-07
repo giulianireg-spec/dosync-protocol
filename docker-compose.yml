@@ -20,6 +20,10 @@ services:
       - DOSYNC_DB=/data/dosync.db
       # Demo token — change before any non-local deployment
       - DOSYNC_DEMO_TOKEN=dosync-demo-token
+      # Names the hub answers to besides localhost (DNS-rebinding check): the seed
+      # below reaches it as "dosync-hub". If you publish it on the network, add the
+      # address phones use, e.g. "dosync-hub,192.168.1.20".
+      - DOSYNC_ALLOWED_HOSTS=dosync-hub
     healthcheck:
       test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:47200/.well-known/wot')"]
       interval: 5s

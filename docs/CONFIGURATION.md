@@ -101,6 +101,7 @@ settings exist for deployments whose needs differ from that, not as a checklist.
 
 | Setting | Default |
 |---|---|
+| `DOSYNC_ALLOWED_HOSTS` | _unset_ |
 | `DOSYNC_CONTAINER_DATA` | `/data` |
 | `DOSYNC_HA_IMPORT_INTERVAL` | `900` |
 | `DOSYNC_HA_LOCATION_TAGS` | _unset_ |
