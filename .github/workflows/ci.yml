@@ -631,19 +631,20 @@ jobs:
           export PIPX_HOME="$RUNNER_TEMP/pipx-home" PIPX_BIN_DIR="$RUNNER_TEMP/pipx-bin"
           echo "PIPX_HOME=$PIPX_HOME" >> "$GITHUB_ENV"
           echo "PIPX_BIN_DIR=$PIPX_BIN_DIR" >> "$GITHUB_ENV"
-          # pipx also refuses an interpreter if another account can write a
-          # directory on the way to it: the runners' /opt (Ubuntu) and
-          # /Library/Frameworks/Python.framework/Versions (macOS) are writable
-          # by group or others. These machines are thrown away after the job,
-          # so their write bit comes off rather than pipx's check.
+          python -m pip install pipx build
+          python -m build --wheel --outdir "$RUNNER_TEMP/dist"
+          # pipx also refuses an interpreter if another account can write it or a
+          # directory on the way to it: on the runners the interpreter, /opt
+          # (Ubuntu) and /Library/Frameworks/Python.framework/Versions (macOS)
+          # are writable by group or others. These machines are thrown away
+          # after the job, so their write bit comes off rather than pipx's
+          # check. After pip has installed pipx there, not before.
           if [ "$RUNNER_OS" != "Windows" ]; then
             for p in "$(command -v python)" "$(python -c 'import os,sys; print(os.path.realpath(sys.executable))')"; do
-              d=$(dirname "$p")
+              d="$p"
               while [ "$d" != "/" ]; do sudo chmod go-w "$d"; d=$(dirname "$d"); done
             done
           fi
-          python -m pip install pipx build
-          python -m build --wheel --outdir "$RUNNER_TEMP/dist"
           WHEEL=$(ls "$RUNNER_TEMP"/dist/*.whl)
           python -m pipx install "$WHEEL"
           python -m pipx inject dosync "mcp>=1.27.0,<2.0"
