@@ -624,6 +624,13 @@ jobs:
           python-version: "3.12"
       - name: Install as the README says
         run: |
+          # The runners ship a pipx whose home (/opt/pipx) other accounts can
+          # write, and pipx now refuses it: a private home and bin for this job,
+          # as https://pipx.pypa.io/latest/how-to/troubleshoot.html#pipx-on-ci says.
+          # A person's own machine has neither problem nor these variables.
+          export PIPX_HOME="$RUNNER_TEMP/pipx-home" PIPX_BIN_DIR="$RUNNER_TEMP/pipx-bin"
+          echo "PIPX_HOME=$PIPX_HOME" >> "$GITHUB_ENV"
+          echo "PIPX_BIN_DIR=$PIPX_BIN_DIR" >> "$GITHUB_ENV"
           python -m pip install pipx build
           python -m build --wheel --outdir "$RUNNER_TEMP/dist"
           WHEEL=$(ls "$RUNNER_TEMP"/dist/*.whl)
