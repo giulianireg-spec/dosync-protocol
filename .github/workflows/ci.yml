@@ -25,8 +25,13 @@ jobs:
     # whichever file imports `server` first decides for the whole run. Setting it
     # job-wide makes the invariant hold for every step, whether pytest (which also
     # has tests/conftest.py as a second guard) or a file run as a script.
+    #
+    # Same for the Host check (dosync/hostcheck.py): Starlette's TestClient sends
+    # "Host: testserver", which the hub refuses. tests/conftest.py allows it under
+    # pytest, but files run as scripts never load conftest.
     env:
       DOSYNC_DB: ":memory:"
+      DOSYNC_ALLOWED_HOSTS: "testserver"
 
     strategy:
       # Every version the package declares. It declared 3.10-3.12 while CI ran
