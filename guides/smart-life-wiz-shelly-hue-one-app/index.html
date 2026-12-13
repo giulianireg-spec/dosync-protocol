@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Life, WiZ, Shelly and Hue in one app, with no hub to buy · DoSync</title>
+<meta name="description" content="Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.">
+<link rel="canonical" href="https://dosync.dev/guides/smart-life-wiz-shelly-hue-one-app/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/smart-life-wiz-shelly-hue-one-app/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/smart-life-wiz-shelly-hue-una-app/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/smart-life-wiz-shelly-hue-one-app/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="Smart Life, WiZ, Shelly and Hue in one app, with no hub to buy · DoSync">
+<meta property="og:description" content="Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/smart-life-wiz-shelly-hue-one-app/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart Life, WiZ, Shelly and Hue in one app, with no hub to buy", "description": "Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-13", "mainEntityOfPage": "https://dosync.dev/guides/smart-life-wiz-shelly-hue-one-app/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocol</a>
+    <a href="/concepts" class="hide-sm">Concepts</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/smart-life-wiz-shelly-hue-una-app/" hreflang="es" aria-current="false">ES</a><a href="/guides/smart-life-wiz-shelly-hue-one-app/" hreflang="en" aria-current="true">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/">Guides</a> ›</p>
+<article>
+<p class="eyebrow">Guide · 5 min read</p>
+<h1>Smart Life, WiZ, Shelly and Hue in one app, with no hub to buy</h1>
+<p class="lead">Smart Life for the plugs, WiZ for the bulbs, Shelly behind the switch, Hue in the living room: four apps to turn off the lights before bed. DoSync puts them on one screen, and one sentence reaches all of them: <span class="say">turn off all the lights</span></p>
+
+<h2>Start here: search your Wi-Fi</h2>
+<p>Install DoSync and go to <em>Devices → Search everything on my WiFi</em>. Many devices show up on their own (WiZ, Shelly, TP-Link, Hue bridges, TVs, Chromecast, Sonos…). For the rest, below is how to add each brand.</p>
+
+<h2>Smart Life / Tuya</h2>
+<p>The most common brand in cheap smart devices, sold under hundreds of names. Tuya doesn't let apps read your devices without a key, so it takes four free steps on the Tuya website, once:</p>
+<ol class="steps">
+  <li>At <strong>platform.tuya.com</strong>, create an account (a separate one, not your Smart Life account).</li>
+  <li>Cloud → Development → <em>Create Cloud Project</em>, with "Smart Home" as industry and development method.</li>
+  <li>Inside the project: Devices → Link App Account, and scan the QR code with the Smart Life app.</li>
+  <li>Copy the Access ID and Access Secret into DoSync: <em>Settings → Accounts → Smart Life / Tuya</em>.</li>
+</ol>
+<p>The app walks you through it. After that, DoSync controls them over your Wi-Fi without the cloud when it can. If one device doesn't show up, add it by its ID (in Smart Life: the device → ✎ → Device information).</p>
+
+<h2>WiZ</h2>
+<p>The easiest: they appear when you search your Wi-Fi. No account needed.</p>
+
+<h2>Shelly</h2>
+<p>They also appear when you search your Wi-Fi. If one doesn't, add it by its IP (you'll find it in the Shelly app or your router).</p>
+
+<h2>Philips Hue</h2>
+<p>With the Hue bridge on your network, search your Wi-Fi; when the bridge shows up, press its round button and tap <em>Pair</em>.</p>
+
+<h2>Then: talk to all of them at once</h2>
+<ul>
+  <li>Rooms: put each device in its room, and <span class="say">turn off the living room</span> works whatever the brand.</li>
+  <li>Scenes: "night" turns off the Hue, the WiZ and the Smart Life plug together.</li>
+  <li>Routines: at 11 PM, or when you get home.</li>
+</ul>
+
+<h2>Honest note</h2>
+<p>WiZ is tested with real bulbs, and Smart Life / Tuya with testers' real devices. Shelly and Hue are tested against simulators of their official interfaces and marked "beta" in the app, so feedback from real owners is very welcome. The full list: <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">coverage by brand</a>.</p>
+</article>
+<aside class="cta">
+  <h2>Try DoSync, free</h2>
+  <p>A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-brands">Get it on Google Play</a><a class="btn" href="/app/">More about the app</a></div>
+</aside>
+<h2>More guides</h2>
+<ul class="list"><li><a href="/guides/old-phone-smart-home-hub/"><b>An old phone as your hub</b><span>Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.</span></a></li><li><a href="/guides/home-assistant-alternative-on-your-phone/"><b>A Home Assistant alternative, no server</b><span>Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.</span></a></li><li><a href="/guides/control-air-conditioner-from-phone/"><b>Your AC from your phone (infrared)</b><span>If your phone has an infrared emitter, it&#x27;s already a remote for your AC: 288 models from 111 brands, and you can say &quot;set the bedroom AC to 22&quot;.</span></a></li><li><a href="/guides/smart-home-local-ai-ollama/"><b>Your home with a local AI (Ollama)</b><span>&quot;I&#x27;m going to bed&quot;, &quot;I&#x27;m hot&quot;: free-form phrases understood by a model running on your own computer. Your commands never leave home.</span></a></li></ul>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/">DoSync App</a>
+      <a href="/guides/">Guides</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacy</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App is free; its source code is not public.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

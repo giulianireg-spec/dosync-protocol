@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Home Assistant alternative that runs on your phone · DoSync</title>
+<meta name="description" content="Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.">
+<link rel="canonical" href="https://dosync.dev/guides/home-assistant-alternative-on-your-phone/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/home-assistant-alternative-on-your-phone/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/alternativa-home-assistant-en-el-telefono/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/home-assistant-alternative-on-your-phone/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="A Home Assistant alternative that runs on your phone · DoSync">
+<meta property="og:description" content="Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/home-assistant-alternative-on-your-phone/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A Home Assistant alternative that runs on your phone", "description": "Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-13", "mainEntityOfPage": "https://dosync.dev/guides/home-assistant-alternative-on-your-phone/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocol</a>
+    <a href="/concepts" class="hide-sm">Concepts</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/alternativa-home-assistant-en-el-telefono/" hreflang="es" aria-current="false">ES</a><a href="/guides/home-assistant-alternative-on-your-phone/" hreflang="en" aria-current="true">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/">Guides</a> ›</p>
+<article>
+<p class="eyebrow">Guide · 5 min read</p>
+<h1>A Home Assistant alternative that runs on your phone</h1>
+<p class="lead">Home Assistant is one of the best things that happened to smart homes. It also asks for a server that's always on, updates, and an afternoon of YAML. If what you want is to control your lights, AC and plugs from one app, there's a simpler way: let your phone be the hub.</p>
+
+<h2>Two different approaches</h2>
+<div class="compare">
+  <div class="card"><h3>Home Assistant</h3><ul>
+    <li>A Raspberry Pi, mini PC or NAS always on</li>
+    <li>Thousands of integrations</li>
+    <li>Dashboards and automations as detailed as you want</li>
+    <li>You maintain it: updates, backups, breaking changes</li>
+  </ul></div>
+  <div class="card"><h3>DoSync</h3><ul>
+    <li>An Android app: the phone is the hub</li>
+    <li>Fewer integrations, the most common brands</li>
+    <li>You type or say what you want: "turn off everything except the kitchen"</li>
+    <li>Nothing to maintain; it updates from Google Play</li>
+  </ul></div>
+</div>
+
+<h2>When DoSync is enough</h2>
+<ul>
+  <li>Your devices are mostly Wi-Fi: Smart Life / Tuya, WiZ, TP-Link, Shelly, Philips Hue, Samsung, LG and Philips TVs, Chromecast, Sonos…</li>
+  <li>You have an air conditioner or TV with a remote and a phone with an infrared emitter (or a Broadlink).</li>
+  <li>You want scenes ("night") and routines ("at 11 PM", "when I get home") without writing code.</li>
+  <li>You'd rather not run a server at home.</li>
+</ul>
+
+<h2>When Home Assistant is the better choice</h2>
+<ul>
+  <li>You use Zigbee or Z-Wave sticks, or rare devices with community integrations.</li>
+  <li>You want dashboards, energy graphs and complex automations with many conditions.</li>
+  <li>You enjoy tinkering: that's half the fun of Home Assistant.</li>
+</ul>
+<p>They're not enemies either: DoSync can connect to your Home Assistant (Settings → Accounts) and control what's in it in plain words.</p>
+
+<h2>"But a phone leaves the house"</h2>
+<p>True: that's why DoSync has an optional hub. An old Android phone left at home, plugged in, runs the routines and answers from outside through an encrypted relay. No server to install: <a href="../old-phone-smart-home-hub/">turn an old phone into your hub</a>. If you do have a Raspberry Pi, the same hub installs there with one command.</p>
+
+<h2>Honest note</h2>
+<p>DoSync is younger and smaller than Home Assistant. What's tested with real devices and what only against simulators is listed openly: <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">coverage by brand</a>. There's a demo home in the app if you want to try it without any device.</p>
+</article>
+<aside class="cta">
+  <h2>Try DoSync, free</h2>
+  <p>A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-ha">Get it on Google Play</a><a class="btn" href="/app/">More about the app</a></div>
+</aside>
+<h2>More guides</h2>
+<ul class="list"><li><a href="/guides/old-phone-smart-home-hub/"><b>An old phone as your hub</b><span>Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.</span></a></li><li><a href="/guides/control-air-conditioner-from-phone/"><b>Your AC from your phone (infrared)</b><span>If your phone has an infrared emitter, it&#x27;s already a remote for your AC: 288 models from 111 brands, and you can say &quot;set the bedroom AC to 22&quot;.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-one-app/"><b>Smart Life, WiZ, Shelly and Hue in one app</b><span>Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.</span></a></li><li><a href="/guides/smart-home-local-ai-ollama/"><b>Your home with a local AI (Ollama)</b><span>&quot;I&#x27;m going to bed&quot;, &quot;I&#x27;m hot&quot;: free-form phrases understood by a model running on your own computer. Your commands never leave home.</span></a></li></ul>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/">DoSync App</a>
+      <a href="/guides/">Guides</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacy</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App is free; its source code is not public.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

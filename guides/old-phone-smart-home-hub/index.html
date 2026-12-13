@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turn an old Android phone into your smart home hub · DoSync</title>
+<meta name="description" content="Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.">
+<link rel="canonical" href="https://dosync.dev/guides/old-phone-smart-home-hub/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/old-phone-smart-home-hub/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/telefono-viejo-hub-domotica/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/old-phone-smart-home-hub/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="Turn an old Android phone into your smart home hub · DoSync">
+<meta property="og:description" content="Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/old-phone-smart-home-hub/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Turn an old Android phone into your smart home hub", "description": "Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-13", "mainEntityOfPage": "https://dosync.dev/guides/old-phone-smart-home-hub/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocol</a>
+    <a href="/concepts" class="hide-sm">Concepts</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/telefono-viejo-hub-domotica/" hreflang="es" aria-current="false">ES</a><a href="/guides/old-phone-smart-home-hub/" hreflang="en" aria-current="true">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/">Guides</a> ›</p>
+<article>
+<p class="eyebrow">Guide · 6 min read</p>
+<h1>Turn an old Android phone into your smart home hub</h1>
+<p class="lead">That phone in the drawer has Wi-Fi, Bluetooth, often an infrared emitter and its own battery. Plugged in at home, it can run your smart home while you're out, and your everyday phone controls it from anywhere.</p>
+
+<h2>What a hub does</h2>
+<p>With DoSync, your phone is already the hub: it talks to your devices directly over your Wi-Fi. The catch is that when you leave home with it, the routines and the devices that only answer on your network go with you. A hub is a device that <strong>stays home</strong> and does that job all the time.</p>
+<ul>
+  <li>Routines run on time even when your phone is out.</li>
+  <li>You control your home from outside through an encrypted relay: nobody in the middle can read your commands.</li>
+  <li>Several phones (yours, your partner's) share the same devices.</li>
+</ul>
+
+<h2>Why an old phone and not a Raspberry Pi</h2>
+<ul>
+  <li><strong>You don't buy anything.</strong> You use a phone you already have.</li>
+  <li><strong>It installs like any app.</strong> No terminal, no commands.</li>
+  <li><strong>It has more hardware.</strong> Wi-Fi, Bluetooth and, in many phones (lots of Xiaomi models, for example), an infrared emitter for air conditioners and TVs.</li>
+  <li><strong>It has its own battery,</strong> so a short power cut doesn't take it down (as long as your router has power too).</li>
+</ul>
+
+<h2>What you need</h2>
+<ul>
+  <li>A phone with <strong>Android 8 or newer</strong>. A cracked screen or a tired battery is fine: it will always be plugged in.</li>
+  <li>Its charger, in an outlet where the Wi-Fi is good.</li>
+  <li>Your home Wi-Fi. No SIM card needed.</li>
+</ul>
+<p class="note">If the phone still has your personal stuff, factory reset it first and use it only as a hub.</p>
+
+<h2>Step by step</h2>
+<ol class="steps">
+  <li><strong>Install DoSync on the old phone</strong> from Google Play (or the APK from GitHub, which doesn't need a Google account).</li>
+  <li><strong>Turn on hub mode:</strong> Settings → DoSync hub → This phone as a hub → <em>Use as hub</em>. Allow notifications, and set DoSync to <em>Unrestricted</em> in the battery settings the app opens. Otherwise Android may put the hub to sleep.</li>
+  <li><strong>Link your everyday phone:</strong> on the same Wi-Fi, point its camera at the QR code on the old phone, or type the 16-character code in Settings → DoSync hub → Link a hub. The code works once, for 10 minutes.</li>
+  <li><strong>Hand your devices over:</strong> on your everyday phone, Settings → DoSync hub → <em>Choose which devices the hub controls</em>. Only the devices you hand over can be controlled from outside.</li>
+  <li><strong>Devices added on the old phone itself?</strong> Share them from there with <em>Share this phone's devices</em>, and every linked phone sees them.</li>
+</ol>
+
+<p>Some brands (Xiaomi, Samsung, Huawei, OPPO, vivo, Motorola) need one more battery permission so the hub isn't killed. The full guide lists each one: <a href="https://github.com/giulianireg-spec/dosync-app-beta/blob/main/hub/README.md">DoSync hub guide on GitHub</a>.</p>
+
+<h2>Good to know</h2>
+<ul>
+  <li>It works on recent Android versions too: testers run it as a hub on Android 17 and as the second phone on LineageOS.</li>
+  <li>Leave it plugged in. If the phone can limit charging to 80%, turn that on: it's kinder to the battery.</li>
+  <li>To stop, tap <em>Stop using as hub</em>. You can keep the linked phones for later or erase everything.</li>
+</ul>
+</article>
+<aside class="cta">
+  <h2>Try DoSync, free</h2>
+  <p>A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-hub">Get it on Google Play</a><a class="btn" href="/app/">More about the app</a></div>
+</aside>
+<h2>More guides</h2>
+<ul class="list"><li><a href="/guides/home-assistant-alternative-on-your-phone/"><b>A Home Assistant alternative, no server</b><span>Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.</span></a></li><li><a href="/guides/control-air-conditioner-from-phone/"><b>Your AC from your phone (infrared)</b><span>If your phone has an infrared emitter, it&#x27;s already a remote for your AC: 288 models from 111 brands, and you can say &quot;set the bedroom AC to 22&quot;.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-one-app/"><b>Smart Life, WiZ, Shelly and Hue in one app</b><span>Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.</span></a></li><li><a href="/guides/smart-home-local-ai-ollama/"><b>Your home with a local AI (Ollama)</b><span>&quot;I&#x27;m going to bed&quot;, &quot;I&#x27;m hot&quot;: free-form phrases understood by a model running on your own computer. Your commands never leave home.</span></a></li></ul>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/">DoSync App</a>
+      <a href="/guides/">Guides</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacy</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App is free; its source code is not public.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

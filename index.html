@@ -269,6 +269,7 @@ footer{border-top:0.5px solid var(--border);padding:40px;background:var(--bg-sub
   .skip-link:focus{left:0}
 </style>
 <link rel="stylesheet" href="/tecla.css">
+<link rel="stylesheet" href="/nav-menu.css">
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -282,7 +283,7 @@ footer{border-top:0.5px solid var(--border);padding:40px;background:var(--bg-sub
   <div class="nav-links">
     <a href="#how">How it works</a>
     <a href="/concepts">Concepts</a>
-    <a href="/app/">DoSync App</a>
+    <div class="nav-menu"><a href="/app/">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/">Guides</a></div></div>
     <a href="#demo">Demo</a>
     <a href="#certification">Certification</a>
     <a href="#mcp">MCP</a>
@@ -1096,5 +1097,6 @@ mybrand = <span style="color:var(--ok)">"dosync_adapter_mybrand:MyBrandAdapter"<
   </div>
 </footer>
 
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
 </body>
 </html>

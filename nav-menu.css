@@ -1,0 +1,13 @@
+/* "DoSync App" con su desplegable App / Guías. Se abre al pasar el mouse, con el teclado
+   (focus-within) o tocando la flechita en el teléfono. Usa los colores de cada página. */
+.nav-menu{position:relative;display:inline-flex;align-items:center;gap:2px}
+.nav-caret{background:none;border:none;color:var(--muted,#6B6A66);font:600 12px/1 system-ui,sans-serif;padding:6px 4px;cursor:pointer;border-radius:4px}
+.nav-caret:hover{color:var(--text,#1E1E1C)}
+.nav-drop{display:none;position:absolute;top:100%;left:-12px;padding-top:10px;z-index:200;min-width:150px}
+.nav-drop::before{content:"";position:absolute;inset:10px 0 0;background:var(--plate,#F4F3EF);border-bottom:3px solid var(--edge,#CFCDC6);border-radius:6px;box-shadow:0 10px 30px rgba(30,30,28,.16)}
+.nav-drop a{position:relative;display:block !important;padding:10px 16px !important;font-size:14px;font-weight:600;color:var(--muted,#6B6A66) !important;text-decoration:none;white-space:nowrap}
+.nav-drop a::before{display:none !important}
+.nav-drop a:hover,.nav-drop a.active{color:var(--text,#1E1E1C) !important}
+.nav-drop a.active{box-shadow:inset 3px 0 0 var(--pilot,#F26B1D)}
+.nav-menu:hover .nav-drop,.nav-menu:focus-within .nav-drop,.nav-menu.open .nav-drop{display:block}
+.nav-menu.open .nav-caret{transform:rotate(180deg)}
