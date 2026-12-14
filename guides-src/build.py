@@ -14,8 +14,10 @@ from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
 from content import GUIDES as _FIRST  # noqa: E402
 from content_more import GUIDES_MORE  # noqa: E402
+from content_ir import GUIDES_IR  # noqa: E402
 
-GUIDES = GUIDES_MORE[:3] + _FIRST + GUIDES_MORE[3:]
+# Pillar first, then the ones people search for most.
+GUIDES = GUIDES_IR[:2] + GUIDES_MORE[:3] + _FIRST[:1] + GUIDES_IR[2:] + _FIRST[1:] + GUIDES_MORE[3:]
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'guides')
