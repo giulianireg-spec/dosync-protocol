@@ -19,7 +19,7 @@ GUIDES_MORE = [
       'title': 'Smart home scenes and routines, explained simply',
       'short': 'Scenes and routines, explained',
       'desc': 'A scene is several things at once ("night"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.',
-      'minutes': 5,
+      'minutes': 6,
       'body': f'''
 <p class="lead">Two ideas cover almost everything a smart home does by itself: <strong>scenes</strong> and <strong>routines</strong>. Once they click, setting up your home takes minutes.</p>
 
@@ -46,7 +46,14 @@ GUIDES_MORE = [
 
 <h2>So routines don't fall asleep</h2>
 <p>Android pauses apps to save battery, and a routine could run late. The Routines tab shows <em>Keep routines from sleeping</em>: tap <strong>Open battery settings</strong> and set DoSync to <em>Unrestricted</em>, and allow exact alarms. It uses very little battery: DoSync only wakes up when a routine is due.</p>
-<p class="note">Routines run on the phone. When the phone leaves home, the routines that need your home network go with it: an <a href="../old-phone-smart-home-hub/">old phone left at home as a hub</a> keeps running them.</p>
+<h2>Phone or hub: where routines run</h2>
+<p>Routines run on your phone. When the phone leaves home, the ones that need your home network go with it. With a <a href="../old-phone-smart-home-hub/">hub at home</a> (an old phone or a Raspberry Pi), many of them move to the hub <strong>by themselves</strong>: there's no button to send them.</p>
+<ul>
+  <li><strong>They move to the hub:</strong> routines <em>at a time</em> (fixed, sunrise or sunset) and <em>when a device changes</em>, as long as <strong>all their devices</strong> are handed over to the hub: the scene's, the one being watched and the one in "only if…". Alert-only routines move too if the device they watch is on the hub, and the alert reaches you away from home.</li>
+  <li><strong>They stay on the phone:</strong> <em>When I get home</em> and <em>When I leave</em> (only your phone knows where it is), routines with a device the hub doesn't have, and a time reminder that only alerts without watching a device (on the phone it rings right on time).</li>
+</ul>
+<p>To move a routine, hand over its devices: <em>Settings → DoSync hub → Choose which devices the hub controls</em>. The hub card then says "The hub runs N routines by itself, even with the phone off". Meanwhile the phone skips those, so nothing runs twice. Only the hub's owner hands it routines, and each owner's routines are kept apart.</p>
+<p class="note">If the hub goes down, the phone can't run its routines instead: those devices are controlled through the hub. When it's back, the hub runs the ones it missed.</p>
 
 <p>Ready for ideas? <a href="{RECIPES_EN}">10 routines you can copy</a>.</p>
 ''',
@@ -56,7 +63,7 @@ GUIDES_MORE = [
       'title': 'Escenas y rutinas de la casa inteligente, explicado fácil',
       'short': 'Escenas y rutinas, explicado fácil',
       'desc': 'Una escena es varias cosas a la vez ("noche"); una rutina hace una escena sola: a una hora, al atardecer, al llegar a casa o cuando cambia un aparato. Cómo armarlas en DoSync.',
-      'minutes': 5,
+      'minutes': 6,
       'body': f'''
 <p class="lead">Dos ideas alcanzan para casi todo lo que una casa inteligente hace sola: las <strong>escenas</strong> y las <strong>rutinas</strong>. Cuando las entiendes, armar tu casa lleva minutos.</p>
 
@@ -83,7 +90,14 @@ GUIDES_MORE = [
 
 <h2>Que las rutinas no se duerman</h2>
 <p>Android pausa las apps para ahorrar batería, y una rutina podría correr tarde. En la pestaña Rutinas aparece <em>Que las rutinas no se duerman</em>: toca <strong>Abrir ajustes de batería</strong> y deja a DoSync <em>Sin restricciones</em>, y permite las alarmas exactas. Gasta muy poco: DoSync solo se despierta a la hora de cada rutina.</p>
-<p class="note">Las rutinas corren en el teléfono. Cuando el teléfono sale de casa, las rutinas que necesitan la red de tu casa se van con él: un <a href="../telefono-viejo-hub-domotica/">teléfono viejo que queda en casa como hub</a> las sigue corriendo.</p>
+<h2>Teléfono o hub: dónde corren las rutinas</h2>
+<p>Las rutinas corren en tu teléfono. Cuando el teléfono sale de casa, las que necesitan la red de tu casa se van con él. Con un <a href="../telefono-viejo-hub-domotica/">hub en casa</a> (un teléfono viejo o una Raspberry Pi), muchas pasan al hub <strong>solas</strong>: no hay un botón para enviarlas.</p>
+<ul>
+  <li><strong>Pasan al hub:</strong> las rutinas <em>a una hora</em> (fija, al amanecer o al atardecer) y <em>cuando un aparato cambie</em>, siempre que <strong>todos sus aparatos</strong> estén pasados al hub: los de la escena, el que vigila y el del "solo si…". Las que solo avisan también pasan si el aparato que vigilan está en el hub, y el aviso te llega aunque estés afuera.</li>
+  <li><strong>Quedan en el teléfono:</strong> <em>Al llegar a casa</em> y <em>Al irme</em> (solo tu teléfono sabe dónde está), las que usan algún aparato que el hub no tiene, y un recordatorio por hora que solo avisa sin vigilar un aparato (en el teléfono suena justo a la hora).</li>
+</ul>
+<p>Para pasar una rutina, pásale sus aparatos: <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>. La tarjeta del hub va a decir "El hub corre N rutinas solo, aunque el teléfono esté apagado". Mientras tanto, el teléfono se saltea esas, así nada corre dos veces. Solo el dueño del hub le pasa rutinas, y las de cada dueño se guardan aparte.</p>
+<p class="note">Si el hub se cae, el teléfono no puede correr sus rutinas en su lugar: esos aparatos se manejan a través del hub. Cuando vuelve, el hub hace las que quedaron atrasadas.</p>
 
 <p>¿Quieres ideas? <a href="{RECIPES_ES}">10 rutinas para copiar</a>.</p>
 ''',

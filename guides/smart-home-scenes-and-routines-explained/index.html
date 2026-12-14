@@ -40,7 +40,7 @@
 <main id="main" class="wrap">
 <p class="crumbs"><a href="/guides/">Guides</a> ›</p>
 <article>
-<p class="eyebrow">Guide · 5 min read</p>
+<p class="eyebrow">Guide · 6 min read</p>
 <h1>Smart home scenes and routines, explained simply</h1>
 <p class="lead">Two ideas cover almost everything a smart home does by itself: <strong>scenes</strong> and <strong>routines</strong>. Once they click, setting up your home takes minutes.</p>
 
@@ -67,7 +67,14 @@
 
 <h2>So routines don't fall asleep</h2>
 <p>Android pauses apps to save battery, and a routine could run late. The Routines tab shows <em>Keep routines from sleeping</em>: tap <strong>Open battery settings</strong> and set DoSync to <em>Unrestricted</em>, and allow exact alarms. It uses very little battery: DoSync only wakes up when a routine is due.</p>
-<p class="note">Routines run on the phone. When the phone leaves home, the routines that need your home network go with it: an <a href="../old-phone-smart-home-hub/">old phone left at home as a hub</a> keeps running them.</p>
+<h2>Phone or hub: where routines run</h2>
+<p>Routines run on your phone. When the phone leaves home, the ones that need your home network go with it. With a <a href="../old-phone-smart-home-hub/">hub at home</a> (an old phone or a Raspberry Pi), many of them move to the hub <strong>by themselves</strong>: there's no button to send them.</p>
+<ul>
+  <li><strong>They move to the hub:</strong> routines <em>at a time</em> (fixed, sunrise or sunset) and <em>when a device changes</em>, as long as <strong>all their devices</strong> are handed over to the hub: the scene's, the one being watched and the one in "only if…". Alert-only routines move too if the device they watch is on the hub, and the alert reaches you away from home.</li>
+  <li><strong>They stay on the phone:</strong> <em>When I get home</em> and <em>When I leave</em> (only your phone knows where it is), routines with a device the hub doesn't have, and a time reminder that only alerts without watching a device (on the phone it rings right on time).</li>
+</ul>
+<p>To move a routine, hand over its devices: <em>Settings → DoSync hub → Choose which devices the hub controls</em>. The hub card then says "The hub runs N routines by itself, even with the phone off". Meanwhile the phone skips those, so nothing runs twice. Only the hub's owner hands it routines, and each owner's routines are kept apart.</p>
+<p class="note">If the hub goes down, the phone can't run its routines instead: those devices are controlled through the hub. When it's back, the hub runs the ones it missed.</p>
 
 <p>Ready for ideas? <a href="../10-smart-home-routines-to-copy/">10 routines you can copy</a>.</p>
 </article>
