@@ -189,6 +189,89 @@ GUIDES_MORE = [
     },
   },
 
+  # ─── Avisos de seguridad ────────────────────────────────────────────────────
+  {
+    'key': 'security',
+    'en': {
+      'slug': 'smart-home-alerts-while-away',
+      'title': 'Smart home alerts while you are away: power cuts, cameras and doors',
+      'short': 'Alerts while you are away',
+      'desc': "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.",
+      'minutes': 5,
+      'body': f'''
+<p class="lead">The alerts that matter most are the ones you get when you're <em>not</em> home. Here are three you can set up in DoSync today, and an honest note on what each one can and can't tell you.</p>
+
+<h2>First: you need a hub at home</h2>
+<p>When you're out, your phone can't see the devices on your home network. Something has to stay home and watch: a <a href="../old-phone-smart-home-hub/">DoSync hub</a> (an old phone or a Raspberry Pi) using the encrypted relay. Its alerts reach your phone wherever you are, within about two minutes.</p>
+
+<h2>1. Your home lost power or internet</h2>
+<p>This one isn't a routine: it's a switch. On your everyday phone, <em>Settings → DoSync hub</em>, turn on <strong>Alert me if contact with home is lost</strong>. Choose after how many minutes (5, 15 or 30) and the sound.</p>
+<p>If the hub stops answering, your phone notices it from outside and alerts you: "Not responding since 14:32. It may be a power or internet outage at home". And another alert when contact is back.</p>
+<p class="note">It can't tell a power cut from an internet cut: in both cases the house goes silent. And if your router and hub both stay up on batteries during a power cut, nothing goes silent, so there's no alert.</p>
+
+<h2>2. A security camera went offline</h2>
+<p>A routine with no scene: <em>+ New routine → When a device changes</em> → the camera → <strong>stops responding for</strong> 10 min. Turn on <em>Alert me with a sound</em>, with a message like "Check the yard camera". With the <em>alarm</em> sound it plays even on silent.</p>
+<p>Hand the camera over to the hub (<em>Settings → DoSync hub → Choose which devices the hub controls</em>) so the hub checks it while you're away. Without a hub, your phone only checks it while it's on your home Wi-Fi.</p>
+
+<h2>3. The door opened while it was locked</h2>
+<p>Smart locks report whether they're locked or not, but none tells DoSync "someone forced me". What you can catch is something that should never happen: <strong>the door opening while the lock is locked</strong>.</p>
+<ol class="steps">
+  <li><em>+ New routine → When a device changes</em> → the door's sensor → <strong>opens</strong>.</li>
+  <li><em>Add "only if…"</em> → the lock → <strong>closes</strong> (locked).</li>
+  <li>Turn on <em>Alert me with a sound</em> → <em>siren</em>, message "The front door opened while locked".</li>
+</ol>
+<p>You need a door/window sensor on that door (Zigbee2MQTT, Shelly BLU, SwitchBot or Home Assistant) and a lock that reports its state. A simpler version, without the door sensor: alert when the lock <strong>opens</strong>, and you'll hear about every unlock while you're out.</p>
+
+<h2>Good to know</h2>
+<ul>
+  <li>DoSync isn't a monitored alarm system: nobody watches your alerts but you.</li>
+  <li>Alerts with the <em>alarm</em> or <em>siren</em> sound play even with the phone on silent, and repeat until you open them. They don't play in "Do not disturb".</li>
+  <li>Every alert is kept in the <em>History</em> tab, under <em>Alerts</em>.</li>
+</ul>
+<p>More ideas: <a href="{RECIPES_EN}">10 routines you can copy</a>.</p>
+''',
+    },
+    'es': {
+      'slug': 'avisos-de-seguridad-cuando-no-estas',
+      'title': 'Avisos de seguridad cuando no estás en casa: cortes de luz, cámaras y puertas',
+      'short': 'Avisos cuando no estás',
+      'desc': 'Que te avise si la casa se queda sin luz o sin internet, si una cámara de seguridad se desconecta, o si la puerta se abre con la llave puesta. Qué cubre cada aviso y qué no.',
+      'minutes': 5,
+      'body': f'''
+<p class="lead">Los avisos que más importan son los que te llegan cuando <em>no</em> estás en casa. Acá van tres que puedes armar hoy en DoSync, con una nota honesta sobre qué te puede decir cada uno y qué no.</p>
+
+<h2>Primero: necesitas un hub en casa</h2>
+<p>Cuando estás afuera, tu teléfono no ve los aparatos de la red de tu casa. Algo tiene que quedarse vigilando: un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a> (un teléfono viejo o una Raspberry Pi) con el relevo cifrado. Sus avisos te llegan donde estés, en unos dos minutos.</p>
+
+<h2>1. La casa se quedó sin luz o sin internet</h2>
+<p>Este no es una rutina: es un interruptor. En tu teléfono de siempre, <em>Ajustes → Hub DoSync</em>, activa <strong>Avisarme si se pierde contacto con la casa</strong>. Elige después de cuántos minutos (5, 15 o 30) y el sonido.</p>
+<p>Si el hub deja de responder, tu teléfono lo nota desde afuera y te avisa: "No responde desde las 14:32. Puede ser un corte de luz o de internet en la casa". Y otro aviso cuando vuelve el contacto.</p>
+<p class="note">No distingue un corte de luz de uno de internet: en los dos casos la casa queda muda. Y si el router y el hub siguen andando a batería durante un corte de luz, nada queda mudo, así que no hay aviso.</p>
+
+<h2>2. Una cámara de seguridad se desconectó</h2>
+<p>Una rutina sin escena: <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>deje de responder por</strong> 10 min. Activa <em>Avisarme con un sonido</em>, con un mensaje como "Revisa la cámara del patio". Con el sonido <em>alarma</em> suena aunque el teléfono esté en silencio.</p>
+<p>Pásale la cámara al hub (<em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>) para que la revise mientras no estás. Sin hub, tu teléfono solo la revisa cuando está en el WiFi de tu casa.</p>
+
+<h2>3. La puerta se abrió con la llave puesta</h2>
+<p>Las cerraduras inteligentes informan si están cerradas o no, pero ninguna le dice a DoSync "me forzaron". Lo que sí puedes detectar es algo que no debería pasar nunca: <strong>que la puerta se abra mientras la cerradura está cerrada</strong>.</p>
+<ol class="steps">
+  <li><em>+ Nueva rutina → Cuando un aparato cambie</em> → el sensor de la puerta → <strong>se abra</strong>.</li>
+  <li><em>Agregar "solo si…"</em> → la cerradura → <strong>se cierre</strong> (cerrada).</li>
+  <li>Activa <em>Avisarme con un sonido</em> → <em>sirena</em>, con el mensaje "Se abrió la puerta del frente con llave".</li>
+</ol>
+<p>Necesitas un sensor de puerta en esa puerta (Zigbee2MQTT, Shelly BLU, SwitchBot o Home Assistant) y una cerradura que informe su estado. Una versión más simple, sin sensor de puerta: que te avise cuando la cerradura <strong>se abra</strong>, y te enteras de cada vez que la abren mientras no estás.</p>
+
+<h2>Bueno saber</h2>
+<ul>
+  <li>DoSync no es una alarma monitoreada: tus avisos no los mira nadie más que tú.</li>
+  <li>Los avisos con sonido <em>alarma</em> o <em>sirena</em> suenan aunque el teléfono esté en silencio, y se repiten hasta que los abras. En "No molestar" no suenan.</li>
+  <li>Todos los avisos quedan en la pestaña <em>Historial</em>, en <em>Avisos</em>.</li>
+</ul>
+<p>Más ideas: <a href="{RECIPES_ES}">10 rutinas para copiar</a>.</p>
+''',
+    },
+  },
+
   # ─── Familia ────────────────────────────────────────────────────────────────
   {
     'key': 'family',

@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from content import GUIDES as _FIRST  # noqa: E402
 from content_more import GUIDES_MORE  # noqa: E402
 
-GUIDES = GUIDES_MORE[:2] + _FIRST + GUIDES_MORE[2:]
+GUIDES = GUIDES_MORE[:3] + _FIRST + GUIDES_MORE[3:]
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'guides')
