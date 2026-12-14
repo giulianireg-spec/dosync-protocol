@@ -1,0 +1,331 @@
+"""Second batch of guides: scenes and routines, ten ready-made routines, family, several homes.
+
+Same shape as content.py. Every step was checked against the app's own labels (src/i18n in
+dosync-app) and the routine form on the emulator: triggers are a time (with days), sunrise or
+sunset (with an offset), arriving, leaving, and a device changing; any of them can add "only if".
+"""
+
+ROUTINES_ES = '../escenas-y-rutinas-explicado-facil/'
+ROUTINES_EN = '../smart-home-scenes-and-routines-explained/'
+RECIPES_ES = '../10-rutinas-para-tu-casa-inteligente/'
+RECIPES_EN = '../10-smart-home-routines-to-copy/'
+
+GUIDES_MORE = [
+  # ─── Escenas y rutinas ──────────────────────────────────────────────────────
+  {
+    'key': 'routines',
+    'en': {
+      'slug': 'smart-home-scenes-and-routines-explained',
+      'title': 'Smart home scenes and routines, explained simply',
+      'short': 'Scenes and routines, explained',
+      'desc': 'A scene is several things at once ("night"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.',
+      'minutes': 5,
+      'body': f'''
+<p class="lead">Two ideas cover almost everything a smart home does by itself: <strong>scenes</strong> and <strong>routines</strong>. Once they click, setting up your home takes minutes.</p>
+
+<h2>A scene: several things at once</h2>
+<p>A scene is a name for a group of actions. "Night" might turn off every light, set the AC to 24° and lock the door. You run it with a tap, or by saying <span class="say">night</span></p>
+<ol class="steps">
+  <li>Open the <em>Routines</em> tab and tap <strong>+ New scene</strong>.</li>
+  <li>Give it a short name you'd say out loud: "night", "movie", "leaving".</li>
+  <li>Under <em>What it does</em>, pick <strong>Tapping</strong> and tap each device and what it should do. Or pick <strong>Typing</strong> and just write it: "turn off all the lights and lock the doors".</li>
+  <li>Tap <em>Save</em>. The scene now shows on the Home tab.</li>
+</ol>
+
+<h2>A routine: a scene that runs by itself</h2>
+<p>A routine says <em>when</em> a scene runs. Tap <strong>+ New routine</strong>, choose the scene and then when:</p>
+<ul>
+  <li><strong>At a time:</strong> a fixed time, on the days you mark (none marked means every day), or <strong>at sunrise / at sunset</strong>, up to an hour before or after. Sunrise and sunset are worked out each day for your home, without using your location.</li>
+  <li><strong>When I get home / When I leave:</strong> detected through your home Wi-Fi, not GPS. It can take a minute.</li>
+  <li><strong>When a device changes:</strong> a door opens, a light turns on, a sensor detects movement or water, the temperature goes above or below a number, a plug's power drops, a camera stops responding.</li>
+</ul>
+<p>Any routine can add <strong>"only if…"</strong>: "when I get home, turn on the AC, <em>only if</em> it's above 26°".</p>
+
+<h2>Alerts instead of (or as well as) a scene</h2>
+<p>Turn on <strong>Alert me with a sound</strong> and the routine sends you a notification with a message of your own, for example "The fridge is warming up". The <em>alarm</em> and <em>siren</em> sounds play even with the phone on silent. For routines that react to a device, the alert can repeat every 5, 15, 30 or 60 minutes while the problem lasts.</p>
+
+<h2>So routines don't fall asleep</h2>
+<p>Android pauses apps to save battery, and a routine could run late. The Routines tab shows <em>Keep routines from sleeping</em>: tap <strong>Open battery settings</strong> and set DoSync to <em>Unrestricted</em>, and allow exact alarms. It uses very little battery: DoSync only wakes up when a routine is due.</p>
+<p class="note">Routines run on the phone. When the phone leaves home, the routines that need your home network go with it: an <a href="../old-phone-smart-home-hub/">old phone left at home as a hub</a> keeps running them.</p>
+
+<p>Ready for ideas? <a href="{RECIPES_EN}">10 routines you can copy</a>.</p>
+''',
+    },
+    'es': {
+      'slug': 'escenas-y-rutinas-explicado-facil',
+      'title': 'Escenas y rutinas de la casa inteligente, explicado fácil',
+      'short': 'Escenas y rutinas, explicado fácil',
+      'desc': 'Una escena es varias cosas a la vez ("noche"); una rutina hace una escena sola: a una hora, al atardecer, al llegar a casa o cuando cambia un aparato. Cómo armarlas en DoSync.',
+      'minutes': 5,
+      'body': f'''
+<p class="lead">Dos ideas alcanzan para casi todo lo que una casa inteligente hace sola: las <strong>escenas</strong> y las <strong>rutinas</strong>. Cuando las entiendes, armar tu casa lleva minutos.</p>
+
+<h2>Una escena: varias cosas a la vez</h2>
+<p>Una escena es un nombre para un grupo de acciones. "Noche" puede apagar todas las luces, poner el aire en 24° y cerrar la puerta con llave. La haces con un toque, o diciendo <span class="say">noche</span></p>
+<ol class="steps">
+  <li>Abre la pestaña <em>Rutinas</em> y toca <strong>+ Nueva escena</strong>.</li>
+  <li>Ponle un nombre corto, de los que dirías en voz alta: "noche", "cine", "salida".</li>
+  <li>En <em>Qué hace</em>, elige <strong>Tocando</strong> y toca cada aparato y lo que tiene que hacer. O elige <strong>Escribiendo</strong> y escríbelo: "apaga todas las luces y cierra las cerraduras".</li>
+  <li>Toca <em>Guardar</em>. La escena ya aparece en la pestaña Casa.</li>
+</ol>
+
+<h2>Una rutina: una escena que se hace sola</h2>
+<p>Una rutina dice <em>cuándo</em> se hace una escena. Toca <strong>+ Nueva rutina</strong>, elige la escena y después cuándo:</p>
+<ul>
+  <li><strong>A una hora:</strong> una hora fija, los días que marques (sin días marcados, todos los días), o <strong>al amanecer / al atardecer</strong>, hasta una hora antes o después. El amanecer y el atardecer se calculan cada día para tu casa, sin usar tu ubicación.</li>
+  <li><strong>Al llegar a casa / Al irme:</strong> se detecta por el WiFi de tu casa, no por GPS. Puede tardar un minuto.</li>
+  <li><strong>Cuando un aparato cambie:</strong> se abre una puerta, se prende una luz, un sensor detecta movimiento o agua, la temperatura pasa o baja de un número, baja la potencia de un enchufe, una cámara deja de responder.</li>
+</ul>
+<p>Cualquier rutina puede llevar <strong>"solo si…"</strong>: "al llegar a casa, prende el aire, <em>solo si</em> hace más de 26°".</p>
+
+<h2>Avisos en vez de (o además de) una escena</h2>
+<p>Activa <strong>Avisarme con un sonido</strong> y la rutina te manda una notificación con tu propio mensaje, por ejemplo "Se está calentando la heladera". Los sonidos <em>alarma</em> y <em>sirena</em> suenan aunque el teléfono esté en silencio. En las rutinas que reaccionan a un aparato, el aviso puede repetirse cada 5, 15, 30 o 60 minutos mientras siga pasando.</p>
+
+<h2>Que las rutinas no se duerman</h2>
+<p>Android pausa las apps para ahorrar batería, y una rutina podría correr tarde. En la pestaña Rutinas aparece <em>Que las rutinas no se duerman</em>: toca <strong>Abrir ajustes de batería</strong> y deja a DoSync <em>Sin restricciones</em>, y permite las alarmas exactas. Gasta muy poco: DoSync solo se despierta a la hora de cada rutina.</p>
+<p class="note">Las rutinas corren en el teléfono. Cuando el teléfono sale de casa, las rutinas que necesitan la red de tu casa se van con él: un <a href="../telefono-viejo-hub-domotica/">teléfono viejo que queda en casa como hub</a> las sigue corriendo.</p>
+
+<p>¿Quieres ideas? <a href="{RECIPES_ES}">10 rutinas para copiar</a>.</p>
+''',
+    },
+  },
+
+  # ─── 10 rutinas para copiar ─────────────────────────────────────────────────
+  {
+    'key': 'recipes',
+    'en': {
+      'slug': '10-smart-home-routines-to-copy',
+      'title': '10 smart home routines you can copy today',
+      'short': '10 routines to copy',
+      'desc': 'Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.',
+      'minutes': 7,
+      'body': f'''
+<p class="lead">Ten useful routines, each with the scene, the trigger and what you need. New to scenes and routines? Start with <a href="{ROUTINES_EN}">scenes and routines, explained</a>.</p>
+
+<h2>1. Good night</h2>
+<p><strong>Scene "night":</strong> turn off every light and the TV, set the AC to 24°. <strong>Routine:</strong> At a time → 23:00, Sunday to Thursday. On weekends you say <span class="say">night</span> yourself.</p>
+
+<h2>2. Porch light at sunset</h2>
+<p><strong>Scene "porch on":</strong> turn on the porch or garden light. <strong>Routine:</strong> At a time → At sunset, −15 min. It follows the season by itself. Add a second routine at 00:30 with a scene that turns it off.</p>
+
+<h2>3. Leaving home</h2>
+<p><strong>Scene "leaving":</strong> turn off all the lights, the AC and the TV. <strong>Routine:</strong> When I leave. Detected through your Wi-Fi, so it can take a minute after you walk out.</p>
+
+<h2>4. Cool house when you get home</h2>
+<p><strong>Scene "arriving":</strong> living room light on, AC on at 23°. <strong>Routine:</strong> When I get home, with <em>Add "only if…"</em> → the temperature goes above 26°. You need something that reports the temperature: a Wi-Fi AC or a sensor (an infrared AC doesn't report it).</p>
+
+<h2>5. Gentle wake-up</h2>
+<p><strong>Scene "morning":</strong> bedroom light at 30% in warm white, blinds open. <strong>Routine:</strong> At a time → 7:00, Monday to Friday.</p>
+
+<h2>6. Movie night</h2>
+<p><strong>Scene "movie":</strong> living room lights at 10%, the rest off, TV on. No routine: you just say <span class="say">movie</span> One of the handiest scenes to have.</p>
+
+<h2>7. Window open, AC off</h2>
+<p><strong>Scene "AC off":</strong> turn off the AC. <strong>Routine:</strong> When a device changes → the window sensor <em>opens</em>. You need a door/window sensor (Zigbee2MQTT, Shelly BLU, SwitchBot or Home Assistant).</p>
+
+<h2>8. The washing machine is done</h2>
+<p><strong>Routine with no scene:</strong> When a device changes → the washing machine's plug, <em>power goes below</em> 5 W for 5 minutes. Turn on <em>Alert me with a sound</em>, message "The washing machine is done". You need a plug that measures power (Shelly, Tapo and similar).</p>
+
+<h2>9. The fridge is warming up</h2>
+<p><strong>Routine with no scene:</strong> When a device changes → a temperature sensor inside the fridge <em>goes outside</em> 1–7°. Alert with the <em>alarm</em> sound, repeating every 15 minutes while it lasts. It works the same for a wine cellar or a baby's room.</p>
+
+<h2>10. A camera stopped responding</h2>
+<p><strong>Routine with no scene:</strong> When a device changes → the camera <em>stops responding for</em> 10 min. Alert "Check the yard camera". Useful for knowing a camera lost power or Wi-Fi.</p>
+
+<h2>Tips</h2>
+<ul>
+  <li>Name scenes the way you'd say them: you'll use them by voice more than you think.</li>
+  <li>Routines that react to a device check it every half minute while DoSync is watching (there's a persistent notification).</li>
+  <li>For routines to run while your phone is out, leave an <a href="../old-phone-smart-home-hub/">old phone at home as a hub</a>.</li>
+</ul>
+''',
+    },
+    'es': {
+      'slug': '10-rutinas-para-tu-casa-inteligente',
+      'title': '10 rutinas para tu casa inteligente, listas para copiar',
+      'short': '10 rutinas para copiar',
+      'desc': 'Buenas noches, la luz del frente al atardecer, al salir de casa, el aire al llegar, terminó el lavarropas, se abrió una ventana… Diez rutinas, cada una con cómo armarla.',
+      'minutes': 7,
+      'body': f'''
+<p class="lead">Diez rutinas útiles, cada una con la escena, cuándo se hace y qué necesitas. ¿Recién empiezas? Mira primero <a href="{ROUTINES_ES}">escenas y rutinas, explicado fácil</a>.</p>
+
+<h2>1. Buenas noches</h2>
+<p><strong>Escena "noche":</strong> apaga todas las luces y la tele, pone el aire en 24°. <strong>Rutina:</strong> A una hora → 23:00, de domingo a jueves. El fin de semana dices <span class="say">noche</span> cuando quieras.</p>
+
+<h2>2. La luz del frente al atardecer</h2>
+<p><strong>Escena "frente":</strong> prende la luz del frente o del jardín. <strong>Rutina:</strong> A una hora → Al atardecer, −15 min. Se acomoda sola a cada estación. Suma otra rutina a las 00:30 con una escena que la apague.</p>
+
+<h2>3. Al salir de casa</h2>
+<p><strong>Escena "salida":</strong> apaga todas las luces, el aire y la tele. <strong>Rutina:</strong> Al irme. Se detecta por el WiFi, así que puede tardar un minuto después de que sales.</p>
+
+<h2>4. La casa fresca al llegar</h2>
+<p><strong>Escena "llegada":</strong> prende la luz del living y el aire en 23°. <strong>Rutina:</strong> Al llegar a casa, con <em>Agregar "solo si…"</em> → la temperatura pase de 26°. Necesitas algo que informe la temperatura: un aire con WiFi o un sensor (un aire por infrarrojo no la informa).</p>
+
+<h2>5. Despertar suave</h2>
+<p><strong>Escena "mañana":</strong> la luz del cuarto al 30 % en blanco cálido, las persianas abiertas. <strong>Rutina:</strong> A una hora → 7:00, de lunes a viernes.</p>
+
+<h2>6. Noche de película</h2>
+<p><strong>Escena "cine":</strong> las luces del living al 10 %, el resto apagadas, la tele prendida. Sin rutina: dices <span class="say">cine</span> y listo. Es de las escenas más prácticas.</p>
+
+<h2>7. Ventana abierta, aire apagado</h2>
+<p><strong>Escena "aire apagado":</strong> apaga el aire. <strong>Rutina:</strong> Cuando un aparato cambie → el sensor de la ventana <em>se abra</em>. Necesitas un sensor de puerta o ventana (Zigbee2MQTT, Shelly BLU, SwitchBot o Home Assistant).</p>
+
+<h2>8. Terminó el lavarropas</h2>
+<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → el enchufe del lavarropas, <em>potencia baje de</em> 5 W durante 5 minutos. Activa <em>Avisarme con un sonido</em>, con el mensaje "Terminó el lavarropas". Necesitas un enchufe que mida consumo (Shelly, Tapo y similares).</p>
+
+<h2>9. Se está calentando la heladera</h2>
+<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → un sensor de temperatura dentro de la heladera <em>salga de</em> 1–7°. Aviso con el sonido <em>alarma</em>, repetido cada 15 minutos mientras siga pasando. Sirve igual para una cava de vinos o el cuarto de un bebé.</p>
+
+<h2>10. Una cámara dejó de responder</h2>
+<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → la cámara <em>deje de responder por</em> 10 min. Aviso "Revisa la cámara del patio". Sirve para enterarte de que una cámara se quedó sin luz o sin WiFi.</p>
+
+<h2>Consejos</h2>
+<ul>
+  <li>Nombra las escenas como las dirías: las vas a usar por voz más de lo que crees.</li>
+  <li>Las rutinas que reaccionan a un aparato lo revisan cada medio minuto mientras DoSync está atento (hay una notificación fija).</li>
+  <li>Para que las rutinas corran con tu teléfono fuera de casa, deja un <a href="../telefono-viejo-hub-domotica/">teléfono viejo en casa como hub</a>.</li>
+</ul>
+''',
+    },
+  },
+
+  # ─── Familia ────────────────────────────────────────────────────────────────
+  {
+    'key': 'family',
+    'en': {
+      'slug': 'share-smart-home-with-family',
+      'title': 'Share your smart home with your family, without a shared account',
+      'short': 'Your home for the whole family',
+      'desc': 'Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.',
+      'minutes': 4,
+      'body': '''
+<p class="lead">Most smart home apps want everyone in the house to share one account, or to create several and juggle permissions. DoSync has no accounts at all, so sharing works differently: you send your home to another phone, encrypted.</p>
+
+<h2>Option 1: invite someone (no hub)</h2>
+<ol class="steps">
+  <li>On your phone: <em>Settings → Homes → <strong>Invite someone</strong></em>. Share the message by WhatsApp, email or however you like.</li>
+  <li>The other person installs DoSync and opens <em>Settings → Homes → <strong>Join with an invitation</strong></em>, and pastes the message.</li>
+  <li>Done: they get your home with its devices, scenes, routines and connected accounts.</li>
+</ol>
+<ul>
+  <li>The invitation travels encrypted: DoSync's server can't read it, and deletes it as soon as it's used, or after 7 days.</li>
+  <li>Each invitation works for <strong>one person</strong>. For someone else, create another.</li>
+  <li>It's a copy: if you later add a device, send a new invitation, or use a hub (below).</li>
+</ul>
+
+<h2>Option 2: everyone linked to the same hub</h2>
+<p>If you have a <a href="../old-phone-smart-home-hub/">hub at home</a> (an old phone or a Raspberry Pi), each phone in the family links to it once, with the QR code or the 16-character code. From then on:</p>
+<ul>
+  <li>Everyone sees the same devices the hub controls, and changes reach every phone.</li>
+  <li>Everyone can control them from outside the house, through the encrypted relay.</li>
+  <li>Routines whose devices are all on the hub run there, so they don't depend on whose phone is home.</li>
+</ul>
+
+<h2>Which one?</h2>
+<p>For a partner or flatmate who just wants to turn things on and off: the invitation is enough. For a family that wants to control the house from outside, or routines that never miss: the hub.</p>
+''',
+    },
+    'es': {
+      'slug': 'compartir-casa-inteligente-con-la-familia',
+      'title': 'Comparte tu casa inteligente con la familia, sin una cuenta compartida',
+      'short': 'Tu casa para toda la familia',
+      'desc': 'Invita a alguien a tu hogar con un código de un solo uso, o vincula varios teléfonos al mismo hub para que todos manejen los mismos aparatos. Sin cuentas ni contraseñas compartidas.',
+      'minutes': 4,
+      'body': '''
+<p class="lead">La mayoría de las apps de casa inteligente quieren que todos en la casa compartan una cuenta, o que creen varias y peleen con los permisos. DoSync no tiene cuentas, así que compartir funciona distinto: le mandas tu hogar a otro teléfono, cifrado.</p>
+
+<h2>Opción 1: invitar a alguien (sin hub)</h2>
+<ol class="steps">
+  <li>En tu teléfono: <em>Ajustes → Hogares → <strong>Invitar a alguien</strong></em>. Comparte el mensaje por WhatsApp, correo o como quieras.</li>
+  <li>La otra persona instala DoSync, abre <em>Ajustes → Hogares → <strong>Unirme con una invitación</strong></em> y pega el mensaje.</li>
+  <li>Listo: recibe tu hogar con sus aparatos, escenas, rutinas y cuentas conectadas.</li>
+</ol>
+<ul>
+  <li>La invitación viaja cifrada: el servidor de DoSync no puede leerla y la borra apenas se usa, o a los 7 días.</li>
+  <li>Cada invitación sirve para <strong>una sola persona</strong>. Para otra, crea otra.</li>
+  <li>Es una copia: si después agregas un aparato, manda una invitación nueva, o usa un hub (abajo).</li>
+</ul>
+
+<h2>Opción 2: todos vinculados al mismo hub</h2>
+<p>Si tienes un <a href="../telefono-viejo-hub-domotica/">hub en casa</a> (un teléfono viejo o una Raspberry Pi), cada teléfono de la familia se vincula una vez, con el QR o el código de 16 caracteres. Desde ahí:</p>
+<ul>
+  <li>Todos ven los mismos aparatos que maneja el hub, y los cambios llegan a todos los teléfonos.</li>
+  <li>Todos pueden manejarlos desde afuera de casa, por el relevo cifrado.</li>
+  <li>Las rutinas cuyos aparatos están todos en el hub corren ahí, así que no dependen de qué teléfono esté en casa.</li>
+</ul>
+
+<h2>¿Cuál conviene?</h2>
+<p>Para tu pareja o alguien con quien vives, que solo quiere prender y apagar cosas: alcanza con la invitación. Para una familia que quiere manejar la casa desde afuera, o rutinas que no fallen nunca: el hub.</p>
+''',
+    },
+  },
+
+  # ─── Varias casas y respaldo ────────────────────────────────────────────────
+  {
+    'key': 'homes',
+    'en': {
+      'slug': 'several-homes-and-backup',
+      'title': 'Several homes in one app, and how to back up your smart home',
+      'short': 'Several homes and backups',
+      'desc': 'Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.',
+      'minutes': 4,
+      'body': '''
+<p class="lead">Your house, the beach house, your parents' place: DoSync keeps each one as a separate home, with its own devices, scenes and routines. And when you change phones, you take everything with you in one encrypted text.</p>
+
+<h2>Add another home</h2>
+<ol class="steps">
+  <li><em>Settings → Homes → <strong>+ New home</strong></em>, and give it a name ("Beach house").</li>
+  <li>Switch to it and add its devices as usual. Each home has its own devices, scenes and routines.</li>
+  <li>Switch between homes from the same Homes card. Everything stays only on your phone.</li>
+</ol>
+
+<h2>Routines on the home's own time</h2>
+<p>Each home's routines run on that home's clock: the Homes card shows it (<em>Home time: …</em>). If you're at a home in another time zone, or you moved, tap <strong>Use this phone's</strong> next to it. Don't do it when you're just traveling: your routines back home would shift.</p>
+
+<h2>Back up your home</h2>
+<p>DoSync stores everything on your phone, never on a server of ours. So the backup is up to you, and it takes a minute:</p>
+<ol class="steps">
+  <li><em>Settings → Homes → Move this home to another phone → <strong>Create backup</strong></em>.</li>
+  <li>Choose a password (8 characters or more) and tap <em>Create and share</em>. You get a text that starts with DOSYNC, encrypted with that password: save it in your notes, email it to yourself, wherever you like.</li>
+  <li><strong>Keep the password.</strong> Without it the backup can't be opened, not even by us.</li>
+</ol>
+
+<h2>Move to a new phone</h2>
+<p>On the new phone, install DoSync and go to <em>Settings → Homes → Move this home to another phone → <strong>Restore</strong></em>, paste the text and type the password. It replaces that phone's devices, scenes and routines with the backup's, accounts included.</p>
+<p class="note">The backup is of the home you're in. With several homes, make one per home.</p>
+''',
+    },
+    'es': {
+      'slug': 'varias-casas-y-respaldo',
+      'title': 'Varias casas en una app, y cómo respaldar tu casa inteligente',
+      'short': 'Varias casas y respaldo',
+      'desc': 'Tu casa y la casa de la playa en una app, cada una con sus aparatos, rutinas y su propia hora. Y cómo pasar todo a un teléfono nuevo con un respaldo cifrado.',
+      'minutes': 4,
+      'body': '''
+<p class="lead">Tu casa, la casa de la playa, la de tus padres: DoSync guarda cada una como un hogar aparte, con sus aparatos, escenas y rutinas. Y cuando cambias de teléfono, te llevas todo en un solo texto cifrado.</p>
+
+<h2>Agregar otro hogar</h2>
+<ol class="steps">
+  <li><em>Ajustes → Hogares → <strong>+ Nuevo hogar</strong></em>, y ponle nombre ("Casa de la playa").</li>
+  <li>Cámbiate a ese hogar y agrega sus aparatos como siempre. Cada hogar tiene sus propios aparatos, escenas y rutinas.</li>
+  <li>Pasa de un hogar a otro desde la misma tarjeta Hogares. Todo queda solo en tu teléfono.</li>
+</ol>
+
+<h2>Rutinas con la hora de cada casa</h2>
+<p>Las rutinas de cada hogar corren con la hora de esa casa: la tarjeta Hogares la muestra (<em>Hora de la casa: …</em>). Si estás en un hogar de otra zona horaria, o te mudaste, toca <strong>Usar la de este teléfono</strong> al lado. No lo hagas si solo estás de viaje: se correrían las rutinas de tu casa.</p>
+
+<h2>Respaldar tu casa</h2>
+<p>DoSync guarda todo en tu teléfono, nunca en un servidor nuestro. Así que el respaldo lo haces tú, y lleva un minuto:</p>
+<ol class="steps">
+  <li><em>Ajustes → Hogares → Llevar este hogar a otro teléfono → <strong>Crear respaldo</strong></em>.</li>
+  <li>Elige una contraseña (8 caracteres o más) y toca <em>Crear y compartir</em>. Te queda un texto que empieza con DOSYNC, cifrado con esa contraseña: guárdalo en tus notas, mándatelo por correo, donde quieras.</li>
+  <li><strong>Guarda la contraseña.</strong> Sin ella el respaldo no se puede abrir, ni siquiera nosotros.</li>
+</ol>
+
+<h2>Pasar todo a un teléfono nuevo</h2>
+<p>En el teléfono nuevo, instala DoSync y ve a <em>Ajustes → Hogares → Llevar este hogar a otro teléfono → <strong>Restaurar</strong></em>, pega el texto y escribe la contraseña. Reemplaza los aparatos, escenas y rutinas de ese teléfono por los del respaldo, cuentas incluidas.</p>
+<p class="note">El respaldo es del hogar en el que estás. Si tienes varios, haz uno por hogar.</p>
+''',
+    },
+  },
+]

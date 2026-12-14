@@ -12,7 +12,10 @@ import sys
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
-from content import GUIDES  # noqa: E402
+from content import GUIDES as _FIRST  # noqa: E402
+from content_more import GUIDES_MORE  # noqa: E402
+
+GUIDES = GUIDES_MORE[:2] + _FIRST + GUIDES_MORE[2:]
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'guides')
@@ -34,14 +37,14 @@ T = {
          'cta_h': 'Try DoSync, free', 'cta_p': 'A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.',
          'cta_btn': 'Get it on Google Play', 'cta_more': 'More about the app',
          'idx_title': 'DoSync guides: smart home with your phone as the hub',
-         'idx_desc': 'Step-by-step guides: an old phone as a smart home hub, your AC from your phone, Smart Life, WiZ, Shelly and Hue in one app, and a local AI with Ollama.',
+         'idx_desc': 'Step-by-step guides: scenes and routines, 10 routines to copy, an old phone as a smart home hub, your AC from your phone, Smart Life, WiZ, Shelly and Hue in one app, and more.',
          'privacy': 'Privacy', 'contact': 'Contact', 'note': 'DoSync App is free; its source code is not public.'},
   'es': {'protocol': 'Protocolo', 'concepts': 'Conceptos', 'guides': 'Guías', 'guide': 'Guía', 'min': 'min de lectura',
          'all': 'Todas las guías', 'more': 'Más guías', 'skip': 'Ir al contenido',
          'cta_h': 'Prueba DoSync, gratis', 'cta_p': 'Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.',
          'cta_btn': 'Bajarla de Google Play', 'cta_more': 'Más sobre la app',
          'idx_title': 'Guías de DoSync: casa inteligente con tu teléfono como hub',
-         'idx_desc': 'Guías paso a paso: un teléfono viejo como hub, el aire desde el celular, Smart Life, WiZ, Shelly y Hue en una app, y una IA local con Ollama.',
+         'idx_desc': 'Guías paso a paso: escenas y rutinas, 10 rutinas para copiar, un teléfono viejo como hub, el aire desde el celular, Smart Life, WiZ, Shelly y Hue en una app, y más.',
          'privacy': 'Privacidad', 'contact': 'Contacto', 'note': 'DoSync App es gratis; su código no es público.'},
 }
 

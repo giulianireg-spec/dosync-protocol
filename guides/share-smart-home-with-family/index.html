@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Share your smart home with your family, without a shared account · DoSync</title>
+<meta name="description" content="Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.">
+<link rel="canonical" href="https://dosync.dev/guides/share-smart-home-with-family/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/share-smart-home-with-family/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/compartir-casa-inteligente-con-la-familia/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/share-smart-home-with-family/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="Share your smart home with your family, without a shared account · DoSync">
+<meta property="og:description" content="Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/share-smart-home-with-family/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Share your smart home with your family, without a shared account", "description": "Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-14", "mainEntityOfPage": "https://dosync.dev/guides/share-smart-home-with-family/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocol</a>
+    <a href="/concepts" class="hide-sm">Concepts</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/compartir-casa-inteligente-con-la-familia/" hreflang="es" aria-current="false">ES</a><a href="/guides/share-smart-home-with-family/" hreflang="en" aria-current="true">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/">Guides</a> ›</p>
+<article>
+<p class="eyebrow">Guide · 4 min read</p>
+<h1>Share your smart home with your family, without a shared account</h1>
+<p class="lead">Most smart home apps want everyone in the house to share one account, or to create several and juggle permissions. DoSync has no accounts at all, so sharing works differently: you send your home to another phone, encrypted.</p>
+
+<h2>Option 1: invite someone (no hub)</h2>
+<ol class="steps">
+  <li>On your phone: <em>Settings → Homes → <strong>Invite someone</strong></em>. Share the message by WhatsApp, email or however you like.</li>
+  <li>The other person installs DoSync and opens <em>Settings → Homes → <strong>Join with an invitation</strong></em>, and pastes the message.</li>
+  <li>Done: they get your home with its devices, scenes, routines and connected accounts.</li>
+</ol>
+<ul>
+  <li>The invitation travels encrypted: DoSync's server can't read it, and deletes it as soon as it's used, or after 7 days.</li>
+  <li>Each invitation works for <strong>one person</strong>. For someone else, create another.</li>
+  <li>It's a copy: if you later add a device, send a new invitation, or use a hub (below).</li>
+</ul>
+
+<h2>Option 2: everyone linked to the same hub</h2>
+<p>If you have a <a href="../old-phone-smart-home-hub/">hub at home</a> (an old phone or a Raspberry Pi), each phone in the family links to it once, with the QR code or the 16-character code. From then on:</p>
+<ul>
+  <li>Everyone sees the same devices the hub controls, and changes reach every phone.</li>
+  <li>Everyone can control them from outside the house, through the encrypted relay.</li>
+  <li>Routines whose devices are all on the hub run there, so they don't depend on whose phone is home.</li>
+</ul>
+
+<h2>Which one?</h2>
+<p>For a partner or flatmate who just wants to turn things on and off: the invitation is enough. For a family that wants to control the house from outside, or routines that never miss: the hub.</p>
+</article>
+<aside class="cta">
+  <h2>Try DoSync, free</h2>
+  <p>A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-family">Get it on Google Play</a><a class="btn" href="/app/">More about the app</a></div>
+</aside>
+<h2>More guides</h2>
+<ul class="list"><li><a href="/guides/smart-home-scenes-and-routines-explained/"><b>Scenes and routines, explained</b><span>A scene is several things at once (&quot;night&quot;); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.</span></a></li><li><a href="/guides/10-smart-home-routines-to-copy/"><b>10 routines to copy</b><span>Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.</span></a></li><li><a href="/guides/old-phone-smart-home-hub/"><b>An old phone as your hub</b><span>Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.</span></a></li><li><a href="/guides/home-assistant-alternative-on-your-phone/"><b>A Home Assistant alternative, no server</b><span>Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.</span></a></li><li><a href="/guides/control-air-conditioner-from-phone/"><b>Your AC from your phone (infrared)</b><span>If your phone has an infrared emitter, it&#x27;s already a remote for your AC: 288 models from 111 brands, and you can say &quot;set the bedroom AC to 22&quot;.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-one-app/"><b>Smart Life, WiZ, Shelly and Hue in one app</b><span>Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.</span></a></li><li><a href="/guides/smart-home-local-ai-ollama/"><b>Your home with a local AI (Ollama)</b><span>&quot;I&#x27;m going to bed&quot;, &quot;I&#x27;m hot&quot;: free-form phrases understood by a model running on your own computer. Your commands never leave home.</span></a></li><li><a href="/guides/several-homes-and-backup/"><b>Several homes and backups</b><span>Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.</span></a></li></ul>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/">DoSync App</a>
+      <a href="/guides/">Guides</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacy</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App is free; its source code is not public.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>
