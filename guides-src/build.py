@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Arma las guías de dosync.dev: /guides/<slug>/ por idioma, el índice /guides/ y el mapa del sitio.
+"""Build the dosync.dev guides: /guides/<slug>/ per language, the /guides/ index and the sitemap.
 
-Uso: python3 tools/guides/build.py   (desde la raíz del repo; reescribe guides/ y sitemap.xml)
-Las páginas son estáticas, con el estilo "Tecla" de /app/. El texto está en content.py.
+Run from the repository root: python3 guides-src/build.py  (rewrites guides/ and sitemap.xml).
+Static pages in the "Tecla" style of /app/. The text lives in content.py.
 """
 import html
 import json
@@ -14,7 +14,7 @@ from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
 from content import GUIDES  # noqa: E402
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'guides')
 SITE = 'https://dosync.dev'
 TODAY = date.today().isoformat()
@@ -115,7 +115,7 @@ footer{margin-top:72px;padding:40px 0;background:var(--ink)}
 
 
 def nav_menu(lang, current):
-    """El ítem "DoSync App" con su desplegable App / Guías. current: 'app' o 'guides'."""
+    """The "DoSync App" item with its App / Guides menu. current: 'app' or 'guides'."""
     t = T[lang]
     app_cls = ' class="active"' if current == 'app' else ''
     gd_cls = ' class="active"' if current == 'guides' else ''
@@ -247,7 +247,7 @@ def index_page():
     switch = ('<button type="button" data-set-lang="es" aria-pressed="false">ES</button>'
               '<button type="button" data-set-lang="en" aria-pressed="true">EN</button>')
     page = head('en', T['en']['idx_title'], T['en']['idx_desc'], '/guides/', []) + nav('en', switch)
-    # El índice es uno solo con los dos idiomas, como /app/: el nav en inglés se cambia por el par bilingüe.
+    # One index for both languages, like /app/: the English nav labels become bilingual pairs.
     page = page.replace(f'>{T["en"]["protocol"]}<', '><span lang="es">Protocolo</span><span lang="en">Protocol</span><')
     page = page.replace(f'>{T["en"]["concepts"]}<', '><span lang="es">Conceptos</span><span lang="en">Concepts</span><')
     page = page.replace('>Guides</a></div>', '><span lang="es">Guías</span><span lang="en">Guides</span></a></div>')

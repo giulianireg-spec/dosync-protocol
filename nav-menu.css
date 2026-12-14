@@ -1,5 +1,5 @@
-/* "DoSync App" con su desplegable App / Guías. Se abre al pasar el mouse, con el teclado
-   (focus-within) o tocando la flechita en el teléfono. Usa los colores de cada página. */
+/* The "DoSync App" nav item with its App / Guides menu. Opens on hover, on keyboard focus
+   (focus-within) or by tapping the caret on a phone. Uses each page's own colours. */
 .nav-menu{position:relative;display:inline-flex;align-items:center;gap:2px}
 .nav-caret{background:none;border:none;color:var(--muted,#6B6A66);font:600 12px/1 system-ui,sans-serif;padding:6px 4px;cursor:pointer;border-radius:4px}
 .nav-caret:hover{color:var(--text,#1E1E1C)}

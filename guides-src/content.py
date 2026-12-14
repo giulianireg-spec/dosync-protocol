@@ -1,8 +1,8 @@
-"""Texto de las guías de dosync.dev, en inglés y en español.
+"""Text of the dosync.dev guides, in English and Spanish.
 
-Cada guía tiene su par en el otro idioma (misma clave). El HTML de cada cuerpo es el de la página,
-sin plantilla: la arma build.py. Regla: solo lo que la app hace hoy, y lo que está probado con
-aparatos reales se distingue de lo que está probado contra simuladores (COBERTURA.md).
+Each guide has its counterpart in the other language (same key). Each body is the page's HTML;
+build.py wraps it. Rule: only what the app does today, and say what is tested with real devices
+and what only against simulators (COBERTURA.md in dosync-adapters).
 """
 
 COVERAGE = 'https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md'
@@ -190,7 +190,7 @@ GUIDES = [
   <div class="card"><h3>DoSync</h3><ul>
     <li>Una app de Android: el teléfono es el hub</li>
     <li>Menos integraciones, las marcas más comunes</li>
-    <li>Escribes o dices lo que quieres: "apaga todo menos la cocina"</li>
+    <li>Escribes o dices lo que quieres: "apaga todo menos el living"</li>
     <li>Nada que mantener; se actualiza desde Google Play</li>
   </ul></div>
 </div>
@@ -266,10 +266,10 @@ GUIDES = [
       'slug': 'controlar-aire-acondicionado-desde-el-celular',
       'title': 'Maneja tu aire acondicionado desde el celular, sin comprar nada',
       'short': 'El aire desde el celular (infrarrojo)',
-      'desc': 'Si tu teléfono tiene emisor infrarrojo, ya es el control de tu aire: 288 modelos de 111 marcas, y puedes decir "pon el aire del dormitorio en 22".',
+      'desc': 'Si tu teléfono tiene emisor infrarrojo, ya es el control de tu aire: 288 modelos de 111 marcas, y puedes decir "pon el aire del cuarto en 22".',
       'minutes': 4,
       'body': f'''
-<p class="lead">¿Perdiste el control del aire, o te cansaste de buscarlo? Si tu teléfono tiene emisor infrarrojo, ya es el control. Y, a diferencia de una app de control remoto, también puedes decir "pon el aire del dormitorio en 22" o ponerlo en una rutina.</p>
+<p class="lead">¿Perdiste el control del aire, o te cansaste de buscarlo? Si tu teléfono tiene emisor infrarrojo, ya es el control. Y, a diferencia de una app de control remoto, también puedes decir "pon el aire del cuarto en 22" o ponerlo en una rutina.</p>
 
 <h2>¿Mi teléfono tiene infrarrojo?</h2>
 <p>Muchos lo tienen, sobre todo Xiaomi, Redmi y POCO, y algunos Huawei y Honor. Una forma rápida de saberlo: busca una ventanita oscura en el borde de arriba del teléfono, o agrega el aire en DoSync. Si no hay emisor, la app te avisa.</p>
@@ -279,7 +279,7 @@ GUIDES = [
 <ol class="steps">
   <li>Instala DoSync desde Google Play.</li>
   <li>Ve a <em>Aparatos → Agregar un aparato</em> y escribe "aire". Elige <strong>Aires con control remoto</strong>.</li>
-  <li>Ponle nombre y lugar ("Aire dormitorio", "Dormitorio"). En <em>La señal sale por</em>, elige <strong>Este teléfono</strong> (o tu Broadlink).</li>
+  <li>Ponle nombre y lugar ("Aire cuarto", "Cuarto"). En <em>La señal sale por</em>, elige <strong>Este teléfono</strong> (o tu Broadlink).</li>
   <li>Toca <em>Buscar marca y modelo</em>. La biblioteca tiene <strong>288 aires de 111 marcas</strong>.</li>
   <li>Apunta el teléfono al aire y toca <em>Probar</em>. Si no responde, prueba el modelo siguiente de la misma marca.</li>
 </ol>
@@ -288,7 +288,7 @@ GUIDES = [
 <h2>Qué puedes hacer después</h2>
 <ul>
   <li>Toca la tarjeta para abrir los controles: la temperatura con + y −, el modo (frío, calor, seco, ventilación, automático) y el ventilador.</li>
-  <li>Dilo o escríbelo: <span class="say">pon el aire del dormitorio en 22</span> <span class="say">apaga el aire</span></li>
+  <li>Dilo o escríbelo: <span class="say">pon el aire del cuarto en 22</span> <span class="say">apaga el aire</span></li>
   <li>Rutinas: que se prenda a las 19 de lunes a viernes, o al llegar a casa.</li>
 </ul>
 
@@ -438,10 +438,10 @@ GUIDES = [
       'desc': '"Me voy a dormir", "tengo calor": frases libres que entiende un modelo en tu propia computadora. Tus órdenes no salen de tu casa.',
       'minutes': 4,
       'body': '''
-<p class="lead">"Apaga la luz de la cocina" es fácil. "Me voy a dormir" o "hace mucho calor acá" necesita un modelo de lenguaje. DoSync puede usar uno que corre en tu propia computadora con Ollama: gratis, y tus órdenes no salen de tu casa.</p>
+<p class="lead">"Apaga la luz del living" es fácil. "Me voy a dormir" o "hace mucho calor acá" necesita un modelo de lenguaje. DoSync puede usar uno que corre en tu propia computadora con Ollama: gratis, y tus órdenes no salen de tu casa.</p>
 
 <h2>Primero: quizás no necesites IA</h2>
-<p>DoSync entiende las órdenes simples en el mismo teléfono, sin internet y gratis, en seis idiomas: <span class="say">apaga todo menos la cocina</span> <span class="say">pon el aire del dormitorio en 22</span> <span class="say">¿quedó alguna luz prendida?</span> Con errores de tipeo también. La IA es solo para las frases libres.</p>
+<p>DoSync entiende las órdenes simples en el mismo teléfono, sin internet y gratis, en seis idiomas: <span class="say">apaga todo menos el living</span> <span class="say">pon el aire del cuarto en 22</span> <span class="say">¿quedó alguna luz prendida?</span> Con errores de tipeo también. La IA es solo para las frases libres.</p>
 
 <h2>Tus opciones de IA</h2>
 <ul>
@@ -455,7 +455,7 @@ GUIDES = [
   <li>Instala <strong>Ollama</strong> en una computadora de tu casa (Windows, Mac o Linux) y baja un modelo. Recomendados: <code>qwen3:8b</code> o <code>llama3.1:8b</code>.</li>
   <li>En <em>Settings</em> de Ollama, activa <strong>Expose Ollama to the network</strong>, para que el teléfono la vea.</li>
   <li>En DoSync: <em>Ajustes → Inteligencia artificial → Ollama (en tu computadora)</em>. La app la busca en tu WiFi; si no la encuentra, escribe la dirección de la computadora.</li>
-  <li>Prueba: <span class="say">me voy a dormir</span> <span class="say">hace mucho calor en el dormitorio</span></li>
+  <li>Prueba: <span class="say">me voy a dormir</span> <span class="say">hace mucho calor en el cuarto</span></li>
 </ol>
 
 <h2>Bueno saber</h2>
