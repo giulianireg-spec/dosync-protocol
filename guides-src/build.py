@@ -2,7 +2,7 @@
 """Build the dosync.dev guides: /guides/<slug>/ per language, the /guides/ index and the sitemap.
 
 Run from the repository root: python3 guides-src/build.py  (rewrites guides/ and sitemap.xml).
-Static pages in the "Tecla" style of /app/. The text lives in content.py.
+Static pages in the "Tecla" style of /app/. The text lives in content*.py.
 """
 import html
 import json
@@ -15,9 +15,11 @@ sys.path.insert(0, os.path.dirname(__file__))
 from content import GUIDES as _FIRST  # noqa: E402
 from content_more import GUIDES_MORE  # noqa: E402
 from content_ir import GUIDES_IR  # noqa: E402
+from content_help import GUIDES_HELP  # noqa: E402
 
 # Pillar first, then the ones people search for most.
-GUIDES = GUIDES_IR[:2] + GUIDES_MORE[:3] + _FIRST[:1] + GUIDES_IR[2:] + _FIRST[1:] + GUIDES_MORE[3:]
+GUIDES = (GUIDES_IR[:2] + GUIDES_HELP[:2] + GUIDES_MORE[:3] + _FIRST[:1] + GUIDES_IR[2:] + _FIRST[1:]
+          + GUIDES_MORE[3:] + GUIDES_HELP[2:])
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'guides')
@@ -39,14 +41,14 @@ T = {
          'cta_h': 'Try DoSync, free', 'cta_p': 'A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.',
          'cta_btn': 'Get it on Google Play', 'cta_more': 'More about the app',
          'idx_title': 'DoSync guides: smart home with your phone as the hub',
-         'idx_desc': 'Step-by-step guides: scenes and routines, 10 routines to copy, an old phone as a smart home hub, your AC from your phone, Smart Life, WiZ, Shelly and Hue in one app, and more.',
+         'idx_desc': 'Step-by-step guides: problems and fixes, what to say without AI, scenes and routines, 10 routines to copy, an old phone as a smart home hub, your AC from your phone, Smart Life, WiZ, Shelly and Hue in one app, and more.',
          'privacy': 'Privacy', 'contact': 'Contact', 'note': 'DoSync App is free; its source code is not public.'},
   'es': {'protocol': 'Protocolo', 'concepts': 'Conceptos', 'guides': 'Guías', 'guide': 'Guía', 'min': 'min de lectura',
          'all': 'Todas las guías', 'more': 'Más guías', 'skip': 'Ir al contenido',
          'cta_h': 'Prueba DoSync, gratis', 'cta_p': 'Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.',
          'cta_btn': 'Bajarla de Google Play', 'cta_more': 'Más sobre la app',
          'idx_title': 'Guías de DoSync: casa inteligente con tu teléfono como hub',
-         'idx_desc': 'Guías paso a paso: escenas y rutinas, 10 rutinas para copiar, un teléfono viejo como hub, el aire desde el celular, Smart Life, WiZ, Shelly y Hue en una app, y más.',
+         'idx_desc': 'Guías paso a paso: problemas y soluciones, qué decir sin IA, escenas y rutinas, 10 rutinas para copiar, un teléfono viejo como hub, el aire desde el celular, Smart Life, WiZ, Shelly y Hue en una app, y más.',
          'privacy': 'Privacidad', 'contact': 'Contacto', 'note': 'DoSync App es gratis; su código no es público.'},
 }
 
@@ -59,7 +61,7 @@ a{color:var(--pilot-text);text-decoration:underline;text-decoration-thickness:1.
 a:hover{color:var(--text)}
 .skip-link{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--on-ink);padding:8px 12px;border-radius:6px}
 .skip-link:focus{left:8px}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:var(--plate);padding:1px 6px;border-radius:4px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:var(--plate);padding:1px 6px;border-radius:4px;overflow-wrap:anywhere}
 html[data-lang="es"] [lang="en"]:not(html),html[data-lang="en"] [lang="es"]:not(html){display:none !important}
 nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px;background:color-mix(in srgb,var(--wall) 92%,transparent);backdrop-filter:blur(8px)}
 .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
@@ -81,6 +83,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .eyebrow{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}
 h1{font-size:46px;line-height:1.05;letter-spacing:-1.8px;margin-bottom:22px;font-weight:900}
 h2{font-size:26px;line-height:1.15;letter-spacing:-.8px;margin:44px 0 12px;font-weight:800}
+h2[id]{scroll-margin-top:84px}
 h3{font-size:17px;font-weight:800;margin-bottom:8px}
 p{color:var(--muted);margin-bottom:14px}
 .lead{font-size:19px;line-height:1.6}

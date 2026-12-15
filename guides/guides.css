@@ -6,7 +6,7 @@ a{color:var(--pilot-text);text-decoration:underline;text-decoration-thickness:1.
 a:hover{color:var(--text)}
 .skip-link{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--on-ink);padding:8px 12px;border-radius:6px}
 .skip-link:focus{left:8px}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:var(--plate);padding:1px 6px;border-radius:4px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:var(--plate);padding:1px 6px;border-radius:4px;overflow-wrap:anywhere}
 html[data-lang="es"] [lang="en"]:not(html),html[data-lang="en"] [lang="es"]:not(html){display:none !important}
 nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px;background:color-mix(in srgb,var(--wall) 92%,transparent);backdrop-filter:blur(8px)}
 .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
@@ -28,6 +28,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .eyebrow{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}
 h1{font-size:46px;line-height:1.05;letter-spacing:-1.8px;margin-bottom:22px;font-weight:900}
 h2{font-size:26px;line-height:1.15;letter-spacing:-.8px;margin:44px 0 12px;font-weight:800}
+h2[id]{scroll-margin-top:84px}
 h3{font-size:17px;font-weight:800;margin-bottom:8px}
 p{color:var(--muted);margin-bottom:14px}
 .lead{font-size:19px;line-height:1.6}

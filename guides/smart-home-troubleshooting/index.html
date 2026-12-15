@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart home not working? Common problems and how to fix them · DoSync</title>
+<meta name="description" content="Your lights don&#x27;t show up, a routine didn&#x27;t run, the infrared doesn&#x27;t respond, the app didn&#x27;t understand you. What to check first for each one in DoSync.">
+<link rel="canonical" href="https://dosync.dev/guides/smart-home-troubleshooting/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/smart-home-troubleshooting/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/problemas-y-soluciones-casa-inteligente/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/smart-home-troubleshooting/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="Smart home not working? Common problems and how to fix them · DoSync">
+<meta property="og:description" content="Your lights don&#x27;t show up, a routine didn&#x27;t run, the infrared doesn&#x27;t respond, the app didn&#x27;t understand you. What to check first for each one in DoSync.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/smart-home-troubleshooting/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home not working? Common problems and how to fix them", "description": "Your lights don't show up, a routine didn't run, the infrared doesn't respond, the app didn't understand you. What to check first for each one in DoSync.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-15", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-troubleshooting/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocol</a>
+    <a href="/concepts" class="hide-sm">Concepts</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/problemas-y-soluciones-casa-inteligente/" hreflang="es" aria-current="false">ES</a><a href="/guides/smart-home-troubleshooting/" hreflang="en" aria-current="true">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/">Guides</a> ›</p>
+<article>
+<p class="eyebrow">Guide · 6 min read</p>
+<h1>Smart home not working? Common problems and how to fix them</h1>
+<p class="lead">Find your problem below. Each one lists what to check, starting with the most likely cause.</p>
+<ul>
+  <li><a href="#not-found">It doesn't find my devices</a></li>
+  <li><a href="#stopped">A device stopped responding</a></li>
+  <li><a href="#routine">My routine didn't run</a></li>
+  <li><a href="#arrive">Nothing happens when I get home</a></li>
+  <li><a href="#infrared">The infrared doesn't respond</a></li>
+  <li><a href="#understood">It didn't understand what I wrote</a></li>
+  <li><a href="#hub">It can't find the hub, or the hub stops answering</a></li>
+</ul>
+
+<h2 id="not-found">It doesn't find my devices</h2>
+<ul>
+  <li><strong>Same network:</strong> the phone has to be on the same Wi-Fi as the devices, not on the guest network or on mobile data. Many routers keep the guest network apart from the rest.</li>
+  <li><strong>Turned on:</strong> a smart bulb with the wall switch off isn't on the network.</li>
+  <li><strong>Already working in its own app:</strong> a new device has to be connected to your Wi-Fi with its brand's app first.</li>
+  <li><strong>Some brands need a step of their own:</strong> Smart Life / Tuya asks for a key, Hue for pressing the button on its bridge. Go to <em>Devices → Add a device</em>, type the brand and follow what it says.</li>
+  <li><strong>Still nothing?</strong> If you know its IP (it's in your router or the brand's app), type it under <em>Add a device</em>, in <em>Add by IP</em>.</li>
+</ul>
+
+<h2 id="stopped">A device stopped responding</h2>
+<ul>
+  <li>Check that it responds in its own app. If it doesn't there either, it's the device or the Wi-Fi.</li>
+  <li>The router may have given it another address. Tap <em>Search everything on my WiFi</em>: DoSync finds it at the new one. If it isn't sure, it asks <em>Is it the same device?</em>, and if you say yes it keeps its name, room, scenes and routines.</li>
+  <li>If you're away from home, devices on your network only answer through a <a href="../old-phone-smart-home-hub/">hub</a>.</li>
+</ul>
+
+<h2 id="routine">My routine didn't run</h2>
+<ul>
+  <li><strong>Battery:</strong> Android may have put DoSync to sleep. In the Routines tab, tap <em>Open battery settings</em> and set it to <em>Unrestricted</em>.</li>
+  <li><strong>Exact alarms:</strong> without that permission, a routine may run a few minutes late. Tap <em>Allow exact alarms</em> in the same tab.</li>
+  <li><strong>"Only if…":</strong> if the condition wasn't met, the routine doesn't run. Look at it in the <em>History</em> tab.</li>
+  <li><strong>The home's time:</strong> each home has its own clock. Check it in <em>Settings → Homes</em>.</li>
+  <li><strong>The phone was off:</strong> a routine up to half an hour late still runs. An older one is skipped, so the lights don't turn on at the wrong time.</li>
+  <li><strong>It opens something:</strong> a lock, a gate or an oven waits for you. You get a notice and confirm it in the app.</li>
+</ul>
+
+<h2 id="arrive">Nothing happens when I get home</h2>
+<p>DoSync knows you're home because it finds your devices on the Wi-Fi. So it needs at least one device on your Wi-Fi (infrared or online accounts aren't enough), and it can take about a minute. If your phone stays on mobile data, it doesn't notice until it joins the Wi-Fi.</p>
+
+<h2 id="infrared">The infrared doesn't respond</h2>
+<ul>
+  <li>Point the phone's top edge at the device, from close by, with nothing in between.</li>
+  <li>Try the next model of the same brand. If your brand isn't there, try another: many share the same remote.</li>
+  <li>When one works, tap <strong>Use</strong> and then <strong>Create</strong>.</li>
+  <li>It turns on and off with the same order? That remote has a single power button, so "on" and "off" alternate.</li>
+  <li>Some gates, blinds and fans use radio, not infrared. The phone can't send that. More in <a href="../phone-as-universal-remote/">your phone as a universal remote</a>.</li>
+</ul>
+
+<h2 id="understood">It didn't understand what I wrote</h2>
+<p>Name the device or the room the way they appear in the app: <span class="say">turn off the bedroom light</span> Free-form phrases ("I'm cold") and requests for later ("in 10 minutes") need an AI, which you turn on in <em>Settings → Artificial intelligence</em>. See <a href="../what-to-say-without-ai/">what you can say without AI</a>.</p>
+
+<h2 id="hub">It can't find the hub, or the hub stops answering</h2>
+<ul>
+  <li><strong>When linking:</strong> both have to be on the same Wi-Fi. The code works once, for 10 minutes; if it expired, ask the hub for a new one.</li>
+  <li><strong>It works for a while and then stops:</strong> Android is putting the old phone to sleep. Set DoSync to <em>Unrestricted</em> there and check that the "DoSync hub active" notification is still showing.</li>
+  <li><strong>It restarted:</strong> if the old phone has a PIN, unlock it once. Until then Android doesn't let any app start.</li>
+</ul>
+<p>Every brand's battery setting is in the <a href="https://github.com/giulianireg-spec/dosync-app-beta/blob/main/hub/README.md">hub guide on GitHub</a>.</p>
+
+<p class="note">Still stuck? Write to <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a> with the brand and model, what you did and what the app said.</p>
+</article>
+<aside class="cta">
+  <h2>Try DoSync, free</h2>
+  <p>A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-help">Get it on Google Play</a><a class="btn" href="/app/">More about the app</a></div>
+</aside>
+<h2>More guides</h2>
+<ul class="list"><li><a href="/guides/home-automation-with-your-phone/"><b>Home automation with your phone: start here</b><span>Start a smart home with what you already have: your phone, your Wi-Fi and the remotes in the drawer. What you can control, what you need and where to begin.</span></a></li><li><a href="/guides/phone-as-universal-remote/"><b>Your phone as a universal remote</b><span>If your phone has an infrared emitter, it can replace the remotes for your TV, AC, fan and sound system, and you can control them by voice or with routines.</span></a></li><li><a href="/guides/what-to-say-without-ai/"><b>What you can say without AI</b><span>Lights, AC, TV, blinds, vacuum and questions: the phrases DoSync understands on the phone itself, free and offline, and the ones that need an AI.</span></a></li><li><a href="/guides/smart-home-scenes-and-routines-explained/"><b>Scenes and routines, explained</b><span>A scene is several things at once (&quot;night&quot;); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.</span></a></li><li><a href="/guides/10-smart-home-routines-to-copy/"><b>10 routines to copy</b><span>Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.</span></a></li><li><a href="/guides/smart-home-alerts-while-away/"><b>Alerts while you are away</b><span>Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it&#x27;s locked. What each alert covers, and what it doesn&#x27;t.</span></a></li><li><a href="/guides/old-phone-smart-home-hub/"><b>An old phone as your hub</b><span>Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.</span></a></li><li><a href="/guides/control-tv-from-phone/"><b>Your TV from your phone</b><span>Samsung, LG, Sony, Philips, Android TV, Roku and Fire TV over Wi-Fi, and any TV with a remote by infrared. Volume, apps, inputs, typing a search, and turning it on.</span></a></li><li><a href="/guides/broadlink-learn-any-remote/"><b>Broadlink: every remote over Wi-Fi</b><span>No infrared on your phone? A Broadlink RM covers the TV, the AC and the fan from anywhere in the house, learns buttons from the original remote, and works with DoSync without its app.</span></a></li><li><a href="/guides/home-assistant-alternative-on-your-phone/"><b>A Home Assistant alternative, no server</b><span>Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.</span></a></li><li><a href="/guides/control-air-conditioner-from-phone/"><b>Your AC from your phone (infrared)</b><span>If your phone has an infrared emitter, it&#x27;s already a remote for your AC: 288 models from 111 brands, and you can say &quot;set the bedroom AC to 22&quot;.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-one-app/"><b>Smart Life, WiZ, Shelly and Hue in one app</b><span>Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.</span></a></li><li><a href="/guides/smart-home-local-ai-ollama/"><b>Your home with a local AI (Ollama)</b><span>&quot;I&#x27;m going to bed&quot;, &quot;I&#x27;m hot&quot;: free-form phrases understood by a model running on your own computer. Your commands never leave home.</span></a></li><li><a href="/guides/share-smart-home-with-family/"><b>Your home for the whole family</b><span>Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.</span></a></li><li><a href="/guides/several-homes-and-backup/"><b>Several homes and backups</b><span>Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.</span></a></li><li><a href="/guides/door-motion-temperature-sensors/"><b>Door, motion and temperature sensors</b><span>Sensors turn routines into something useful: the AC off when a window opens, an alert if the fridge warms up. Which ones work with DoSync and how to connect them.</span></a></li><li><a href="/guides/smart-locks-gates-garage-doors/"><b>Locks, gates and garage doors</b><span>How DoSync handles what lets people in: it always asks before opening, also in routines and scenes. Who can open, and how to set up a gate on a relay.</span></a></li><li><a href="/guides/connect-home-assistant-to-dosync/"><b>Connect Home Assistant</b><span>Control what you have in Home Assistant by saying what you want, next to the rest of your devices. The token, what comes along and what stays there.</span></a></li><li><a href="/guides/dosync-hub-raspberry-pi/"><b>The hub on a Raspberry Pi</b><span>A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.</span></a></li><li><a href="/guides/widget-quick-settings-app-lock/"><b>Widget, quick settings and app lock</b><span>Run a scene from the home screen or the quick settings, without opening the app. And lock DoSync with your fingerprint or a PIN so nobody else can use it.</span></a></li></ul>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/">DoSync App</a>
+      <a href="/guides/">Guides</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacy</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App is free; its source code is not public.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

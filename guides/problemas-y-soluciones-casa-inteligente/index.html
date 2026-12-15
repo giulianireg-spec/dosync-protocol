@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Tu casa inteligente no responde? Problemas comunes y cómo resolverlos · DoSync</title>
+<meta name="description" content="No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.">
+<link rel="canonical" href="https://dosync.dev/guides/problemas-y-soluciones-casa-inteligente/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/smart-home-troubleshooting/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/problemas-y-soluciones-casa-inteligente/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/smart-home-troubleshooting/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="¿Tu casa inteligente no responde? Problemas comunes y cómo resolverlos · DoSync">
+<meta property="og:description" content="No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/problemas-y-soluciones-casa-inteligente/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "¿Tu casa inteligente no responde? Problemas comunes y cómo resolverlos", "description": "No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-15", "mainEntityOfPage": "https://dosync.dev/guides/problemas-y-soluciones-casa-inteligente/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Ir al contenido</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocolo</a>
+    <a href="/concepts" class="hide-sm">Conceptos</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Menú de la app">▾</button><div class="nav-drop"><a href="/app/?lang=es">App</a><a href="/guides/?lang=es" class="active">Guías</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/problemas-y-soluciones-casa-inteligente/" hreflang="es" aria-current="true">ES</a><a href="/guides/smart-home-troubleshooting/" hreflang="en" aria-current="false">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/?lang=es">Guías</a> ›</p>
+<article>
+<p class="eyebrow">Guía · 6 min de lectura</p>
+<h1>¿Tu casa inteligente no responde? Problemas comunes y cómo resolverlos</h1>
+<p class="lead">Busca tu problema en la lista. En cada uno está qué revisar, empezando por la causa más común.</p>
+<ul>
+  <li><a href="#no-aparece">No encuentra mis aparatos</a></li>
+  <li><a href="#dejo">Un aparato dejó de responder</a></li>
+  <li><a href="#rutina">Mi rutina no corrió</a></li>
+  <li><a href="#llegar">Al llegar a casa no pasa nada</a></li>
+  <li><a href="#infrarrojo">El infrarrojo no responde</a></li>
+  <li><a href="#entendio">No entendió lo que escribí</a></li>
+  <li><a href="#hub">No encuentra el hub, o el hub deja de responder</a></li>
+</ul>
+
+<h2 id="no-aparece">No encuentra mis aparatos</h2>
+<ul>
+  <li><strong>La misma red:</strong> el teléfono tiene que estar en el mismo WiFi que los aparatos, no en la red de invitados ni con datos móviles. Muchos routers separan la red de invitados del resto.</li>
+  <li><strong>Prendido:</strong> una lámpara inteligente con la llave de la pared apagada no está en la red.</li>
+  <li><strong>Que ya ande en su app:</strong> un aparato nuevo primero se conecta a tu WiFi con la app de su marca.</li>
+  <li><strong>Algunas marcas piden un paso más:</strong> Smart Life / Tuya pide una clave; Hue, apretar el botón de su puente. Ve a <em>Aparatos → Agregar un aparato</em>, escribe la marca y sigue lo que dice.</li>
+  <li><strong>¿Nada todavía?</strong> Si sabes su IP (está en tu router o en la app de la marca), escríbela en <em>Agregar un aparato</em>, donde dice <em>Agregar por IP</em>.</li>
+</ul>
+
+<h2 id="dejo">Un aparato dejó de responder</h2>
+<ul>
+  <li>Prueba si responde en su propia app. Si ahí tampoco, es el aparato o el WiFi.</li>
+  <li>Puede que el router le haya cambiado la dirección. Toca <em>Buscar todo en mi WiFi</em>: DoSync lo encuentra en la nueva. Si no está seguro, pregunta <em>¿Es el mismo aparato?</em>; si dices que sí, conserva su nombre, su lugar, sus escenas y sus rutinas.</li>
+  <li>Si estás fuera de casa, los aparatos de tu red solo responden con un <a href="../telefono-viejo-hub-domotica/">hub</a>.</li>
+</ul>
+
+<h2 id="rutina">Mi rutina no corrió</h2>
+<ul>
+  <li><strong>La batería:</strong> Android puede haber dormido a DoSync. En la pestaña Rutinas, toca <em>Abrir ajustes de batería</em> y déjalo <em>Sin restricciones</em>.</li>
+  <li><strong>Las alarmas exactas:</strong> sin ese permiso, una rutina puede correr unos minutos tarde. Toca <em>Permitir alarmas exactas</em> en la misma pestaña.</li>
+  <li><strong>"Solo si…":</strong> si la condición no se cumplía, la rutina no corre. Míralo en la pestaña <em>Historial</em>.</li>
+  <li><strong>La hora de la casa:</strong> cada hogar tiene su propia hora. Revísala en <em>Ajustes → Hogares</em>.</li>
+  <li><strong>El teléfono estaba apagado:</strong> una rutina atrasada hasta media hora corre igual. Una más vieja se saltea, para que no se prendan las luces a cualquier hora.</li>
+  <li><strong>Abre algo:</strong> una cerradura, un portón o un horno te esperan. Te llega un aviso y lo confirmas en la app.</li>
+</ul>
+
+<h2 id="llegar">Al llegar a casa no pasa nada</h2>
+<p>DoSync sabe que estás en casa porque encuentra tus aparatos en el WiFi. Por eso necesita al menos un aparato en tu WiFi (con infrarrojo o cuentas de internet no alcanza), y puede tardar un minuto. Si tu teléfono sigue con datos móviles, no se entera hasta que se conecta al WiFi.</p>
+
+<h2 id="infrarrojo">El infrarrojo no responde</h2>
+<ul>
+  <li>Apunta el borde de arriba del teléfono al aparato, de cerca y sin nada en el medio.</li>
+  <li>Prueba el modelo siguiente de la misma marca. Si no está tu marca, prueba otra: muchas comparten el control.</li>
+  <li>Cuando uno funcione, toca <strong>Usar</strong> y después <strong>Crear</strong>.</li>
+  <li>¿Se prende y se apaga con la misma orden? Ese control tiene un solo botón de encendido, así que "prender" y "apagar" se alternan.</li>
+  <li>Algunos portones, persianas y ventiladores usan radio, no infrarrojo, y el teléfono no puede mandarla. Más en <a href="../celular-como-control-remoto-universal/">tu celular como control remoto universal</a>.</li>
+</ul>
+
+<h2 id="entendio">No entendió lo que escribí</h2>
+<p>Nombra el aparato o el lugar como aparecen en la app: <span class="say">apaga la luz del cuarto</span> Las frases libres ("tengo frío") y los pedidos para más tarde ("en 10 minutos") necesitan una IA, que activas en <em>Ajustes → Inteligencia artificial</em>. Mira <a href="../que-decirle-sin-ia/">qué le puedes decir sin IA</a>.</p>
+
+<h2 id="hub">No encuentra el hub, o el hub deja de responder</h2>
+<ul>
+  <li><strong>Al vincular:</strong> los dos tienen que estar en el mismo WiFi. El código sirve una vez, por 10 minutos; si venció, pide otro en el hub.</li>
+  <li><strong>Anda un rato y después no:</strong> Android está durmiendo al teléfono viejo. Déjalo ahí <em>Sin restricciones</em> y fíjate que siga la notificación "Hub DoSync activo".</li>
+  <li><strong>Se reinició:</strong> si el teléfono viejo tiene PIN, desbloquéalo una vez. Hasta entonces, Android no deja arrancar ninguna app.</li>
+</ul>
+<p>El ajuste de batería de cada marca está en la <a href="https://github.com/giulianireg-spec/dosync-app-beta/blob/main/hub/LEEME.md">guía del hub en GitHub</a>.</p>
+
+<p class="note">¿Sigue sin andar? Escribe a <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a> con la marca y el modelo, qué hiciste y qué dijo la app.</p>
+</article>
+<aside class="cta">
+  <h2>Prueba DoSync, gratis</h2>
+  <p>Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-help">Bajarla de Google Play</a><a class="btn" href="/app/?lang=es">Más sobre la app</a></div>
+</aside>
+<h2>Más guías</h2>
+<ul class="list"><li><a href="/guides/domotica-con-el-celular/"><b>Domótica con el celular: empieza acá</b><span>Empieza tu casa inteligente con lo que ya tienes: el celular, el WiFi y los controles remotos del cajón. Qué puedes manejar, qué necesitas y por dónde empezar.</span></a></li><li><a href="/guides/celular-como-control-remoto-universal/"><b>Tu celular como control remoto universal</b><span>Si tu celular tiene emisor infrarrojo, puede reemplazar los controles de la tele, el aire, el ventilador y el equipo de música, y los manejas por voz o con rutinas.</span></a></li><li><a href="/guides/que-decirle-sin-ia/"><b>Qué le puedes decir sin IA</b><span>Luces, aire, tele, persianas, aspiradora y preguntas: las frases que DoSync entiende en el mismo teléfono, gratis y sin internet, y las que necesitan una IA.</span></a></li><li><a href="/guides/escenas-y-rutinas-explicado-facil/"><b>Escenas y rutinas, explicado fácil</b><span>Una escena es varias cosas a la vez (&quot;noche&quot;); una rutina hace una escena sola: a una hora, al atardecer, al llegar a casa o cuando cambia un aparato. Cómo armarlas en DoSync.</span></a></li><li><a href="/guides/10-rutinas-para-tu-casa-inteligente/"><b>10 rutinas para copiar</b><span>Buenas noches, la luz del frente al atardecer, al salir de casa, el aire al llegar, terminó el lavarropas, se abrió una ventana… Diez rutinas, cada una con cómo armarla.</span></a></li><li><a href="/guides/avisos-de-seguridad-cuando-no-estas/"><b>Avisos cuando no estás</b><span>Que te avise si la casa se queda sin luz o sin internet, si una cámara de seguridad se desconecta, o si la puerta se abre con la llave puesta. Qué cubre cada aviso y qué no.</span></a></li><li><a href="/guides/telefono-viejo-hub-domotica/"><b>Un teléfono viejo como hub</b><span>Dale una segunda vida al teléfono del cajón: enchufado en casa, maneja tus luces, el aire y los enchufes aunque no estés. Sin comprar nada y sin servidor.</span></a></li><li><a href="/guides/controlar-la-tele-desde-el-celular/"><b>La tele desde el celular</b><span>Samsung, LG, Sony, Philips, Android TV, Roku y Fire TV por WiFi, y cualquier tele con control por infrarrojo. Volumen, apps, entradas, escribir en el buscador y prenderla.</span></a></li><li><a href="/guides/broadlink-aprender-cualquier-control/"><b>Broadlink: todos los controles por WiFi</b><span>¿Tu celular no tiene infrarrojo? Un Broadlink RM cubre la tele, el aire y el ventilador desde cualquier parte de la casa, aprende botones del control original y anda con DoSync sin su app.</span></a></li><li><a href="/guides/alternativa-home-assistant-en-el-telefono/"><b>Alternativa a Home Assistant, sin servidor</b><span>Home Assistant es ideal si quieres un servidor. Si solo quieres manejar luces, aires y enchufes diciendo lo que quieres, tu teléfono puede ser el hub.</span></a></li><li><a href="/guides/controlar-aire-acondicionado-desde-el-celular/"><b>El aire desde el celular (infrarrojo)</b><span>Si tu teléfono tiene emisor infrarrojo, ya es el control de tu aire: 288 modelos de 111 marcas, y puedes decir &quot;pon el aire del cuarto en 22&quot;.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-una-app/"><b>Smart Life, WiZ, Shelly y Hue en una app</b><span>¿Cuatro marcas, cuatro apps? DoSync las junta en una pantalla y las manejas diciendo lo que quieres. Cómo agregar cada una.</span></a></li><li><a href="/guides/domotica-ia-local-ollama/"><b>Tu casa con una IA local (Ollama)</b><span>&quot;Me voy a dormir&quot;, &quot;tengo calor&quot;: frases libres que entiende un modelo en tu propia computadora. Tus órdenes no salen de tu casa.</span></a></li><li><a href="/guides/compartir-casa-inteligente-con-la-familia/"><b>Tu casa para toda la familia</b><span>Invita a alguien a tu hogar con un código de un solo uso, o vincula varios teléfonos al mismo hub para que todos manejen los mismos aparatos. Sin cuentas ni contraseñas compartidas.</span></a></li><li><a href="/guides/varias-casas-y-respaldo/"><b>Varias casas y respaldo</b><span>Tu casa y la casa de la playa en una app, cada una con sus aparatos, rutinas y su propia hora. Y cómo pasar todo a un teléfono nuevo con un respaldo cifrado.</span></a></li><li><a href="/guides/sensores-puerta-movimiento-temperatura/"><b>Sensores de puerta, movimiento y temperatura</b><span>Los sensores hacen útiles a las rutinas: el aire se apaga si abres la ventana, te avisa si se calienta la heladera. Cuáles andan con DoSync y cómo conectarlos.</span></a></li><li><a href="/guides/cerraduras-portones-y-puertas/"><b>Cerraduras, portones y puertas</b><span>Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.</span></a></li><li><a href="/guides/conectar-home-assistant-a-dosync/"><b>Conectar Home Assistant</b><span>Maneja lo que tienes en Home Assistant diciendo lo que quieres, junto al resto de tus aparatos. El token, qué viene y qué se queda allá.</span></a></li><li><a href="/guides/hub-dosync-raspberry-pi/"><b>El hub en una Raspberry Pi</b><span>Una computadora chica que queda en casa, corre tus rutinas y te responde desde donde estés. Qué necesitas, el comando y cómo vincular tus teléfonos.</span></a></li><li><a href="/guides/widget-ajustes-rapidos-y-bloqueo/"><b>Widget, ajustes rápidos y bloqueo</b><span>Haz una escena desde la pantalla de inicio o los ajustes rápidos, sin abrir la app. Y bloquea DoSync con tu huella o un PIN para que no lo use nadie más.</span></a></li></ul>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/?lang=es">DoSync App</a>
+      <a href="/guides/?lang=es">Guías</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacidad</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contacto</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App es gratis; su código no es público.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

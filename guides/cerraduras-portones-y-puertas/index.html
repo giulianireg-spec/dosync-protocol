@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cerraduras, portones y puertas: manéjalos desde el celular sin sorpresas · DoSync</title>
+<meta name="description" content="Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.">
+<link rel="canonical" href="https://dosync.dev/guides/cerraduras-portones-y-puertas/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/smart-locks-gates-garage-doors/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/cerraduras-portones-y-puertas/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/smart-locks-gates-garage-doors/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="Cerraduras, portones y puertas: manéjalos desde el celular sin sorpresas · DoSync">
+<meta property="og:description" content="Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/cerraduras-portones-y-puertas/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cerraduras, portones y puertas: manéjalos desde el celular sin sorpresas", "description": "Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-15", "mainEntityOfPage": "https://dosync.dev/guides/cerraduras-portones-y-puertas/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Ir al contenido</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocolo</a>
+    <a href="/concepts" class="hide-sm">Conceptos</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Menú de la app">▾</button><div class="nav-drop"><a href="/app/?lang=es">App</a><a href="/guides/?lang=es" class="active">Guías</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/cerraduras-portones-y-puertas/" hreflang="es" aria-current="true">ES</a><a href="/guides/smart-locks-gates-garage-doors/" hreflang="en" aria-current="false">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/?lang=es">Guías</a> ›</p>
+<article>
+<p class="eyebrow">Guía · 4 min de lectura</p>
+<h1>Cerraduras, portones y puertas: manéjalos desde el celular sin sorpresas</h1>
+<p class="lead">Una luz que se prende por error molesta. Un portón que se abre por error es un problema. Por eso DoSync trata distinto a todo lo que deja entrar a alguien: <strong>pregunta antes de abrir, siempre</strong>.</p>
+
+<h2>Qué pregunta y qué no</h2>
+<ul>
+  <li><strong>Pregunta:</strong> destrabar una cerradura, abrir un portón o un garage, desarmar una alarma.</li>
+  <li><strong>No pregunta:</strong> cerrar, trabar, detener, armar. Lo seguro pasa directo.</li>
+  <li>No importa de dónde vino la orden: escrita, por voz, una escena, una rutina o una IA. Todas te esperan.</li>
+</ul>
+<p>El pedido aparece en la pestaña Casa como <em>Esperando tu confirmación</em>. Vence a los 15 minutos: una puerta que pediste a las 7 no se abre a las 7:30.</p>
+
+<h2>Cuáles puedes conectar</h2>
+<ul>
+  <li><strong>Cerraduras:</strong> Nuki, tedee, SwitchBot, y las que tengas en Home Assistant, SmartThings o Zigbee2MQTT.</li>
+  <li><strong>Portones y garages:</strong> Tailwind, Somfy TaHoma, y cualquier motor que manejes con un relé (Shelly, Sonoff, Tasmota, Smart Life).</li>
+</ul>
+<p>Busca el tuyo en <em>Aparatos → Agregar un aparato</em>.</p>
+
+<h2>Un portón con un relé: algo para revisar</h2>
+<p>Un Shelly conectado al motor del portón es un enchufe para la app. DoSync se guía por el nombre: si dice "portón", "garage", "puerta" o algo parecido, pregunta antes de hacer nada. Si le pusiste "Relé 1", no puede saberlo.</p>
+<ol class="steps">
+  <li>Abre su tarjeta en <em>Mis aparatos</em>.</li>
+  <li>Ponle un nombre claro, como "Portón del patio".</li>
+  <li>Fíjate que <strong>Pedir confirmación</strong> esté activado. Puedes activarlo en cualquier enchufe o relé.</li>
+</ol>
+<p class="note">Si el mismo pulso abre y cierra el portón, la app no sabe cuál de las dos va a hacer, así que pregunta siempre. Para saber si está abierto, suma un <a href="../sensores-puerta-movimiento-temperatura/">sensor de puerta</a>.</p>
+
+<h2>En escenas y rutinas</h2>
+<ul>
+  <li>"Noche" puede <strong>cerrar con llave</strong> sola: eso no pregunta.</li>
+  <li>Si una escena incluye abrir algo, hace todo lo demás y esa parte te espera.</li>
+  <li>Una rutina que abre a cierta hora no abre: te manda un aviso y lo confirmas en la app. Es a propósito: una orden que nadie está mirando no abre tu casa.</li>
+</ul>
+
+<h2>Las demás personas de la casa</h2>
+<p>Con un <a href="../telefono-viejo-hub-domotica/">hub</a>, cada teléfono vinculado es <em>dueño</em> o <em>miembro</em>. Un miembro no puede destrabar ni abrir hasta que un dueño activa <em>Puede abrir cerraduras, portones y desarmar la alarma</em> para su teléfono. Y solo los dueños ven quién hizo qué.</p>
+
+<h2>Si alguien agarra tu teléfono</h2>
+<p>Activa <em>Ajustes → Bloqueo de la app</em>: DoSync pide tu huella, tu cara o un PIN antes de mostrar tu casa. <a href="../widget-ajustes-rapidos-y-bloqueo/">Cómo activarlo</a>.</p>
+
+<h2>Bueno saber</h2>
+<ul>
+  <li>¿Quieres que te avise cuando se abre una puerta? Está en <a href="../avisos-de-seguridad-cuando-no-estas/">avisos cuando no estás</a>.</li>
+  <li>Guarda una llave de las de siempre. Sin luz o sin internet, ninguna app te garantiza abrir.</li>
+  <li>La mayoría de las cerraduras están probadas contra simuladores de sus interfaces oficiales: <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">cobertura por marca</a>.</li>
+</ul>
+</article>
+<aside class="cta">
+  <h2>Prueba DoSync, gratis</h2>
+  <p>Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-doors">Bajarla de Google Play</a><a class="btn" href="/app/?lang=es">Más sobre la app</a></div>
+</aside>
+<h2>Más guías</h2>
+<ul class="list"><li><a href="/guides/domotica-con-el-celular/"><b>Domótica con el celular: empieza acá</b><span>Empieza tu casa inteligente con lo que ya tienes: el celular, el WiFi y los controles remotos del cajón. Qué puedes manejar, qué necesitas y por dónde empezar.</span></a></li><li><a href="/guides/celular-como-control-remoto-universal/"><b>Tu celular como control remoto universal</b><span>Si tu celular tiene emisor infrarrojo, puede reemplazar los controles de la tele, el aire, el ventilador y el equipo de música, y los manejas por voz o con rutinas.</span></a></li><li><a href="/guides/problemas-y-soluciones-casa-inteligente/"><b>Problemas y soluciones</b><span>No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.</span></a></li><li><a href="/guides/que-decirle-sin-ia/"><b>Qué le puedes decir sin IA</b><span>Luces, aire, tele, persianas, aspiradora y preguntas: las frases que DoSync entiende en el mismo teléfono, gratis y sin internet, y las que necesitan una IA.</span></a></li><li><a href="/guides/escenas-y-rutinas-explicado-facil/"><b>Escenas y rutinas, explicado fácil</b><span>Una escena es varias cosas a la vez (&quot;noche&quot;); una rutina hace una escena sola: a una hora, al atardecer, al llegar a casa o cuando cambia un aparato. Cómo armarlas en DoSync.</span></a></li><li><a href="/guides/10-rutinas-para-tu-casa-inteligente/"><b>10 rutinas para copiar</b><span>Buenas noches, la luz del frente al atardecer, al salir de casa, el aire al llegar, terminó el lavarropas, se abrió una ventana… Diez rutinas, cada una con cómo armarla.</span></a></li><li><a href="/guides/avisos-de-seguridad-cuando-no-estas/"><b>Avisos cuando no estás</b><span>Que te avise si la casa se queda sin luz o sin internet, si una cámara de seguridad se desconecta, o si la puerta se abre con la llave puesta. Qué cubre cada aviso y qué no.</span></a></li><li><a href="/guides/telefono-viejo-hub-domotica/"><b>Un teléfono viejo como hub</b><span>Dale una segunda vida al teléfono del cajón: enchufado en casa, maneja tus luces, el aire y los enchufes aunque no estés. Sin comprar nada y sin servidor.</span></a></li><li><a href="/guides/controlar-la-tele-desde-el-celular/"><b>La tele desde el celular</b><span>Samsung, LG, Sony, Philips, Android TV, Roku y Fire TV por WiFi, y cualquier tele con control por infrarrojo. Volumen, apps, entradas, escribir en el buscador y prenderla.</span></a></li><li><a href="/guides/broadlink-aprender-cualquier-control/"><b>Broadlink: todos los controles por WiFi</b><span>¿Tu celular no tiene infrarrojo? Un Broadlink RM cubre la tele, el aire y el ventilador desde cualquier parte de la casa, aprende botones del control original y anda con DoSync sin su app.</span></a></li><li><a href="/guides/alternativa-home-assistant-en-el-telefono/"><b>Alternativa a Home Assistant, sin servidor</b><span>Home Assistant es ideal si quieres un servidor. Si solo quieres manejar luces, aires y enchufes diciendo lo que quieres, tu teléfono puede ser el hub.</span></a></li><li><a href="/guides/controlar-aire-acondicionado-desde-el-celular/"><b>El aire desde el celular (infrarrojo)</b><span>Si tu teléfono tiene emisor infrarrojo, ya es el control de tu aire: 288 modelos de 111 marcas, y puedes decir &quot;pon el aire del cuarto en 22&quot;.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-una-app/"><b>Smart Life, WiZ, Shelly y Hue en una app</b><span>¿Cuatro marcas, cuatro apps? DoSync las junta en una pantalla y las manejas diciendo lo que quieres. Cómo agregar cada una.</span></a></li><li><a href="/guides/domotica-ia-local-ollama/"><b>Tu casa con una IA local (Ollama)</b><span>&quot;Me voy a dormir&quot;, &quot;tengo calor&quot;: frases libres que entiende un modelo en tu propia computadora. Tus órdenes no salen de tu casa.</span></a></li><li><a href="/guides/compartir-casa-inteligente-con-la-familia/"><b>Tu casa para toda la familia</b><span>Invita a alguien a tu hogar con un código de un solo uso, o vincula varios teléfonos al mismo hub para que todos manejen los mismos aparatos. Sin cuentas ni contraseñas compartidas.</span></a></li><li><a href="/guides/varias-casas-y-respaldo/"><b>Varias casas y respaldo</b><span>Tu casa y la casa de la playa en una app, cada una con sus aparatos, rutinas y su propia hora. Y cómo pasar todo a un teléfono nuevo con un respaldo cifrado.</span></a></li><li><a href="/guides/sensores-puerta-movimiento-temperatura/"><b>Sensores de puerta, movimiento y temperatura</b><span>Los sensores hacen útiles a las rutinas: el aire se apaga si abres la ventana, te avisa si se calienta la heladera. Cuáles andan con DoSync y cómo conectarlos.</span></a></li><li><a href="/guides/conectar-home-assistant-a-dosync/"><b>Conectar Home Assistant</b><span>Maneja lo que tienes en Home Assistant diciendo lo que quieres, junto al resto de tus aparatos. El token, qué viene y qué se queda allá.</span></a></li><li><a href="/guides/hub-dosync-raspberry-pi/"><b>El hub en una Raspberry Pi</b><span>Una computadora chica que queda en casa, corre tus rutinas y te responde desde donde estés. Qué necesitas, el comando y cómo vincular tus teléfonos.</span></a></li><li><a href="/guides/widget-ajustes-rapidos-y-bloqueo/"><b>Widget, ajustes rápidos y bloqueo</b><span>Haz una escena desde la pantalla de inicio o los ajustes rápidos, sin abrir la app. Y bloquea DoSync con tu huella o un PIN para que no lo use nadie más.</span></a></li></ul>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/?lang=es">DoSync App</a>
+      <a href="/guides/?lang=es">Guías</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacidad</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contacto</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App es gratis; su código no es público.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

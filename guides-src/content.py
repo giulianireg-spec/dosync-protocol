@@ -50,8 +50,9 @@ GUIDES = [
 <ol class="steps">
   <li><strong>Install DoSync on the old phone</strong> from Google Play (or the APK from GitHub, which doesn't need a Google account).</li>
   <li><strong>Turn on hub mode:</strong> Settings → DoSync hub → This phone as a hub → <em>Use as hub</em>. Allow notifications, and set DoSync to <em>Unrestricted</em> in the battery settings the app opens. Otherwise Android may put the hub to sleep.</li>
-  <li><strong>Link your everyday phone:</strong> on the same Wi-Fi, point its camera at the QR code on the old phone, or type the 16-character code in Settings → DoSync hub → Link a hub. The code works once, for 10 minutes.</li>
-  <li><strong>Hand your devices over:</strong> on your everyday phone, Settings → DoSync hub → <em>Choose which devices the hub controls</em>. Only the devices you hand over can be controlled from outside.</li>
+  <li><strong>Link your everyday phone:</strong> the old phone asks whether it's an owner's or a member's. Choose <em>Owner</em> for yours: an owner decides what the hub controls and can open locks and gates. Then, on the same Wi-Fi, point its camera at the QR code on the old phone, or type the 16-character code in Settings → DoSync hub → Link a hub. The code works once, for 10 minutes.</li>
+  <li><strong>Hand your devices over:</strong> on your everyday phone, Settings → DoSync hub → <em>Choose which devices the hub controls</em>. The devices on your network that you hand over can be controlled from outside; the ones from an online account (SmartThings, LG ThinQ…) already could. Android TV, Fire TV and Bosch devices can't be handed over: they stay on the phone.</li>
+  <li><strong>Someone else at home?</strong> Tap <em>Link another phone</em> on the old phone and choose <em>Member</em>: they use the devices, and need your permission to open a lock or a gate.</li>
   <li><strong>Devices added on the old phone itself?</strong> Share them from there with <em>Share this phone's devices</em>, and every linked phone sees them.</li>
 </ol>
 
@@ -102,8 +103,9 @@ GUIDES = [
 <ol class="steps">
   <li><strong>Instala DoSync en el teléfono viejo</strong> desde Google Play (o el APK de GitHub, que no necesita cuenta de Google).</li>
   <li><strong>Activa el modo hub:</strong> Ajustes → Hub DoSync → Este teléfono como hub → <em>Usar como hub</em>. Permite las notificaciones y pon DoSync en <em>Sin restricciones</em> en los ajustes de batería que abre la app. Si no, Android puede dormir el hub.</li>
-  <li><strong>Vincula tu teléfono de siempre:</strong> en el mismo WiFi, apunta la cámara al QR del teléfono viejo, o escribe el código de 16 caracteres en Ajustes → Hub DoSync → Vincular un hub. El código sirve una vez, por 10 minutos.</li>
-  <li><strong>Pásale tus aparatos:</strong> en tu teléfono de siempre, Ajustes → Hub DoSync → <em>Elegir qué aparatos maneja el hub</em>. Solo los aparatos que le pases se pueden manejar desde afuera.</li>
+  <li><strong>Vincula tu teléfono de siempre:</strong> el teléfono viejo te pregunta si es de un dueño o de un miembro. Elige <em>Dueño</em> para el tuyo: el dueño decide qué maneja el hub y puede abrir cerraduras y portones. Después, en el mismo WiFi, apunta la cámara al QR del teléfono viejo, o escribe el código de 16 caracteres en Ajustes → Hub DoSync → Vincular un hub. El código sirve una vez, por 10 minutos.</li>
+  <li><strong>Pásale tus aparatos:</strong> en tu teléfono de siempre, Ajustes → Hub DoSync → <em>Elegir qué aparatos maneja el hub</em>. Los aparatos de tu red que le pases se pueden manejar desde afuera; los de una cuenta de internet (SmartThings, LG ThinQ…) ya se podían. Las teles con Android TV, los Fire TV y Bosch no se pueden pasar: quedan en el teléfono.</li>
+  <li><strong>¿Alguien más en casa?</strong> Toca <em>Vincular otro teléfono</em> en el teléfono viejo y elige <em>Miembro</em>: usa los aparatos, y necesita tu permiso para abrir una cerradura o un portón.</li>
   <li><strong>¿Agregaste aparatos en el mismo teléfono viejo?</strong> Compártelos desde ahí con <em>Compartir aparatos de este teléfono</em>, y los ven todos los teléfonos vinculados.</li>
 </ol>
 
@@ -142,7 +144,7 @@ GUIDES = [
   <div class="card"><h3>DoSync</h3><ul>
     <li>An Android app: the phone is the hub</li>
     <li>Fewer integrations, the most common brands</li>
-    <li>You type or say what you want: "turn off everything except the kitchen"</li>
+    <li>You type or say what you want: "turn off all the lights and lock the doors"</li>
     <li>Nothing to maintain; it updates from Google Play</li>
   </ul></div>
 </div>
@@ -161,10 +163,10 @@ GUIDES = [
   <li>You want dashboards, energy graphs and complex automations with many conditions.</li>
   <li>You enjoy tinkering: that's half the fun of Home Assistant.</li>
 </ul>
-<p>They're not enemies either: DoSync can connect to your Home Assistant (Settings → Accounts) and control what's in it in plain words.</p>
+<p>They're not enemies either: DoSync can connect to your Home Assistant and control what's in it in plain words. <a href="../connect-home-assistant-to-dosync/">How to connect Home Assistant, step by step</a>.</p>
 
 <h2>"But a phone leaves the house"</h2>
-<p>True: that's why DoSync has an optional hub. An old Android phone left at home, plugged in, runs the routines and answers from outside through an encrypted relay. No server to install: <a href="../old-phone-smart-home-hub/">turn an old phone into your hub</a>. If you do have a Raspberry Pi, the same hub installs there with one command.</p>
+<p>True: that's why DoSync has an optional hub. An old Android phone left at home, plugged in, runs the routines and answers from outside through an encrypted relay. No server to install: <a href="../old-phone-smart-home-hub/">turn an old phone into your hub</a>. If you do have a Raspberry Pi, <a href="../dosync-hub-raspberry-pi/">the same hub installs there with one command</a>.</p>
 
 <h2>Honest note</h2>
 <p>DoSync is younger and smaller than Home Assistant. What's tested with real devices and what only against simulators is listed openly: <a href="{COVERAGE}">coverage by brand</a>. There's a demo home in the app if you want to try it without any device.</p>
@@ -190,7 +192,7 @@ GUIDES = [
   <div class="card"><h3>DoSync</h3><ul>
     <li>Una app de Android: el teléfono es el hub</li>
     <li>Menos integraciones, las marcas más comunes</li>
-    <li>Escribes o dices lo que quieres: "apaga todo menos el living"</li>
+    <li>Escribes o dices lo que quieres: "apaga todas las luces y cierra las cerraduras"</li>
     <li>Nada que mantener; se actualiza desde Google Play</li>
   </ul></div>
 </div>
@@ -209,10 +211,10 @@ GUIDES = [
   <li>Quieres paneles, gráficos de consumo y automatizaciones complejas con muchas condiciones.</li>
   <li>Te gusta trastear: es la mitad de la gracia de Home Assistant.</li>
 </ul>
-<p>Tampoco son enemigos: DoSync se puede conectar a tu Home Assistant (Ajustes → Cuentas) y manejar lo que tienes ahí diciendo lo que quieres.</p>
+<p>Tampoco son enemigos: DoSync se puede conectar a tu Home Assistant y manejar lo que tienes ahí diciendo lo que quieres. <a href="../conectar-home-assistant-a-dosync/">Cómo conectar Home Assistant, paso a paso</a>.</p>
 
 <h2>"Pero el teléfono sale de casa"</h2>
-<p>Cierto: por eso DoSync tiene un hub opcional. Un Android viejo que queda en casa, enchufado, corre las rutinas y responde desde afuera por un relevo cifrado. Sin instalar un servidor: <a href="../telefono-viejo-hub-domotica/">convierte un teléfono viejo en tu hub</a>. Si tienes una Raspberry Pi, el mismo hub se instala ahí con un comando.</p>
+<p>Cierto: por eso DoSync tiene un hub opcional. Un Android viejo que queda en casa, enchufado, corre las rutinas y responde desde afuera por un relevo cifrado. Sin instalar un servidor: <a href="../telefono-viejo-hub-domotica/">convierte un teléfono viejo en tu hub</a>. Si tienes una Raspberry Pi, <a href="../hub-dosync-raspberry-pi/">el mismo hub se instala ahí con un comando</a>.</p>
 
 <h2>Nota honesta</h2>
 <p>DoSync es más nuevo y más chico que Home Assistant. Qué está probado con aparatos reales y qué solo contra simuladores está publicado: <a href="{COVERAGE}">cobertura por marca</a>. La app tiene una casa de demostración para probarla sin ningún aparato.</p>
@@ -241,16 +243,16 @@ GUIDES = [
   <li>Install DoSync from Google Play.</li>
   <li>Go to <em>Devices → Add a device</em> and type "air". Choose <strong>Air conditioners with a remote</strong>.</li>
   <li>Give it a name and a room ("Bedroom AC", "Bedroom"). Under <em>The signal goes out through</em>, pick <strong>This phone</strong> (or your Broadlink).</li>
-  <li>Tap <em>Find brand and model</em>. The library has <strong>288 air conditioners from 111 brands</strong>.</li>
-  <li>Point the phone at the AC and tap <em>Test</em>. If it doesn't respond, try the next model of the same brand.</li>
+  <li>Tap <em>Find brand and model</em> and type your brand: the list doesn't show them all at first. The library has <strong>288 air conditioners from 111 brands</strong>.</li>
+  <li>Point the phone at the AC and tap <em>Test</em>: it turns on in cool mode at 24°. If it doesn't respond, try the next model. When it does, tap <strong>Use</strong> and then <strong>Create</strong>.</li>
 </ol>
-<p class="note">Brand not listed? Many brands use another brand's remote: Midea, Carrier and Gree codes work on lots of them.</p>
+<p class="note">Brand not listed? Many brands use another brand's remote: Midea, Carrier and Gree codes work on lots of them (Surrey and BGH, for example).</p>
 
 <h2>What you can do then</h2>
 <ul>
   <li>Tap the card to open its controls: temperature with + and −, mode (cool, heat, dry, fan, auto) and fan speed.</li>
   <li>Say or type it: <span class="say">set the bedroom AC to 22</span> <span class="say">turn off the AC</span></li>
-  <li>Routines: turn it on at 7 PM on weekdays, or when you get home.</li>
+  <li>Routines: turn it on at 7 PM on weekdays, or when you get home (with a Broadlink, or a phone left pointing at the AC).</li>
 </ul>
 
 <h2>Good to know</h2>
@@ -280,8 +282,8 @@ GUIDES = [
   <li>Instala DoSync desde Google Play.</li>
   <li>Ve a <em>Aparatos → Agregar un aparato</em> y escribe "aire". Elige <strong>Aires con control remoto</strong>.</li>
   <li>Ponle nombre y lugar ("Aire cuarto", "Cuarto"). En <em>La señal sale por</em>, elige <strong>Este teléfono</strong> (o tu Broadlink).</li>
-  <li>Toca <em>Buscar marca y modelo</em>. La biblioteca tiene <strong>288 aires de 111 marcas</strong>.</li>
-  <li>Apunta el teléfono al aire y toca <em>Probar</em>. Si no responde, prueba el modelo siguiente de la misma marca.</li>
+  <li>Toca <em>Buscar marca y modelo</em> y escribe tu marca: la lista solo muestra las primeras. La biblioteca tiene <strong>288 aires de 111 marcas</strong>.</li>
+  <li>Apunta el teléfono al aire y toca <em>Probar</em>: se prende en frío a 24°. Si no responde, prueba el modelo siguiente. Cuando responda, toca <strong>Usar</strong> y después <strong>Crear</strong>.</li>
 </ol>
 <p class="note">¿No está tu marca? Muchas marcas usan el control de otra: los códigos de Midea, Carrier y Gree andan en un montón (Surrey y BGH, por ejemplo).</p>
 
@@ -289,7 +291,7 @@ GUIDES = [
 <ul>
   <li>Toca la tarjeta para abrir los controles: la temperatura con + y −, el modo (frío, calor, seco, ventilación, automático) y el ventilador.</li>
   <li>Dilo o escríbelo: <span class="say">pon el aire del cuarto en 22</span> <span class="say">apaga el aire</span></li>
-  <li>Rutinas: que se prenda a las 19 de lunes a viernes, o al llegar a casa.</li>
+  <li>Rutinas: que se prenda a las 19 de lunes a viernes, o al llegar a casa (con un Broadlink, o un teléfono que quede apuntando al aire).</li>
 </ul>
 
 <h2>Bueno saber</h2>
@@ -339,7 +341,7 @@ GUIDES = [
 
 <h2>Then: talk to all of them at once</h2>
 <ul>
-  <li>Rooms: put each device in its room, and <span class="say">turn off the living room</span> works whatever the brand.</li>
+  <li>Rooms: put each device in its room, and <span class="say">turn off everything in the living room</span> works whatever the brand.</li>
   <li>Scenes: "night" turns off the Hue, the WiZ and the Smart Life plug together.</li>
   <li>Routines: at 11 PM, or when you get home.</li>
 </ul>
@@ -381,7 +383,7 @@ GUIDES = [
 
 <h2>Después: háblales a todas juntas</h2>
 <ul>
-  <li>Lugares: pon cada aparato en su cuarto, y <span class="say">apaga el living</span> anda sea de la marca que sea.</li>
+  <li>Lugares: pon cada aparato en su cuarto, y <span class="say">apaga todo en el living</span> anda sea de la marca que sea.</li>
   <li>Escenas: "noche" apaga la Hue, la WiZ y el enchufe Smart Life a la vez.</li>
   <li>Rutinas: a las 23, o al llegar a casa.</li>
 </ul>
@@ -402,10 +404,10 @@ GUIDES = [
       'desc': '"I\'m going to bed", "I\'m hot": free-form phrases understood by a model running on your own computer. Your commands never leave home.',
       'minutes': 4,
       'body': '''
-<p class="lead">"Turn off the kitchen light" is easy. "I'm going to bed" or "it's too hot in here" needs a language model. DoSync can use one running on your own computer with Ollama: free, and your commands never leave your home.</p>
+<p class="lead">"Turn off the living room light" is easy. "I'm going to bed" or "it's too hot in here" needs a language model. DoSync can use one running on your own computer with Ollama: free, and your commands never leave your home.</p>
 
 <h2>First: you may not need AI at all</h2>
-<p>DoSync understands simple commands on the phone itself, offline and free, in six languages: <span class="say">turn off everything except the kitchen</span> <span class="say">set the bedroom AC to 22</span> <span class="say">is any light still on?</span> Typos too. AI is only for free-form phrases.</p>
+<p>DoSync understands simple commands on the phone itself, offline and free, in six languages: <span class="say">turn off everything in the living room</span> <span class="say">set the bedroom AC to 22</span> <span class="say">is any light still on?</span> Typos too. AI is for free-form phrases and for requests like "turn off everything except the living room". <a href="../what-to-say-without-ai/">What you can say without AI</a>.</p>
 
 <h2>Your AI options</h2>
 <ul>
@@ -418,7 +420,7 @@ GUIDES = [
 <ol class="steps">
   <li>Install <strong>Ollama</strong> on a computer at home (Windows, Mac or Linux) and download a model. Recommended: <code>qwen3:8b</code> or <code>llama3.1:8b</code>.</li>
   <li>In Ollama's <em>Settings</em>, turn on <strong>Expose Ollama to the network</strong>, so the phone can reach it.</li>
-  <li>In DoSync: <em>Settings → Artificial intelligence → Ollama (on your computer)</em>. The app looks for it on your Wi-Fi; if it doesn't find it, type the computer's address.</li>
+  <li>In DoSync: <em>Settings → Artificial intelligence → Ollama (on your computer)</em>. Tap <strong>Search the Wi-Fi</strong>; if it doesn't find it, type the computer's address. Then tap <strong>Save and test</strong>.</li>
   <li>Try it: <span class="say">I'm going to bed</span> <span class="say">it's too hot in the bedroom</span></li>
 </ol>
 
@@ -427,7 +429,7 @@ GUIDES = [
   <li>The computer has to be on and on the same Wi-Fi. When it isn't, simple commands keep working on the phone.</li>
   <li>An 8B model runs well on a recent computer with 16 GB of RAM; a graphics card makes it faster.</li>
   <li>Web searches ("what's the weather?") still need a cloud AI.</li>
-  <li>Whatever the AI understands, anything that opens something (doors, gates, locks) asks for your confirmation first.</li>
+  <li>Whatever the AI understands, anything that opens something (doors, gates, locks) or turns on something hot (an oven, a heater) asks for your confirmation first.</li>
 </ul>
 ''',
     },
@@ -441,7 +443,7 @@ GUIDES = [
 <p class="lead">"Apaga la luz del living" es fácil. "Me voy a dormir" o "hace mucho calor acá" necesita un modelo de lenguaje. DoSync puede usar uno que corre en tu propia computadora con Ollama: gratis, y tus órdenes no salen de tu casa.</p>
 
 <h2>Primero: quizás no necesites IA</h2>
-<p>DoSync entiende las órdenes simples en el mismo teléfono, sin internet y gratis, en seis idiomas: <span class="say">apaga todo menos el living</span> <span class="say">pon el aire del cuarto en 22</span> <span class="say">¿quedó alguna luz prendida?</span> Con errores de tipeo también. La IA es solo para las frases libres.</p>
+<p>DoSync entiende las órdenes simples en el mismo teléfono, sin internet y gratis, en seis idiomas: <span class="say">apaga todo en el living</span> <span class="say">pon el aire del cuarto en 22</span> <span class="say">¿quedó alguna luz prendida?</span> Con errores de tipeo también. La IA es para las frases libres y para pedidos como "apaga todo menos el living". <a href="../que-decirle-sin-ia/">Qué le puedes decir sin IA</a>.</p>
 
 <h2>Tus opciones de IA</h2>
 <ul>
@@ -454,7 +456,7 @@ GUIDES = [
 <ol class="steps">
   <li>Instala <strong>Ollama</strong> en una computadora de tu casa (Windows, Mac o Linux) y baja un modelo. Recomendados: <code>qwen3:8b</code> o <code>llama3.1:8b</code>.</li>
   <li>En <em>Settings</em> de Ollama, activa <strong>Expose Ollama to the network</strong>, para que el teléfono la vea.</li>
-  <li>En DoSync: <em>Ajustes → Inteligencia artificial → Ollama (en tu computadora)</em>. La app la busca en tu WiFi; si no la encuentra, escribe la dirección de la computadora.</li>
+  <li>En DoSync: <em>Ajustes → Inteligencia artificial → Ollama (en tu computadora)</em>. Toca <strong>Buscar en el WiFi</strong>; si no la encuentra, escribe la dirección de la computadora. Después toca <strong>Guardar y probar</strong>.</li>
   <li>Prueba: <span class="say">me voy a dormir</span> <span class="say">hace mucho calor en el cuarto</span></li>
 </ol>
 
@@ -463,7 +465,7 @@ GUIDES = [
   <li>La computadora tiene que estar prendida y en el mismo WiFi. Cuando no lo está, las órdenes simples siguen andando en el teléfono.</li>
   <li>Un modelo de 8B anda bien en una computadora reciente con 16 GB de RAM; con placa de video, más rápido.</li>
   <li>Las búsquedas en internet ("¿cómo está el clima?") siguen necesitando una IA en la nube.</li>
-  <li>Entienda lo que entienda la IA, todo lo que abre algo (puertas, portones, cerraduras) te pide confirmación antes.</li>
+  <li>Entienda lo que entienda la IA, todo lo que abre algo (puertas, portones, cerraduras) o prende algo que calienta (un horno, una estufa) te pide confirmación antes.</li>
 </ul>
 ''',
     },

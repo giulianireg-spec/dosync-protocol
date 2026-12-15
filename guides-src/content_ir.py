@@ -25,7 +25,7 @@ GUIDES_IR = [
 <ul>
   <li><strong>Control from one place:</strong> lights, AC, TV and plugs from your phone, instead of a remote and an app per brand.</li>
   <li><strong>Things that happen by themselves:</strong> the porch light at sunset, everything off when you leave, an alert if the fridge warms up.</li>
-  <li><strong>Talking to your home:</strong> "turn off everything except the living room", "is any light still on?".</li>
+  <li><strong>Talking to your home:</strong> "turn off everything in the living room", "is any light still on?".</li>
 </ul>
 
 <h2>What you already have (and probably didn't know)</h2>
@@ -46,9 +46,9 @@ GUIDES_IR = [
 <h2>If you want to buy something, what's worth it</h2>
 <ul>
   <li><strong>Wi-Fi bulbs</strong> (WiZ, Tuya/Smart Life): the cheapest way to start, no hub needed.</li>
-  <li><strong>A plug that measures power</strong> (Shelly, Tapo): turns a "dumb" device smart and tells you when the washing machine is done.</li>
+  <li><strong>A Wi-Fi plug</strong> (Shelly, Tapo): turns a "dumb" device smart, like a floor lamp or a fan.</li>
   <li><strong>A Broadlink</strong>, if your phone has no infrared: one small box covers every remote in the room. <a href="../broadlink-learn-any-remote/">Broadlink guide</a>.</li>
-  <li><strong>Door, motion or temperature sensors</strong>, when you want routines that react: Zigbee through Zigbee2MQTT, Shelly BLU or SwitchBot.</li>
+  <li><strong>Door, motion or temperature sensors</strong>, when you want routines that react: Zigbee through Zigbee2MQTT, Shelly BLU or SwitchBot. <a href="../door-motion-temperature-sensors/">Sensors guide</a>.</li>
 </ul>
 <p>Before buying, check the <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">coverage list</a>: it says which brands are tested with real devices and which only against simulators.</p>
 
@@ -56,7 +56,7 @@ GUIDES_IR = [
 <p>Your phone is the hub as long as it's home. If you want routines to run and alerts to reach you while you're out, leave an <a href="../old-phone-smart-home-hub/">old phone at home as a hub</a>: no server, no monthly fee. And if you already run Home Assistant, DoSync connects to it: <a href="../home-assistant-alternative-on-your-phone/">a Home Assistant alternative on your phone</a>.</p>
 
 <h2>What stays private</h2>
-<p>DoSync has no account and stores your devices, keys and history encrypted on your phone. Simple commands are understood on the phone itself, offline. Nothing about your home is sent to us.</p>
+<p>DoSync has no account. Your keys and passwords are stored encrypted on your phone; your devices and history stay in the app's private space, which other apps can't read. Simple commands are understood on the phone itself, offline. Nothing about your home is sent to us.</p>
 ''',
     },
     'es': {
@@ -73,7 +73,7 @@ GUIDES_IR = [
 <ul>
   <li><strong>Manejar todo desde un lugar:</strong> luces, aire, tele y enchufes desde el celular, en vez de un control y una app por marca.</li>
   <li><strong>Que las cosas pasen solas:</strong> la luz del frente al atardecer, todo apagado al salir, un aviso si se calienta la heladera.</li>
-  <li><strong>Hablarle a tu casa:</strong> "apaga todo menos el living", "¿quedó alguna luz prendida?".</li>
+  <li><strong>Hablarle a tu casa:</strong> "apaga todo en el living", "¿quedó alguna luz prendida?".</li>
 </ul>
 
 <h2>Lo que ya tienes (y quizás no sabías)</h2>
@@ -94,9 +94,9 @@ GUIDES_IR = [
 <h2>Si vas a comprar algo, qué conviene</h2>
 <ul>
   <li><strong>Lámparas WiFi</strong> (WiZ, Tuya/Smart Life): la forma más barata de empezar, sin hub.</li>
-  <li><strong>Un enchufe que mida consumo</strong> (Shelly, Tapo): vuelve inteligente un aparato "tonto" y te avisa cuando terminó el lavarropas.</li>
+  <li><strong>Un enchufe WiFi</strong> (Shelly, Tapo): vuelve inteligente un aparato "tonto", como una lámpara de pie o un ventilador.</li>
   <li><strong>Un Broadlink</strong>, si tu celular no tiene infrarrojo: una cajita cubre todos los controles del cuarto. <a href="../broadlink-aprender-cualquier-control/">Guía de Broadlink</a>.</li>
-  <li><strong>Sensores de puerta, movimiento o temperatura</strong>, cuando quieras rutinas que reaccionen: Zigbee con Zigbee2MQTT, Shelly BLU o SwitchBot.</li>
+  <li><strong>Sensores de puerta, movimiento o temperatura</strong>, cuando quieras rutinas que reaccionen: Zigbee con Zigbee2MQTT, Shelly BLU o SwitchBot. <a href="../sensores-puerta-movimiento-temperatura/">Guía de sensores</a>.</li>
 </ul>
 <p>Antes de comprar, mira la <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">lista de cobertura</a>: dice qué marcas están probadas con aparatos reales y cuáles solo con simuladores.</p>
 
@@ -104,7 +104,7 @@ GUIDES_IR = [
 <p>Tu celular es el hub mientras está en casa. Si quieres que las rutinas corran y los avisos te lleguen cuando sales, deja un <a href="../telefono-viejo-hub-domotica/">teléfono viejo en casa como hub</a>: sin servidor y sin cuota mensual. Y si ya usas Home Assistant, DoSync se conecta: <a href="../alternativa-home-assistant-en-el-telefono/">alternativa a Home Assistant en el teléfono</a>.</p>
 
 <h2>Qué queda privado</h2>
-<p>DoSync no tiene cuenta y guarda tus aparatos, claves e historial cifrados en tu teléfono. Las órdenes simples se entienden en el mismo teléfono, sin internet. Nada de tu casa nos llega.</p>
+<p>DoSync no tiene cuenta. Tus claves y contraseñas se guardan cifradas en tu teléfono; tus aparatos y el historial quedan en el espacio privado de la app, que las demás apps no pueden leer. Las órdenes simples se entienden en el mismo teléfono, sin internet. Nada de tu casa nos llega.</p>
 ''',
     },
   },
@@ -127,25 +127,27 @@ GUIDES_IR = [
 <h2>What you can control</h2>
 <ul>
   <li><strong>Air conditioners:</strong> 288 models from 111 brands in the code library, with temperature, mode and fan speed. <a href="../control-air-conditioner-from-phone/">AC guide</a>.</li>
-  <li><strong>TVs, sound bars, receivers and projectors:</strong> 51 models from 32 brands (Samsung, LG, Sony, TCL, Philips, Noblex, Xiaomi, JBL, Yamaha, Epson and more): on/off, volume, mute and channels.</li>
+  <li><strong>TVs, sound bars, receivers and projectors:</strong> 51 models from 32 brands (Samsung, LG, Sony, TCL, Philips, Noblex, Xiaomi, JBL, Yamaha, Epson and more): on/off, volume, mute and, on many, channels.</li>
   <li><strong>Fans:</strong> a library for 10 brands, and any other one by learning its buttons.</li>
   <li><strong>Anything else with a remote</strong> (lights, heaters, some speakers): as on/off, by learning or pasting the codes.</li>
 </ul>
 
 <h2>Step by step</h2>
 <ol class="steps">
-  <li>In DoSync: <em>Devices → Add a device</em>, type "remote" and pick the kind (<strong>Any TV with a remote</strong>, <strong>Air conditioners with a remote</strong>…).</li>
+  <li>In DoSync: <em>Devices → Add a device</em>, type "remote" and pick the kind (<strong>Any TV with a remote</strong>, <strong>Air conditioners with a remote</strong>, <strong>Fans with a remote</strong>). For anything else, open any of them and change it in the next step.</li>
   <li>Under <em>What is it</em> choose TV, AC, Fan, Light, Audio or Other. Give it a name and a room.</li>
   <li>Under <em>The signal goes out through</em>, pick <strong>This phone</strong>.</li>
-  <li>Pick the brand (and model, for ACs) from the library and tap <em>Test</em> while pointing at the device. If it doesn't respond, try the next model.</li>
-  <li>Brand not listed? Choose <strong>Other (learn)</strong>: with a Broadlink you teach it each button from the original remote, or you paste codes you already have.</li>
+  <li>Tap <em>Find brand and model</em>, type the brand and pick it. Point at the device and tap <em>Test</em>; if it doesn't respond, try the next model.</li>
+  <li>When it responds, tap <strong>Use</strong> on that model and then <strong>Create</strong>.</li>
+  <li>Is your TV a Samsung, LG, Sony or Philips? You can tap the brand directly and then <strong>Create</strong>; test it afterwards from its card.</li>
+  <li>Brand not listed? Tap <strong>Create</strong> without picking one (for TV and Audio, leave <strong>Other (learn)</strong> selected). Then open its card under <em>My devices</em>: each button has <strong>Paste</strong> there and, with a Broadlink, <strong>Learn</strong>.</li>
 </ol>
 
 <h2>Then, more than a remote</h2>
 <ul>
-  <li>Say it: <span class="say">turn off the TV</span> <span class="say">bedroom AC to 22</span> <span class="say">turn the volume down</span></li>
+  <li>Say it: <span class="say">turn off the TV</span> <span class="say">bedroom AC to 22</span> <span class="say">lower the TV volume</span></li>
   <li>Put it in scenes: "movie" dims the lights and turns on the TV and the sound bar.</li>
-  <li>Routines: the fan off at 2 AM, the AC on when you get home.</li>
+  <li>Routines: the fan off at 2 AM, the AC on when you get home. Whatever sends the signal has to face the device at that moment: a Broadlink, or an old phone as a hub. With your phone in your pocket, the signal won't get there.</li>
 </ul>
 
 <h2>Good to know</h2>
@@ -172,25 +174,27 @@ GUIDES_IR = [
 <h2>Qué puedes manejar</h2>
 <ul>
   <li><strong>Aires acondicionados:</strong> 288 modelos de 111 marcas en la biblioteca de códigos, con temperatura, modo y ventilación. <a href="../controlar-aire-acondicionado-desde-el-celular/">Guía del aire</a>.</li>
-  <li><strong>Teles, barras de sonido, receptores y proyectores:</strong> 51 modelos de 32 marcas (Samsung, LG, Sony, TCL, Philips, Noblex, Xiaomi, JBL, Yamaha, Epson y más): prender y apagar, volumen, silencio y canales.</li>
+  <li><strong>Teles, barras de sonido, receptores y proyectores:</strong> 51 modelos de 32 marcas (Samsung, LG, Sony, TCL, Philips, Noblex, Xiaomi, JBL, Yamaha, Epson y más): prender y apagar, volumen, silencio y, en muchos, canales.</li>
   <li><strong>Ventiladores:</strong> biblioteca para 10 marcas, y cualquier otro aprendiendo sus botones.</li>
   <li><strong>Cualquier otra cosa con control</strong> (luces, estufas, algunos parlantes): como prender y apagar, aprendiendo o pegando los códigos.</li>
 </ul>
 
 <h2>Paso a paso</h2>
 <ol class="steps">
-  <li>En DoSync: <em>Aparatos → Agregar un aparato</em>, escribe "control" y elige el tipo (<strong>Cualquier tele con control remoto</strong>, <strong>Aires con control remoto</strong>…).</li>
+  <li>En DoSync: <em>Aparatos → Agregar un aparato</em>, escribe "control" y elige el tipo (<strong>Cualquier tele con control remoto</strong>, <strong>Aires con control remoto</strong>, <strong>Ventiladores con control remoto</strong>). Para otra cosa, abre cualquiera y cámbialo en el paso siguiente.</li>
   <li>En <em>Qué es</em> elige Tele, Aire, Ventilador, Luz, Audio u Otro. Ponle nombre y lugar.</li>
   <li>En <em>La señal sale por</em>, elige <strong>Este teléfono</strong>.</li>
-  <li>Elige la marca (y el modelo, en los aires) de la biblioteca y toca <em>Probar</em> apuntando al aparato. Si no responde, prueba el modelo siguiente.</li>
-  <li>¿No está la marca? Elige <strong>Otra (aprender)</strong>: con un Broadlink le enseñas cada botón del control original, o pegas códigos que ya tengas.</li>
+  <li>Toca <em>Buscar marca y modelo</em>, escribe la marca y elígela. Apunta al aparato y toca <em>Probar</em>; si no responde, prueba el modelo siguiente.</li>
+  <li>Cuando responda, toca <strong>Usar</strong> en ese modelo y después <strong>Crear</strong>.</li>
+  <li>¿Tu tele es Samsung, LG, Sony o Philips? Puedes tocar la marca directamente y <strong>Crear</strong>; la pruebas después, desde su tarjeta.</li>
+  <li>¿No está la marca? Toca <strong>Crear</strong> sin elegir ninguna (en Tele y Audio, deja <strong>Otra (aprender)</strong>). Después abre su tarjeta en <em>Mis aparatos</em>: ahí está <strong>Pegar</strong> en cada botón y, si usas un Broadlink, <strong>Aprender</strong>.</li>
 </ol>
 
 <h2>Después, más que un control</h2>
 <ul>
-  <li>Dilo: <span class="say">apaga la tele</span> <span class="say">aire del cuarto a 22</span> <span class="say">baja el volumen</span></li>
+  <li>Dilo: <span class="say">apaga la tele</span> <span class="say">aire del cuarto a 22</span> <span class="say">baja el volumen de la tele</span></li>
   <li>Ponlo en escenas: "cine" baja las luces y prende la tele y la barra de sonido.</li>
-  <li>Rutinas: el ventilador apagado a las 2, el aire prendido al llegar a casa.</li>
+  <li>Rutinas: el ventilador apagado a las 2, el aire prendido al llegar a casa. Lo que manda la señal tiene que estar frente al aparato a esa hora: un Broadlink, o un teléfono viejo como hub. Con tu teléfono en el bolsillo, la señal no llega.</li>
 </ul>
 
 <h2>Bueno saber</h2>
@@ -221,7 +225,7 @@ GUIDES_IR = [
 <ol class="steps">
   <li>Turn the TV on and make sure it's on the same Wi-Fi as your phone.</li>
   <li>In DoSync: <em>Devices → <strong>Search everything on my WiFi</strong></em>.</li>
-  <li>When the TV shows a prompt asking to allow the connection, accept it with its remote. That's the only time.</li>
+  <li>Samsung and LG show a prompt: accept it with the remote. Philips shows a 4-digit PIN and Android TVs a 6-character code: on the TV's card tap <em>Pair</em> and type it. It's only once.</li>
 </ol>
 <p>Over Wi-Fi you get more than a remote: volume to an exact number, opening apps, switching sources (HDMI) and, on Samsung, LG, Sony and Android, typing in the TV's search box from your phone.</p>
 
@@ -229,14 +233,15 @@ GUIDES_IR = [
 <p>A TV in standby often stops listening to the network. Samsung can be woken up over Wi-Fi if you turn on <em>Power on with Wi-Fi (WoWLAN)</em> in its network settings. LG can't be turned on over the network from Android. The fix is simple: add an infrared remote for the same TV and use it to turn it on. <a href="../phone-as-universal-remote/">Your phone as a universal remote</a>.</p>
 
 <h2>By infrared: any TV with a remote</h2>
-<p>If the TV isn't smart (or isn't on Wi-Fi), add it as <em>Any TV with a remote</em> and pick its brand from the library: on/off, volume, mute and channels, from the phone's emitter or a Broadlink.</p>
+<p>If the TV isn't smart (or isn't on Wi-Fi), add it as <em>Any TV with a remote</em>, pick its brand and tap <strong>Create</strong>: on/off, volume, mute and, on most, channels, from the phone's emitter or a Broadlink.</p>
 
 <h2>Then</h2>
 <ul>
-  <li>Say it: <span class="say">turn on the TV</span> <span class="say">volume 15</span> <span class="say">mute the TV</span></li>
+  <li>Say it: <span class="say">turn on the TV</span> <span class="say">set the TV volume to 15</span> <span class="say">mute the TV</span></li>
   <li>A "movie" scene: lights down, TV on.</li>
   <li>A "night" routine that turns it off at 1 AM if someone fell asleep watching.</li>
 </ul>
+<p>An exact volume works over Wi-Fi, on TVs that report theirs. By infrared, say <span class="say">raise the TV volume</span></p>
 <p class="note">Tested with real Samsung and Philips TVs, and with infrared TVs. LG, Sony, Android TV and the rest are tested against simulators of their official interfaces and marked "beta" in the app.</p>
 ''',
     },
@@ -254,7 +259,7 @@ GUIDES_IR = [
 <ol class="steps">
   <li>Prende la tele y fíjate que esté en el mismo WiFi que tu celular.</li>
   <li>En DoSync: <em>Aparatos → <strong>Buscar todo en mi WiFi</strong></em>.</li>
-  <li>Cuando la tele muestre un aviso pidiendo permitir la conexión, acéptalo con su control. Es la única vez.</li>
+  <li>Samsung y LG muestran un aviso: acéptalo con su control. Philips muestra un PIN de 4 números y las Android TV un código de 6 caracteres: en la tarjeta de la tele toca <em>Emparejar</em> y escríbelo. Es una sola vez.</li>
 </ol>
 <p>Por WiFi tienes más que un control: el volumen a un número exacto, abrir apps, cambiar de fuente (HDMI) y, en Samsung, LG, Sony y Android, escribir en el buscador de la tele desde el celular.</p>
 
@@ -262,14 +267,15 @@ GUIDES_IR = [
 <p>Una tele en espera muchas veces deja de escuchar la red. A las Samsung se las puede despertar por WiFi si activas <em>Encender con Wi-Fi (WoWLAN)</em> en sus ajustes de red. Las LG no se pueden prender por la red desde Android. La solución es simple: agrega también un control infrarrojo de la misma tele y úsalo para prenderla. <a href="../celular-como-control-remoto-universal/">Tu celular como control remoto universal</a>.</p>
 
 <h2>Por infrarrojo: cualquier tele con control</h2>
-<p>Si la tele no es smart (o no está en el WiFi), agrégala como <em>Cualquier tele con control remoto</em> y elige su marca de la biblioteca: prender y apagar, volumen, silencio y canales, desde el emisor del celular o un Broadlink.</p>
+<p>Si la tele no es smart (o no está en el WiFi), agrégala como <em>Cualquier tele con control remoto</em>, elige su marca y toca <strong>Crear</strong>: prender y apagar, volumen, silencio y, en la mayoría, canales, desde el emisor del celular o un Broadlink.</p>
 
 <h2>Después</h2>
 <ul>
-  <li>Dilo: <span class="say">prende la tele</span> <span class="say">volumen 15</span> <span class="say">silencia la tele</span></li>
+  <li>Dilo: <span class="say">prende la tele</span> <span class="say">volumen de la tele en 15</span> <span class="say">silencia la tele</span></li>
   <li>Una escena "cine": luces bajas, tele prendida.</li>
   <li>Una rutina "noche" que la apaga a la 1, por si alguien se durmió mirando.</li>
 </ul>
+<p>El volumen exacto funciona por WiFi, en las teles que informan el suyo. Por infrarrojo, di <span class="say">sube el volumen de la tele</span></p>
 <p class="note">Probado con teles Samsung y Philips reales, y con teles por infrarrojo. LG, Sony, Android TV y el resto están probadas contra simuladores de sus interfaces oficiales y figuran como "beta" en la app.</p>
 ''',
     },
@@ -300,11 +306,11 @@ GUIDES_IR = [
   <li>Connect the Broadlink to your Wi-Fi once with Broadlink's own app. After that you don't need it.</li>
   <li>In DoSync: <em>Devices → Search everything on my WiFi</em>. The Broadlink shows up as an infrared emitter.</li>
   <li>Add a remote (<em>Any TV with a remote</em>, <em>Air conditioners with a remote</em>…) and under <em>The signal goes out through</em> pick the Broadlink.</li>
-  <li>Choose the brand from the library and tap <em>Test</em>. Or choose <strong>Other (learn)</strong>.</li>
+  <li>Tap <em>Find brand and model</em>, type the brand and tap <em>Test</em>. When it responds, tap <strong>Use</strong> and <strong>Create</strong>. Not listed? Tap <strong>Create</strong> without picking a brand and teach it the buttons (below).</li>
 </ol>
 
 <h2>Learning a remote</h2>
-<p>With <em>Other (learn)</em>, each button has a <strong>Learn</strong> button: tap it, point the original remote at the Broadlink and press that button. Buttons you can teach: on, off, volume, mute and channels for TVs; on, off, volume and mute for audio; on and off for anything else. If you already have codes (Pronto or Broadlink format), use <strong>Paste</strong> instead.</p>
+<p>Create the remote and open its card under <em>My devices</em>. Each button has <strong>Learn</strong>: tap it, point the original remote at the Broadlink and press that button. You can teach: on, off, volume, mute and channels for TVs; on, off, volume and mute for audio; on, off and each temperature for ACs; on and off for anything else. If you already have codes (Pronto or Broadlink format), use <strong>Paste</strong> instead.</p>
 <p class="note">If it says "Not an infrared code (radio frequency?)", that remote uses radio, not light: some blinds, gates and fans do. DoSync only uses infrared codes.</p>
 
 <h2>Good to know</h2>
@@ -313,6 +319,7 @@ GUIDES_IR = [
   <li>One Broadlink per room is usually enough.</li>
   <li>Another option with no phone emitter: a Tasmota-IR board over Wi-Fi, also supported.</li>
 </ul>
+<p class="note">Sending and learning with a Broadlink are tested against simulators, not yet with a real box. If you have one, tell us how it went.</p>
 ''',
     },
     'es': {
@@ -337,11 +344,11 @@ GUIDES_IR = [
   <li>Conecta el Broadlink a tu WiFi una vez con la app de Broadlink. Después ya no la necesitas.</li>
   <li>En DoSync: <em>Aparatos → Buscar todo en mi WiFi</em>. El Broadlink aparece como emisor infrarrojo.</li>
   <li>Agrega un control (<em>Cualquier tele con control remoto</em>, <em>Aires con control remoto</em>…) y en <em>La señal sale por</em> elige el Broadlink.</li>
-  <li>Elige la marca de la biblioteca y toca <em>Probar</em>. O elige <strong>Otra (aprender)</strong>.</li>
+  <li>Toca <em>Buscar marca y modelo</em>, escribe la marca y toca <em>Probar</em>. Cuando responda, toca <strong>Usar</strong> y <strong>Crear</strong>. ¿No está? Toca <strong>Crear</strong> sin elegir marca y enséñale los botones (abajo).</li>
 </ol>
 
 <h2>Aprender un control</h2>
-<p>Con <em>Otra (aprender)</em>, cada botón tiene un botón <strong>Aprender</strong>: lo tocas, apuntas el control original al Broadlink y aprietas ese botón. Botones que se pueden enseñar: prender, apagar, volumen, silencio y canales en las teles; prender, apagar, volumen y silencio en el audio; prender y apagar en todo lo demás. Si ya tienes los códigos (en formato Pronto o Broadlink), usa <strong>Pegar</strong>.</p>
+<p>Crea el control y abre su tarjeta en <em>Mis aparatos</em>. Cada botón tiene <strong>Aprender</strong>: lo tocas, apuntas el control original al Broadlink y aprietas ese botón. Se pueden enseñar: prender, apagar, volumen, silencio y canales en las teles; prender, apagar, volumen y silencio en el audio; prender, apagar y cada temperatura en los aires; prender y apagar en todo lo demás. Si ya tienes los códigos (en formato Pronto o Broadlink), usa <strong>Pegar</strong>.</p>
 <p class="note">Si dice "No es un código infrarrojo (¿radiofrecuencia?)", ese control usa radio, no luz: pasa con algunas persianas, portones y ventiladores. DoSync solo usa códigos infrarrojos.</p>
 
 <h2>Bueno saber</h2>
@@ -350,6 +357,7 @@ GUIDES_IR = [
   <li>Con un Broadlink por cuarto suele alcanzar.</li>
   <li>Otra opción sin emisor en el celular: una placa con Tasmota-IR por WiFi, también compatible.</li>
 </ul>
+<p class="note">El envío y el aprendizaje con Broadlink están probados contra simuladores, todavía no con una cajita real. Si tienes una, cuéntanos cómo te fue.</p>
 ''',
     },
   },
