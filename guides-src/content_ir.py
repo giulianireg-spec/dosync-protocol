@@ -153,6 +153,7 @@ GUIDES_IR = [
 <h2>Good to know</h2>
 <ul>
   <li>Infrared needs line of sight: point the phone at the device, like the original remote.</li>
+  <li>It doesn't respond? <a href="../smart-home-troubleshooting/#infrared">What to check</a>.</li>
   <li>The phone's emitter only sends: to <em>learn</em> a button from a remote you need a Broadlink.</li>
   <li>Infrared devices don't report their state. If someone uses the original remote, the app doesn't know.</li>
   <li>Sending from the phone's emitter is tested with a real AC and real TVs.</li>
@@ -200,6 +201,7 @@ GUIDES_IR = [
 <h2>Bueno saber</h2>
 <ul>
   <li>El infrarrojo necesita "ver" el aparato: apunta el celular, como con el control original.</li>
+  <li>¿No responde? <a href="../problemas-y-soluciones-casa-inteligente/#infrarrojo">Qué revisar</a>.</li>
   <li>El emisor del celular solo envía: para <em>aprender</em> un botón de un control hace falta un Broadlink.</li>
   <li>Los aparatos por infrarrojo no informan su estado. Si alguien usa el control original, la app no se entera.</li>
   <li>El envío desde el emisor del celular está probado con un aire y teles reales.</li>

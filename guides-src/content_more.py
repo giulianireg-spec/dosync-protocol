@@ -54,6 +54,7 @@ GUIDES_MORE = [
   <li><strong>They stay on the phone:</strong> <em>When I get home</em> and <em>When I leave</em> (only your phone knows where it is), routines with a device the hub doesn't have, and a time reminder that only alerts without watching a device (on the phone it rings right on time).</li>
 </ul>
 <p>To move a routine, hand over its devices: <em>Settings → DoSync hub → Choose which devices the hub controls</em>. The hub card then says "The hub runs N routines by itself, even with the phone off". Meanwhile the phone skips those, so nothing runs twice. Only the hub's owner hands it routines, and each owner's routines are kept apart.</p>
+<p>A routine didn't run? <a href="../smart-home-troubleshooting/#routine">What to check</a>.</p>
 <p class="note">If the hub goes down, the phone can't run its routines instead: those devices are controlled through the hub. When it's back, the hub runs the ones it missed by up to half an hour; older ones are skipped.</p>
 
 <p>Ready for ideas? <a href="{RECIPES_EN}">10 routines you can copy</a>.</p>
@@ -99,6 +100,7 @@ GUIDES_MORE = [
   <li><strong>Quedan en el teléfono:</strong> <em>Al llegar a casa</em> y <em>Al irme</em> (solo tu teléfono sabe dónde está), las que usan algún aparato que el hub no tiene, y un recordatorio por hora que solo avisa sin vigilar un aparato (en el teléfono suena justo a la hora).</li>
 </ul>
 <p>Para pasar una rutina, pásale sus aparatos: <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>. La tarjeta del hub va a decir "El hub corre N rutinas solo, aunque el teléfono esté apagado". Mientras tanto, el teléfono se saltea esas, así nada corre dos veces. Solo el dueño del hub le pasa rutinas, y las de cada dueño se guardan aparte.</p>
+<p>¿Una rutina no corrió? <a href="../problemas-y-soluciones-casa-inteligente/#rutina">Qué revisar</a>.</p>
 <p class="note">Si el hub se cae, el teléfono no puede correr sus rutinas en su lugar: esos aparatos se manejan a través del hub. Cuando vuelve, el hub hace las que quedaron atrasadas hasta media hora; las más viejas se saltean.</p>
 
 <p>¿Quieres ideas? <a href="{RECIPES_ES}">10 rutinas para copiar</a>.</p>
