@@ -37,6 +37,30 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dosync.dev/guides/getting-started-with-dosync/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dosync.dev/guides/primeros-pasos-con-dosync/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dosync.dev/guides/how-to-name-your-smart-devices/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dosync.dev/guides/como-nombrar-tus-aparatos/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dosync.dev/guides/phone-as-universal-remote/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -217,6 +241,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dosync.dev/guides/new-or-lost-phone/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dosync.dev/guides/cambiar-o-perder-el-telefono/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dosync.dev/guides/door-motion-temperature-sensors/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -272,6 +308,18 @@
   </url>
   <url>
     <loc>https://dosync.dev/guides/widget-ajustes-rapidos-y-bloqueo/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dosync.dev/guides/large-text-and-talkback/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dosync.dev/guides/letra-grande-y-talkback/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

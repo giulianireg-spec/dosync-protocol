@@ -16,10 +16,11 @@ from content import GUIDES as _FIRST  # noqa: E402
 from content_more import GUIDES_MORE  # noqa: E402
 from content_ir import GUIDES_IR  # noqa: E402
 from content_help import GUIDES_HELP  # noqa: E402
+from content_start import GUIDES_START  # noqa: E402
 
-# Pillar first, then the ones people search for most.
-GUIDES = (GUIDES_IR[:2] + GUIDES_HELP[:2] + GUIDES_MORE[:3] + _FIRST[:1] + GUIDES_IR[2:] + _FIRST[1:]
-          + GUIDES_MORE[3:] + GUIDES_HELP[2:])
+# Pillar first, then getting started and names, then the ones people search for most.
+GUIDES = (GUIDES_IR[:1] + GUIDES_START[:2] + GUIDES_IR[1:2] + GUIDES_HELP[:2] + GUIDES_MORE[:3] + _FIRST[:1] + GUIDES_IR[2:]
+          + _FIRST[1:] + GUIDES_MORE[3:] + GUIDES_START[2:3] + GUIDES_HELP[2:] + GUIDES_START[3:])
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'guides')

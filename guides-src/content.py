@@ -464,7 +464,7 @@ GUIDES = [
 
 <h2>Bueno saber</h2>
 <ul>
-  <li>La computadora tiene que estar prendida y en el mismo WiFi. Cuando no lo está, las órdenes simples siguen andando en el teléfono.</li>
+  <li>La computadora tiene que estar prendida y en el mismo WiFi. Cuando no lo está, las órdenes simples siguen funcionando en el teléfono.</li>
   <li>Un modelo de 8B funciona bien en una computadora reciente con 16 GB de RAM; con placa de video, más rápido.</li>
   <li>Las búsquedas en internet ("¿cómo está el clima?") siguen necesitando una IA en la nube.</li>
   <li>Entienda lo que entienda la IA, todo lo que abre algo (puertas, portones, cerraduras) o prende algo que calienta (un horno, una estufa) te pide confirmación antes.</li>

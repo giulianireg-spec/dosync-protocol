@@ -41,7 +41,7 @@ GUIDES_IR = [
   <li><strong>Add what has a remote</strong>: the AC and the TV, through the phone's infrared or over Wi-Fi.</li>
   <li><strong>Make one scene and one routine</strong>: "night" that turns everything off, at 11 PM. <a href="../smart-home-scenes-and-routines-explained/">Scenes and routines, explained</a>.</li>
 </ol>
-<p>That alone covers most of what people want from a smart home. There's a demo home in the app if you want to try it before touching anything.</p>
+<p>That alone covers most of what people want from a smart home. There's a demo home in the app if you want to try it before touching anything. Step by step, with names and your first order: <a href="../getting-started-with-dosync/">your first hour with DoSync</a>.</p>
 
 <h2>If you want to buy something, what's worth it</h2>
 <ul>
@@ -89,7 +89,7 @@ GUIDES_IR = [
   <li><strong>Agrega lo que tiene control remoto</strong>: el aire y la tele, por el infrarrojo del celular o por WiFi.</li>
   <li><strong>Arma una escena y una rutina</strong>: "noche", que apaga todo, a las 23. <a href="../escenas-y-rutinas-explicado-facil/">Escenas y rutinas, explicado fácil</a>.</li>
 </ol>
-<p>Con eso ya tienes lo que la mayoría busca en una casa inteligente. La app tiene una casa de demostración si quieres probarla antes de tocar nada.</p>
+<p>Con eso ya tienes lo que la mayoría busca en una casa inteligente. La app tiene una casa de demostración si quieres probarla antes de tocar nada. Paso a paso, con los nombres y la primera orden: <a href="../primeros-pasos-con-dosync/">tu primera hora con DoSync</a>.</p>
 
 <h2>Si vas a comprar algo, qué conviene</h2>
 <ul>

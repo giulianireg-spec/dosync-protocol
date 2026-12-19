@@ -77,7 +77,7 @@ GUIDES_MORE = [
   <li>En <em>Qué hace</em>, elige <strong>Tocando</strong> y toca cada aparato y lo que tiene que hacer. O elige <strong>Escribiendo</strong> y escríbelo: "apaga todas las luces y cierra las cerraduras".</li>
   <li>Toca <em>Guardar</em>. La escena ya aparece en la pestaña Casa.</li>
 </ol>
-<p>Para cambiar una escena después, toca <strong>Editar</strong> en la pestaña Rutinas y luego la escena. Sus rutinas, el widget y los ajustes rápidos siguen andando.</p>
+<p>Para cambiar una escena después, toca <strong>Editar</strong> en la pestaña Rutinas y luego la escena. Sus rutinas, el widget y los ajustes rápidos siguen funcionando.</p>
 
 <h2>Una rutina: una escena que se hace sola</h2>
 <p>Una rutina dice <em>cuándo</em> se hace una escena. Toca <strong>+ Nueva rutina</strong>, elige la escena y después cuándo:</p>
@@ -258,7 +258,7 @@ GUIDES_MORE = [
       'desc': 'Que te avise si la casa se queda sin luz o sin internet, si una cámara de seguridad se desconecta, o si la puerta se abre con la llave puesta. Qué cubre cada aviso y qué no.',
       'minutes': 3,
       'body': f'''
-<p class="lead">Los avisos que más importan son los que te llegan cuando <em>no</em> estás en casa. Acá van tres que puedes armar hoy en DoSync, con una nota honesta sobre qué te puede decir cada uno y qué no.</p>
+<p class="lead">Los avisos que más importan son los que te llegan cuando <em>no</em> estás en casa. Aquí van tres que puedes armar hoy en DoSync, con una nota honesta sobre qué te puede decir cada uno y qué no.</p>
 
 <h2>Primero: necesitas un hub en casa</h2>
 <p>Cuando estás afuera, tu teléfono no ve los aparatos de la red de tu casa. Algo tiene que quedarse vigilando: un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a> (un teléfono viejo o una Raspberry Pi) con el relevo cifrado. Sus avisos te llegan donde estés, en unos dos minutos.</p>
@@ -266,7 +266,7 @@ GUIDES_MORE = [
 <h2>1. La casa se quedó sin luz o sin internet</h2>
 <p>Este no es una rutina: es un interruptor. En tu teléfono de siempre, <em>Ajustes → Hub DoSync</em>, activa <strong>Avisarme si se pierde contacto con la casa</strong>. Elige después de cuántos minutos (5, 15 o 30) y el sonido.</p>
 <p>Si el hub deja de responder, tu teléfono lo nota desde afuera y te avisa: "No responde desde las 14:32. Puede ser un corte de luz o de internet en la casa". Y otro aviso cuando vuelve el contacto.</p>
-<p class="note">No distingue un corte de luz de uno de internet: en los dos casos la casa queda muda. Y si el router y el hub siguen andando a batería durante un corte de luz, nada queda mudo, así que no hay aviso.</p>
+<p class="note">No distingue un corte de luz de uno de internet: en los dos casos la casa queda muda. Y si el router y el hub siguen funcionando a batería durante un corte de luz, nada queda mudo, así que no hay aviso.</p>
 
 <h2>2. Una cámara de seguridad se desconectó</h2>
 <p>Una rutina sin escena: <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>deje de responder por</strong> 10 min. Activa <em>Avisarme con un sonido</em>, con un mensaje como "Revisa la cámara del patio". Con el sonido <em>alarma</em> suena aunque el teléfono esté en silencio.</p>
@@ -379,7 +379,7 @@ GUIDES_MORE = [
       'title': 'Several homes in one app, and how to back up your smart home',
       'short': 'Several homes and backups',
       'desc': 'Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.',
-      'minutes': 2,
+      'minutes': 3,
       'body': '''
 <p class="lead">Your house, the beach house, your parents' place: DoSync keeps each one as a separate home, with its own devices, scenes and routines. And when you change phones, you take its devices, scenes, routines and accounts with you in one encrypted text.</p>
 
@@ -406,6 +406,7 @@ GUIDES_MORE = [
 <p class="note">The backup is of the home you're in. With several homes, make one per home.</p>
 <p>What doesn't travel and you have to set up again: the link to the hub, the AI key, the app lock and the preferences. Android TV, Fire TV and Bosch devices have to be paired again.</p>
 <p class="note">Routines arrive turned on. If you'll keep using the old phone, turn them off on one of the two, or they'll run twice.</p>
+<p>Lost your phone? <a href="../new-or-lost-phone/">What to do with the hub and your accounts</a>.</p>
 ''',
     },
     'es': {
@@ -413,7 +414,7 @@ GUIDES_MORE = [
       'title': 'Varias casas en una app, y cómo respaldar tu casa inteligente',
       'short': 'Varias casas y respaldo',
       'desc': 'Tu casa y la casa de la playa en una app, cada una con sus aparatos, rutinas y su propia hora. Y cómo pasar todo a un teléfono nuevo con un respaldo cifrado.',
-      'minutes': 2,
+      'minutes': 3,
       'body': '''
 <p class="lead">Tu casa, la casa de la playa, la de tus padres: DoSync guarda cada una como un hogar aparte, con sus aparatos, escenas y rutinas. Y cuando cambias de teléfono, te llevas los aparatos, las escenas, las rutinas y las cuentas en un solo texto cifrado.</p>
 
@@ -440,6 +441,7 @@ GUIDES_MORE = [
 <p class="note">El respaldo es del hogar en el que estás. Si tienes varios, haz uno por hogar.</p>
 <p>Lo que no viaja y tienes que volver a poner: el vínculo con el hub, la clave de IA, el bloqueo de la app y las preferencias. Las teles con Android TV, los Fire TV y Bosch se emparejan otra vez.</p>
 <p class="note">Las rutinas llegan prendidas. Si vas a seguir usando el teléfono anterior, apágalas en uno de los dos: si no, corren dos veces.</p>
+<p>¿Perdiste el teléfono? <a href="../cambiar-o-perder-el-telefono/">Qué hacer con el hub y tus cuentas</a>.</p>
 ''',
     },
   },

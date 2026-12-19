@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New phone or lost phone: what happens to your smart home · DoSync</title>
+<meta name="description" content="How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.">
+<link rel="canonical" href="https://dosync.dev/guides/new-or-lost-phone/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/new-or-lost-phone/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/cambiar-o-perder-el-telefono/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/new-or-lost-phone/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="New phone or lost phone: what happens to your smart home · DoSync">
+<meta property="og:description" content="How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/new-or-lost-phone/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "New phone or lost phone: what happens to your smart home", "description": "How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-18", "mainEntityOfPage": "https://dosync.dev/guides/new-or-lost-phone/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocol</a>
+    <a href="/concepts" class="hide-sm">Concepts</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/cambiar-o-perder-el-telefono/" hreflang="es" aria-current="false">ES</a><a href="/guides/new-or-lost-phone/" hreflang="en" aria-current="true">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/">Guides</a> ›</p>
+<article>
+<p class="eyebrow">Guide · 3 min read</p>
+<h1>New phone or lost phone: what happens to your smart home</h1>
+<p class="lead">DoSync keeps your home on your phone, not on a server of ours. That means nobody else has your data, and also that the phone matters. Here's what to do when you change it, and when you lose it.</p>
+
+<h2>Before anything happens: two minutes</h2>
+<ul>
+  <li><strong>A backup:</strong> <em>Settings → Homes → Move this home to another phone → Create backup</em>. Save the text and the password somewhere other than the phone. One per home. <a href="../several-homes-and-backup/">Step by step</a>.</li>
+  <li><strong>The app lock:</strong> <em>Settings → Security</em>. With your fingerprint or a PIN, whoever finds your phone unlocked can't control your home. <a href="../widget-quick-settings-app-lock/">How it works</a>.</li>
+</ul>
+
+<h2>If you're changing phones</h2>
+<ol class="steps">
+  <li>On the old one, create the backup.</li>
+  <li>On the new one, install DoSync and go to <em>Settings → Homes → Move this home to another phone → Restore</em>. Paste the text and type the password.</li>
+  <li>Set up again what doesn't travel: the link to the hub, the AI key, the app lock and the preferences. Android TV, Fire TV and Bosch devices are paired again.</li>
+  <li>Routines arrive turned on. If you keep using the old phone, turn them off on one of the two so they don't run twice.</li>
+</ol>
+<p class="note">Did you use the phone's own infrared? If the new one doesn't have it, those remotes won't work on it: you need a <a href="../broadlink-learn-any-remote/">Broadlink</a>.</p>
+<p>And the old phone, if it still works, can stay at home <a href="../old-phone-smart-home-hub/">as a hub</a>.</p>
+
+<h2>If you lost it</h2>
+<ol class="steps">
+  <li><strong>Lock or erase it</strong> with Google's Find My Device, as you would for anything else on the phone.</li>
+  <li><strong>Take it off the hub,</strong> if you have one. From another linked phone that's an owner: <em>Settings → DoSync hub → Linked phones → Remove</em>.</li>
+  <li><strong>Close your accounts' doors.</strong> Each account you connected in <em>Settings → Accounts</em> is stored on the lost phone, encrypted. Change its password, or delete the key or token in the brand's app. In Home Assistant: your user → <em>Security</em> → <em>Long-lived access tokens</em>, and delete DoSync's.</li>
+  <li><strong>On the new phone,</strong> restore the backup, link the hub again and reconnect the accounts whose password or token you changed.</li>
+</ol>
+
+<h2>The hub, in detail</h2>
+<ul>
+  <li>The hub keeps working without your phone: devices, routines and alerts stay as they were.</li>
+  <li>The routines the lost phone had passed to the hub keep running while it stays linked. When you remove it, they stop; they come back when you link the new phone as an owner, with the backup restored.</li>
+  <li>Was the lost phone the only owner? On a hub phone, open DoSync on that phone and tap <em>Make owner</em> under another phone, or <em>Forget this phone</em> under the lost one. On a Raspberry Pi, <code>sudo dosync-hub teléfonos</code> lists the phones and <code>sudo dosync-hub dueño 2</code> makes number 2 an owner. <a href="../dosync-hub-raspberry-pi/">The Pi guide</a>.</li>
+</ul>
+
+<h2>And the people you invited?</h2>
+<p>Nothing changes for them: an invitation is a copy, and it stays on their phone. An invitation nobody used expires after 7 days. <a href="../share-smart-home-with-family/">Sharing your home</a>.</p>
+
+<h2>Without a backup</h2>
+<p>You start over on the new phone: search your Wi-Fi again, connect your accounts and write your scenes and routines. If you have a hub, the devices it controls come back when you link the phone again.</p>
+</article>
+<aside class="cta">
+  <h2>Try DoSync, free</h2>
+  <p>A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-phone">Get it on Google Play</a><a class="btn" href="/app/">More about the app</a></div>
+</aside>
+<h2>More guides</h2>
+<ul class="list"><li><a href="/guides/home-automation-with-your-phone/"><b>Home automation with your phone: start here</b><span>Start a smart home with what you already have: your phone, your Wi-Fi and the remotes in the drawer. What you can control, what you need and where to begin.</span></a></li><li><a href="/guides/getting-started-with-dosync/"><b>Getting started</b><span>Where to begin after installing DoSync: find your devices, give them a name and a place, give your first order and make your first scene.</span></a></li><li><a href="/guides/how-to-name-your-smart-devices/"><b>How to name your devices</b><span>Most &quot;I didn&#x27;t understand&quot; come from a name. Six rules for naming your lights, plugs and gates, with examples we tested.</span></a></li><li><a href="/guides/phone-as-universal-remote/"><b>Your phone as a universal remote</b><span>If your phone has an infrared emitter, it can replace the remotes for your TV, AC, fan and sound system, and you can control them by voice or with routines.</span></a></li><li><a href="/guides/smart-home-troubleshooting/"><b>Problems and fixes</b><span>Your lights don&#x27;t show up, a routine didn&#x27;t run, the infrared doesn&#x27;t respond, the app didn&#x27;t understand you. What to check first for each one in DoSync.</span></a></li><li><a href="/guides/what-to-say-without-ai/"><b>What you can say without AI</b><span>Lights, AC, TV, blinds, vacuum and questions: the phrases DoSync understands on the phone itself, free and offline, and the ones that need an AI.</span></a></li><li><a href="/guides/smart-home-scenes-and-routines-explained/"><b>Scenes and routines, explained</b><span>A scene is several things at once (&quot;night&quot;); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.</span></a></li><li><a href="/guides/10-smart-home-routines-to-copy/"><b>10 routines to copy</b><span>Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.</span></a></li><li><a href="/guides/smart-home-alerts-while-away/"><b>Alerts while you are away</b><span>Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it&#x27;s locked. What each alert covers, and what it doesn&#x27;t.</span></a></li><li><a href="/guides/old-phone-smart-home-hub/"><b>An old phone as your hub</b><span>Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.</span></a></li><li><a href="/guides/control-tv-from-phone/"><b>Your TV from your phone</b><span>Samsung, LG, Sony, Philips, Android TV, Roku and Fire TV over Wi-Fi, and any TV with a remote by infrared. Volume, apps, inputs, typing a search, and turning it on.</span></a></li><li><a href="/guides/broadlink-learn-any-remote/"><b>Broadlink: every remote over Wi-Fi</b><span>No infrared on your phone? A Broadlink RM covers the TV, the AC and the fan from anywhere in the house, learns buttons from the original remote, and works with DoSync without its app.</span></a></li><li><a href="/guides/home-assistant-alternative-on-your-phone/"><b>A Home Assistant alternative, no server</b><span>Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.</span></a></li><li><a href="/guides/control-air-conditioner-from-phone/"><b>Your AC from your phone (infrared)</b><span>If your phone has an infrared emitter, it&#x27;s already a remote for your AC: 288 models from 111 brands, and you can say &quot;set the bedroom AC to 22&quot;.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-one-app/"><b>Smart Life, WiZ, Shelly and Hue in one app</b><span>Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.</span></a></li><li><a href="/guides/smart-home-local-ai-ollama/"><b>Your home with a local AI (Ollama)</b><span>&quot;I&#x27;m going to bed&quot;, &quot;I&#x27;m hot&quot;: free-form phrases understood by a model running on your own computer. Your commands never leave home.</span></a></li><li><a href="/guides/share-smart-home-with-family/"><b>Your home for the whole family</b><span>Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.</span></a></li><li><a href="/guides/several-homes-and-backup/"><b>Several homes and backups</b><span>Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.</span></a></li><li><a href="/guides/door-motion-temperature-sensors/"><b>Door, motion and temperature sensors</b><span>Sensors turn routines into something useful: the AC off when a window opens, an alert if the fridge warms up. Which ones work with DoSync and how to connect them.</span></a></li><li><a href="/guides/smart-locks-gates-garage-doors/"><b>Locks, gates and garage doors</b><span>How DoSync handles what lets people in: it always asks before opening, also in routines and scenes. Who can open, and how to set up a gate on a relay.</span></a></li><li><a href="/guides/connect-home-assistant-to-dosync/"><b>Connect Home Assistant</b><span>Control what you have in Home Assistant by saying what you want, next to the rest of your devices. The token, what comes along and what stays there.</span></a></li><li><a href="/guides/dosync-hub-raspberry-pi/"><b>The hub on a Raspberry Pi</b><span>A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.</span></a></li><li><a href="/guides/widget-quick-settings-app-lock/"><b>Widget, quick settings and app lock</b><span>Run a scene from the home screen or the quick settings, without opening the app. And lock DoSync with your fingerprint or a PIN so nobody else can use it.</span></a></li><li><a href="/guides/large-text-and-talkback/"><b>Large text and TalkBack</b><span>We tried DoSync with TalkBack and with the largest text size. What reads well, the one thing you have to go and find, and how to name your devices so they fit.</span></a></li></ul>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/">DoSync App</a>
+      <a href="/guides/">Guides</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacy</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App is free; its source code is not public.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

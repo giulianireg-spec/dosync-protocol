@@ -168,7 +168,7 @@ GUIDES_HELP = [
 <p class="lead">DoSync understands everyday commands on the phone itself: free, without an account, and without sending anything anywhere. Type them or tap the microphone. Below, the phrases that work, by device, and the ones that need an AI.</p>
 
 <h2>How to say it</h2>
-<p>An action plus a device or a room, by the names you gave them in the app. If you say only the room, it's for everything in it. Small typos are fine.</p>
+<p>An action plus a device or a room, by the names you gave them in the app. If you say only the room, it's for everything in it. Small typos are fine. Good names help most: <a href="../how-to-name-your-smart-devices/">how to name your devices</a>.</p>
 
 <h2>Lights</h2>
 <p><span class="say">turn on the bedroom light</span> <span class="say">turn off all the lights</span> <span class="say">living room light to 30%</span> <span class="say">set the lamp to blue</span> <span class="say">bedroom light in warm white</span> <span class="say">dim the lights</span></p>
@@ -223,7 +223,7 @@ GUIDES_HELP = [
 <p class="lead">DoSync entiende las órdenes de todos los días en el mismo teléfono: gratis, sin cuenta y sin mandar nada a ningún lado. Escríbelas o toca el micrófono. Aquí están las frases que funcionan, por aparato, y las que necesitan una IA.</p>
 
 <h2>Cómo decirlo</h2>
-<p>Una acción y un aparato o un lugar, con los nombres que les pusiste en la app. Si dices solo el lugar, es para todo lo que hay ahí. Los errores chicos de tipeo no importan.</p>
+<p>Una acción y un aparato o un lugar, con los nombres que les pusiste en la app. Si dices solo el lugar, es para todo lo que hay ahí. Los errores chicos de tipeo no importan. Lo que más ayuda son los buenos nombres: <a href="../como-nombrar-tus-aparatos/">cómo nombrar tus aparatos</a>.</p>
 
 <h2>Luces</h2>
 <p><span class="say">prende la luz del cuarto</span> <span class="say">apaga todas las luces</span> <span class="say">luz del living al 30 %</span> <span class="say">pon la lámpara en azul</span> <span class="say">luz del cuarto en blanco cálido</span> <span class="say">baja las luces</span></p>
@@ -694,7 +694,7 @@ GUIDES_HELP = [
 <h2>Bueno saber</h2>
 <ul>
   <li>Se actualiza solo, siempre con versiones firmadas por DoSync. Si una nueva no arranca, vuelve a la anterior.</li>
-  <li>Para ver si está andando: <code>sudo dosync-hub estado</code></li>
+  <li>Para ver si está funcionando: <code>sudo dosync-hub estado</code></li>
   <li>Quien tenga la Raspberry Pi en la mano podría leer su tarjeta de memoria. Déjala adentro de la casa.</li>
   <li>Todos los comandos, y cómo desinstalarlo, están en la <a href="{HUB_GUIDE_ES}">guía completa en GitHub</a>.</li>
 </ul>
