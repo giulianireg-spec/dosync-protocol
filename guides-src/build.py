@@ -22,6 +22,70 @@ from content_start import GUIDES_START  # noqa: E402
 GUIDES = (GUIDES_IR[:1] + GUIDES_START[:2] + GUIDES_IR[1:2] + GUIDES_HELP[:2] + GUIDES_MORE[:3] + _FIRST[:1] + GUIDES_IR[2:]
           + _FIRST[1:] + GUIDES_MORE[3:] + GUIDES_START[2:3] + GUIDES_HELP[2:] + GUIDES_START[3:])
 
+# How the guides are grouped (a panel review, 19/12/2026): a beginner path in order, the troubleshooting
+# guide on its own, then five topics with the advanced ones last and marked optional. Every guide is in
+# exactly one place (checked in main()).
+PATH = ['pillar', 'start', 'names', 'say', 'routines']
+HELP = 'help'
+SECTIONS = [
+  ('daily', {'es': ('Para todos los días', 'Rutinas listas para copiar, tu casa a un toque y la app con letra grande.'),
+             'en': ('Every day', 'Routines to copy, your home one tap away, and the app with large text.')},
+   ['recipes', 'widget', 'access']),
+  ('devices', {'es': ('Tus aparatos', 'Cómo sumar cada tipo de aparato: marcas, tele, aire, controles remotos, sensores y cerraduras.'),
+               'en': ('Your devices', 'How to add each kind of device: brands, TV, AC, remotes, sensors and locks.')},
+   ['brands', 'tv', 'ac', 'irremote', 'broadlink', 'sensors', 'doors']),
+  ('away', {'es': ('Cuando no estás en casa', 'Avisos que te llegan afuera, y un hub para que tu casa siga respondiendo. Es opcional.'),
+            'en': ("When you're away", 'Alerts that reach you outside, and a hub so your home keeps responding. Optional.')},
+   ['security', 'hub']),
+  ('family', {'es': ('Familia, casas y teléfonos', 'Compartir tu casa, tener más de una y cambiar de teléfono sin perder nada.'),
+              'en': ('Family, homes and phones', 'Share your home, have more than one, and switch phones without losing anything.')},
+   ['family', 'homes', 'phone']),
+  ('advanced', {'es': ('Para ir más allá (opcional)', 'Home Assistant, una IA en tu computadora o una Raspberry Pi. Nada de esto hace falta para empezar.'),
+                'en': ('Going further (optional)', "Home Assistant, an AI on your computer or a Raspberry Pi. You don't need any of this to start.")},
+   ['ollama', 'ha', 'haconnect', 'pi']),
+]
+BY_KEY = {}   # filled in after GUIDES: key -> guide
+SECTION_OF = {k: sid for sid, _, keys in SECTIONS for k in keys}
+BY_KEY.update({g['key']: g for g in GUIDES})
+
+
+def section_name(key, lang):
+    if key in PATH:
+        return T[lang]['start_sec']
+    if key == HELP:
+        return T[lang]['help_btn']
+    return next(names[lang][0] for sid, names, keys in SECTIONS if key in keys)
+
+
+def section_id(key):
+    return 'start' if key in PATH else 'help' if key == HELP else SECTION_OF[key]
+
+
+def next_of(key):
+    """The guide that follows on the start path, and whether it is still part of the path."""
+    i = PATH.index(key)
+    return (PATH[i + 1], True) if i + 1 < len(PATH) else ('recipes', False)
+
+
+def related(key):
+    """Up to three guides to read next: the same topic first, then the basics."""
+    if key in PATH:
+        skip = {key, next_of(key)[0]}
+        pool = [HELP, 'brands', 'recipes', 'say', 'names']
+    elif key == HELP:
+        skip, pool = {key}, ['start', 'names', 'say']
+    else:
+        keys = next(ks for sid, _, ks in SECTIONS if key in ks)
+        i = keys.index(key)
+        skip, pool = {key}, keys[i + 1:] + keys[:i] + [HELP, 'start']
+    return [k for k in dict.fromkeys(pool) if k not in skip][:3]
+
+
+def card(g, lang, minutes=True):
+    d = g[lang]
+    m = f'<small>{d["minutes"]} {T[lang]["min"]}</small>' if minutes else ''
+    return f'<li><a href="/guides/{d["slug"]}/"><b>{d["short"]}</b><span>{html.escape(d["desc"])}</span>{m}</a></li>'
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'guides')
 SITE = 'https://dosync.dev'
@@ -43,14 +107,24 @@ T = {
          'cta_btn': 'Get it on Google Play', 'cta_more': 'More about the app',
          'idx_title': 'DoSync guides: smart home with your phone as the hub',
          'idx_desc': 'Step-by-step guides: problems and fixes, what to say without AI, scenes and routines, 10 routines to copy, an old phone as a smart home hub, your AC from your phone, Smart Life, WiZ, Shelly and Hue in one app, and more.',
-         'privacy': 'Privacy', 'contact': 'Contact', 'note': 'DoSync App is free; its source code is not public.'},
+         'privacy': 'Privacy', 'contact': 'Contact', 'note': 'DoSync App is free; its source code is not public.',
+         'path_h': 'New here? Start here', 'path_p': "Five short guides, in order. That's all you need to run your home.",
+         'path_total': 'min in all', 'step': 'Step {n} of {total}', 'next': 'Next step', 'then': 'What next',
+         'help_h': 'Something not working?', 'help_p': 'What to check first when a device does not show up, a routine did not run or the app did not understand you.',
+         'help_btn': 'Problems and fixes', 'topics': 'Topics', 'start_sec': 'Start here', 'related': 'You may also need',
+         'see_all': 'See all the guides', 'lead': 'How to run your home with DoSync, step by step. Start with the first five; the rest you read when you need them.'},
   'es': {'protocol': 'Protocolo', 'concepts': 'Conceptos', 'guides': 'Guías', 'guide': 'Guía', 'min': 'min de lectura',
          'all': 'Todas las guías', 'more': 'Más guías', 'skip': 'Ir al contenido',
          'cta_h': 'Prueba DoSync, gratis', 'cta_p': 'Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.',
          'cta_btn': 'Bajarla de Google Play', 'cta_more': 'Más sobre la app',
          'idx_title': 'Guías de DoSync: casa inteligente con tu teléfono como hub',
          'idx_desc': 'Guías paso a paso: problemas y soluciones, qué decir sin IA, escenas y rutinas, 10 rutinas para copiar, un teléfono viejo como hub, el aire desde el celular, Smart Life, WiZ, Shelly y Hue en una app, y más.',
-         'privacy': 'Privacidad', 'contact': 'Contacto', 'note': 'DoSync App es gratis; su código no es público.'},
+         'privacy': 'Privacidad', 'contact': 'Contacto', 'note': 'DoSync App es gratis; su código no es público.',
+         'path_h': '¿Primera vez? Empieza aquí', 'path_p': 'Cinco guías cortas, en orden. Con eso ya manejas tu casa.',
+         'path_total': 'min en total', 'step': 'Paso {n} de {total}', 'next': 'Siguiente paso', 'then': 'Y después',
+         'help_h': '¿Algo no funciona?', 'help_p': 'Qué revisar primero cuando un aparato no aparece, una rutina no corrió o la app no te entendió.',
+         'help_btn': 'Problemas y soluciones', 'topics': 'Temas', 'start_sec': 'Empieza aquí', 'related': 'Te puede servir',
+         'see_all': 'Ver todas las guías', 'lead': 'Cómo manejar tu casa con DoSync, paso a paso. Empieza por las cinco primeras; las demás, cuando las necesites.'},
 }
 
 CSS = r'''
@@ -113,6 +187,46 @@ ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;widt
 .list b{display:block;font-size:18px;font-weight:800;letter-spacing:-.3px}
 .list span{display:block;font-size:14.5px;color:var(--muted);margin-top:4px;line-height:1.55}
 .list small{display:block;font-size:12px;font-weight:600;color:var(--faint);margin-top:8px;letter-spacing:.5px;text-transform:uppercase}
+.wrap.wide{max-width:980px}
+section[id],aside[id]{scroll-margin-top:84px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
+.chips a{font-size:14px;font-weight:600;color:var(--text);background:var(--plate);border-bottom:3px solid var(--edge);border-radius:20px;padding:6px 14px;text-decoration:none;line-height:1.4}
+@media(max-width:600px){.chips{gap:6px}.chips a{font-size:13px;padding:4px 11px}}
+.chips a:hover{color:var(--pilot-text)}
+.path-box{margin:32px 0 0;background:var(--ink);border-radius:8px;padding:26px 24px}
+.path-box h2{color:var(--on-ink);margin:0 0 6px}
+.path-box p{color:color-mix(in srgb,var(--on-ink) 72%,transparent);margin-bottom:0}
+ol.path{list-style:none;counter-reset:p;margin:16px 0 0}
+ol.path li{counter-increment:p;margin-bottom:8px}
+ol.path a{display:grid;grid-template-columns:28px 1fr;column-gap:14px;align-items:start;background:var(--plate);border-radius:6px;padding:14px 16px;text-decoration:none;color:var(--text)}
+ol.path a:hover{transform:translateY(1.5px)}
+ol.path a::before{content:counter(p);grid-row:1 / span 3;width:28px;height:28px;border-radius:50%;background:var(--pilot);color:#1E1E1C;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+ol.path b,ol.path span,ol.path small{grid-column:2}
+ol.path b{display:block;font-size:17px;font-weight:800;letter-spacing:-.2px;line-height:1.35}
+ol.path span{display:block;font-size:14.5px;color:var(--muted);line-height:1.5;margin-top:2px}
+ol.path small{display:block;font-size:12px;font-weight:600;color:var(--faint);margin-top:4px;letter-spacing:.5px;text-transform:uppercase}
+.path-box .path-total{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-top:12px}
+.callout{margin:18px 0 0;background:var(--plate);border-left:5px solid var(--pilot);border-radius:6px;padding:18px 20px}
+.callout-in{display:flex;gap:14px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.callout h2{font-size:20px;margin:0 0 2px}
+.callout p{margin:0;font-size:15px;max-width:560px}
+.btn.solid{background:var(--ink);border-color:var(--ink);color:var(--on-ink);white-space:nowrap}
+.sec-p{margin-bottom:0}
+.list.grid{display:grid;grid-template-columns:1fr;gap:10px}
+.list.grid li{margin:0}
+.list.grid a{height:100%}
+@media(min-width:760px){.list.grid{grid-template-columns:1fr 1fr}}
+.list.compact a{padding:14px 18px}
+.list.compact b{font-size:16.5px;line-height:1.35}
+.list.compact span,ol.path span{font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.list.compact small{margin-top:6px}
+.next{display:block;margin:44px 0 0;background:var(--plate);border:2px solid var(--pilot);border-radius:8px;padding:18px 20px;text-decoration:none;color:var(--text)}
+.next:hover{color:var(--text);transform:translateY(1.5px)}
+.next small{display:block;font-size:12px;font-weight:700;color:var(--pilot-text);letter-spacing:1px;text-transform:uppercase}
+.next b{display:block;font-size:20px;font-weight:800;letter-spacing:-.4px;margin:4px 0 2px}
+.next b::after{content:" →"}
+.next span{display:block;font-size:15px;color:var(--muted);line-height:1.55}
+.all-link{display:inline-block;margin-top:16px;font-weight:600}
 footer{margin-top:72px;padding:40px 0;background:var(--ink)}
 .footer-inner{max-width:1100px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
 .footer-links{display:flex;gap:24px;flex-wrap:wrap}
@@ -225,34 +339,68 @@ def guide_page(g, lang):
     switch = (f'<a href="{es_url}" hreflang="es" aria-current="{str(lang == "es").lower()}">ES</a>'
               f'<a href="{en_url}" hreflang="en" aria-current="{str(lang == "en").lower()}">EN</a>')
     q = '?lang=es' if lang == 'es' else ''
-    more = ''.join(f'<li><a href="/guides/{x[lang]["slug"]}/"><b>{x[lang]["short"]}</b><span>{html.escape(x[lang]["desc"])}</span></a></li>'
-                   for x in GUIDES if x['key'] != g['key'])
+    key = g['key']
+    # At the end: the next step (on the start path), then three related guides, not the whole list.
+    nxt = ''
+    if key in PATH:
+        nk, on_path = next_of(key)
+        nd = BY_KEY[nk][lang]
+        label = t['next'] if on_path else t['then']
+        nxt = (f'<a class="next" href="/guides/{nd["slug"]}/"><small>{label}</small><b>{nd["short"]}</b>'
+               f'<span>{html.escape(nd["desc"])}</span></a>\n')
+    more = ''.join(card(BY_KEY[k], lang, minutes=False) for k in related(key))
+    eyebrow = (t['step'].format(n=PATH.index(key) + 1, total=len(PATH)) if key in PATH else t['guide'])
+    crumb = f'<a href="/guides/{q}">{t["guides"]}</a> › <a href="/guides/{q}#{section_id(key)}">{section_name(key, lang)}</a>'
     body = d['body'].strip()
     return (head(lang, f'{d["title"]} · DoSync', d['desc'], url, [('en', en_url), ('es', es_url)], extra)
             + nav(lang, switch) + f'''<main id="main" class="wrap">
-<p class="crumbs"><a href="/guides/{q}">{t["guides"]}</a> ›</p>
+<p class="crumbs">{crumb}</p>
 <article>
-<p class="eyebrow">{t["guide"]} · {d["minutes"]} {t["min"]}</p>
+<p class="eyebrow">{eyebrow} · {d["minutes"]} {t["min"]}</p>
 <h1>{d["title"]}</h1>
 {body}
 </article>
-<aside class="cta">
+{nxt}<aside class="cta">
   <h2>{t["cta_h"]}</h2>
   <p>{t["cta_p"]}</p>
   <div class="btns"><a class="btn primary" href="{PLAY.format(key=g["key"])}">{t["cta_btn"]}</a><a class="btn" href="/app/{q}">{t["cta_more"]}</a></div>
 </aside>
-<h2>{t["more"]}</h2>
-<ul class="list">{more}</ul>
+<h2>{t["related"]}</h2>
+<ul class="list compact">{more}</ul>
+<a class="all-link" href="/guides/{q}">{t["see_all"]} →</a>
 </main>
 ''' + footer(lang))
 
 
 def index_page():
-    def items(lang):
+    def both(make):
+        """The index serves both languages (like /app/): each block twice, one shown per language."""
+        return make('en') + make('es')
+
+    def chips(lang):
         t = T[lang]
-        return ''.join(f'<li><a href="/guides/{g[lang]["slug"]}/"><b>{g[lang]["title"]}</b>'
-                       f'<span>{html.escape(g[lang]["desc"])}</span><small>{g[lang]["minutes"]} {t["min"]}</small></a></li>'
-                       for g in GUIDES)
+        links = [('start', t['start_sec'])] + [(sid, names[lang][0]) for sid, names, _ in SECTIONS] + [('help', t['help_h'])]
+        return (f'<div class="chips" role="navigation" lang="{lang}" aria-label="{t["topics"]}">'
+                + ''.join(f'<a href="#{sid}">{html.escape(name)}</a>' for sid, name in links) + '</div>')
+
+    def path(lang):
+        t = T[lang]
+        total = sum(int(BY_KEY[k][lang]['minutes']) for k in PATH)
+        steps = ''.join(card(BY_KEY[k], lang) for k in PATH)
+        return (f'<div lang="{lang}"><h2>{t["path_h"]}</h2><p>{t["path_p"]}</p><ol class="path">{steps}</ol>'
+                f'<p class="path-total">{total} {t["path_total"]}</p></div>')
+
+    def help_box(lang):
+        t, h = T[lang], BY_KEY[HELP][lang]
+        return (f'<div lang="{lang}" class="callout-in"><div><h2>{t["help_h"]}</h2><p>{t["help_p"]}</p></div>'
+                f'<a class="btn solid" href="/guides/{h["slug"]}/">{t["help_btn"]} →</a></div>')
+
+    def section(sid, names, keys):
+        def one(lang):
+            return (f'<div lang="{lang}"><h2>{html.escape(names[lang][0])}</h2><p class="sec-p">{names[lang][1]}</p>'
+                    f'<ul class="list grid compact">{"".join(card(BY_KEY[k], lang) for k in keys)}</ul></div>')
+        return f'<section id="{sid}">{both(one)}</section>\n'
+
     switch = ('<button type="button" data-set-lang="es" aria-pressed="false">ES</button>'
               '<button type="button" data-set-lang="en" aria-pressed="true">EN</button>')
     page = head('en', T['en']['idx_title'], T['en']['idx_desc'], '/guides/', []) + nav('en', switch)
@@ -261,14 +409,15 @@ def index_page():
     page = page.replace(f'>{T["en"]["concepts"]}<', '><span lang="es">Conceptos</span><span lang="en">Concepts</span><')
     page = page.replace('>Guides</a></div>', '><span lang="es">Guías</span><span lang="en">Guides</span></a></div>')
     page = page.replace('href="/app/">App', 'href="/app/">App')
-    page += f'''<main id="main" class="wrap">
+    page += f'''<main id="main" class="wrap wide">
 <p class="crumbs"><a href="/app/">DoSync App</a> ›</p>
 <h1 lang="en">Guides</h1><h1 lang="es">Guías</h1>
-<p class="lead" lang="en">How to run your home with DoSync, step by step: your phone as the hub, no extra hardware, in your own words.</p>
-<p class="lead" lang="es">Cómo manejar tu casa con DoSync, paso a paso: tu teléfono como hub, sin comprar nada, diciendo lo que quieres.</p>
-<ul class="list" lang="en">{items("en")}</ul>
-<ul class="list" lang="es">{items("es")}</ul>
-<aside class="cta">
+<p class="lead" lang="en">{T["en"]["lead"]}</p>
+<p class="lead" lang="es">{T["es"]["lead"]}</p>
+{both(chips)}
+<section id="start" class="path-box">{both(path)}</section>
+<aside id="help" class="callout">{both(help_box)}</aside>
+{"".join(section(sid, names, keys) for sid, names, keys in SECTIONS)}<aside class="cta">
   <h2 lang="en">{T["en"]["cta_h"]}</h2><h2 lang="es">{T["es"]["cta_h"]}</h2>
   <p lang="en">{T["en"]["cta_p"]}</p><p lang="es">{T["es"]["cta_p"]}</p>
   <div class="btns"><a class="btn primary" href="{PLAY.format(key="indice")}"><span lang="en">{T["en"]["cta_btn"]}</span><span lang="es">{T["es"]["cta_btn"]}</span></a><a class="btn" href="/app/"><span lang="en">{T["en"]["cta_more"]}</span><span lang="es">{T["es"]["cta_more"]}</span></a></div>
@@ -311,6 +460,10 @@ def sitemap():
 
 
 def main():
+    placed = PATH + [HELP] + [k for _, _, keys in SECTIONS for k in keys]
+    missing, twice = set(BY_KEY) - set(placed), {k for k in placed if placed.count(k) > 1}
+    if missing or twice or set(placed) - set(BY_KEY):
+        sys.exit(f'Guías sin tema: {sorted(missing)}; repetidas: {sorted(twice)}; desconocidas: {sorted(set(placed) - set(BY_KEY))}')
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, 'guides.css'), 'w', encoding='utf-8').write(CSS.strip() + '\n')
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(index_page())
