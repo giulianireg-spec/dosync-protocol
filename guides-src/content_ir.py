@@ -16,7 +16,7 @@ GUIDES_IR = [
       'title': 'Home automation with just your phone: how to start without buying a hub',
       'short': 'Home automation with your phone: start here',
       'desc': "Start a smart home with what you already have: your phone, your Wi-Fi and the remotes in the drawer. What you can control, what you need and where to begin.",
-      'minutes': 7,
+      'minutes': 3,
       'body': '''
 <p class="lead">Home automation sounds like hubs, wiring and a weekend of setup. It doesn't have to. If you have an Android phone and Wi-Fi, you can start today with what's already in your home, and add things only when you want them.</p>
 
@@ -62,9 +62,9 @@ GUIDES_IR = [
     'es': {
       'slug': 'domotica-con-el-celular',
       'title': 'Domótica con el celular: cómo empezar sin comprar un hub',
-      'short': 'Domótica con el celular: empieza acá',
+      'short': 'Domótica con el celular: empieza aquí',
       'desc': 'Empieza tu casa inteligente con lo que ya tienes: el celular, el WiFi y los controles remotos del cajón. Qué puedes manejar, qué necesitas y por dónde empezar.',
-      'minutes': 7,
+      'minutes': 3,
       'body': '''
 <p class="lead">La domótica suena a hubs, cables y un fin de semana configurando. No tiene por qué. Si tienes un celular Android y WiFi, puedes empezar hoy con lo que ya hay en tu casa, y sumar cosas solo cuando quieras.</p>
 
@@ -72,7 +72,7 @@ GUIDES_IR = [
 <p>Tres cosas, de lo simple a lo avanzado:</p>
 <ul>
   <li><strong>Manejar todo desde un lugar:</strong> luces, aire, tele y enchufes desde el celular, en vez de un control y una app por marca.</li>
-  <li><strong>Que las cosas pasen solas:</strong> la luz del frente al atardecer, todo apagado al salir, un aviso si se calienta la heladera.</li>
+  <li><strong>Que las cosas pasen solas:</strong> la luz del frente al atardecer, todo apagado al salir, un aviso si se calienta el refrigerador.</li>
   <li><strong>Hablarle a tu casa:</strong> "apaga todo en el living", "¿quedó alguna luz prendida?".</li>
 </ul>
 
@@ -80,7 +80,7 @@ GUIDES_IR = [
 <ul>
   <li><strong>Tu celular puede ser un control remoto universal.</strong> Muchos Xiaomi, Redmi y POCO tienen emisor infrarrojo: manejan el aire, la tele y el ventilador que vinieron con control. <a href="../celular-como-control-remoto-universal/">Tu celular como control remoto universal</a>.</li>
   <li><strong>Tu tele probablemente ya está conectada.</strong> Las Samsung, LG, Sony, Philips y las Android TV se manejan por WiFi. <a href="../controlar-la-tele-desde-el-celular/">Controla la tele desde el celular</a>.</li>
-  <li><strong>Muchos aparatos inteligentes baratos son Tuya por dentro.</strong> Ese enchufe o esa lámpara WiFi de Mercado Libre suele andar con Smart Life. <a href="../smart-life-wiz-shelly-hue-una-app/">Smart Life, WiZ, Shelly y Hue en una app</a>.</li>
+  <li><strong>Muchos aparatos inteligentes baratos son Tuya por dentro.</strong> Ese enchufe o esa lámpara WiFi de Mercado Libre suele funcionar con Smart Life. <a href="../smart-life-wiz-shelly-hue-una-app/">Smart Life, WiZ, Shelly y Hue en una app</a>.</li>
 </ul>
 
 <h2>Por dónde empezar: tres pasos</h2>
@@ -117,7 +117,7 @@ GUIDES_IR = [
       'title': 'Use your phone as a universal remote: TV, AC, fan and audio by infrared',
       'short': 'Your phone as a universal remote',
       'desc': "If your phone has an infrared emitter, it can replace the remotes for your TV, AC, fan and sound system, and you can control them by voice or with routines.",
-      'minutes': 5,
+      'minutes': 3,
       'body': '''
 <p class="lead">Many phones have a small infrared emitter on top, the same kind of light a remote uses. With it, your phone can replace the remotes for the TV, the AC, the fan and the sound system. And unlike a plain remote app, you can also say what you want, or let a routine do it.</p>
 
@@ -165,7 +165,7 @@ GUIDES_IR = [
       'title': 'Usa tu celular como control remoto universal: tele, aire, ventilador y audio por infrarrojo',
       'short': 'Tu celular como control remoto universal',
       'desc': 'Si tu celular tiene emisor infrarrojo, puede reemplazar los controles de la tele, el aire, el ventilador y el equipo de música, y los manejas por voz o con rutinas.',
-      'minutes': 5,
+      'minutes': 3,
       'body': '''
 <p class="lead">Muchos celulares tienen arriba un pequeño emisor infrarrojo, la misma luz que usa un control remoto. Con él, tu celular puede reemplazar los controles de la tele, el aire, el ventilador y el equipo de música. Y, a diferencia de una app de control remoto común, también puedes decir lo que quieres, o dejar que una rutina lo haga.</p>
 
@@ -218,7 +218,7 @@ GUIDES_IR = [
       'title': 'Control your TV from your phone: over Wi-Fi or by infrared',
       'short': 'Your TV from your phone',
       'desc': 'Samsung, LG, Sony, Philips, Android TV, Roku and Fire TV over Wi-Fi, and any TV with a remote by infrared. Volume, apps, inputs, typing a search, and turning it on.',
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
 <p class="lead">Your TV can be controlled from your phone in two ways: over <strong>Wi-Fi</strong>, if it's a smart TV, or by <strong>infrared</strong>, like its remote. The best setup often uses both.</p>
 
@@ -252,7 +252,7 @@ GUIDES_IR = [
       'title': 'Controla la tele desde el celular: por WiFi o por infrarrojo',
       'short': 'La tele desde el celular',
       'desc': 'Samsung, LG, Sony, Philips, Android TV, Roku y Fire TV por WiFi, y cualquier tele con control por infrarrojo. Volumen, apps, entradas, escribir en el buscador y prenderla.',
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
 <p class="lead">Tu tele se puede manejar desde el celular de dos formas: por <strong>WiFi</strong>, si es una smart TV, o por <strong>infrarrojo</strong>, como su control. Muchas veces lo mejor es usar las dos.</p>
 
@@ -291,7 +291,7 @@ GUIDES_IR = [
       'title': 'Broadlink: control every remote in the room over Wi-Fi, without its app',
       'short': 'Broadlink: every remote over Wi-Fi',
       'desc': "No infrared on your phone? A Broadlink RM covers the TV, the AC and the fan from anywhere in the house, learns buttons from the original remote, and works with DoSync without its app.",
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
 <p class="lead">A Broadlink RM (RM4 mini, RM4 pro and similar) is a small box that sends infrared over Wi-Fi. It's the answer when your phone has no emitter, when you want to control a device from another room, or when you want to teach it buttons from a remote that isn't in any library.</p>
 
@@ -328,8 +328,8 @@ GUIDES_IR = [
       'slug': 'broadlink-aprender-cualquier-control',
       'title': 'Broadlink: maneja todos los controles del cuarto por WiFi, sin su app',
       'short': 'Broadlink: todos los controles por WiFi',
-      'desc': '¿Tu celular no tiene infrarrojo? Un Broadlink RM cubre la tele, el aire y el ventilador desde cualquier parte de la casa, aprende botones del control original y anda con DoSync sin su app.',
-      'minutes': 4,
+      'desc': '¿Tu celular no tiene infrarrojo? Un Broadlink RM cubre la tele, el aire y el ventilador desde cualquier parte de la casa, aprende botones del control original y funciona con DoSync sin su app.',
+      'minutes': 2,
       'body': '''
 <p class="lead">Un Broadlink RM (RM4 mini, RM4 pro y similares) es una cajita que manda infrarrojo por WiFi. Es la respuesta cuando tu celular no tiene emisor, cuando quieres manejar un aparato desde otro cuarto, o cuando quieres enseñarle botones de un control que no está en ninguna biblioteca.</p>
 

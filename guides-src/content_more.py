@@ -19,7 +19,7 @@ GUIDES_MORE = [
       'title': 'Smart home scenes and routines, explained simply',
       'short': 'Scenes and routines, explained',
       'desc': 'A scene is several things at once ("night"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.',
-      'minutes': 6,
+      'minutes': 4,
       'body': f'''
 <p class="lead">Two ideas cover almost everything a smart home does by itself: <strong>scenes</strong> and <strong>routines</strong>. Once they click, setting up your home takes minutes.</p>
 
@@ -65,7 +65,7 @@ GUIDES_MORE = [
       'title': 'Escenas y rutinas de la casa inteligente, explicado fácil',
       'short': 'Escenas y rutinas, explicado fácil',
       'desc': 'Una escena es varias cosas a la vez ("noche"); una rutina hace una escena sola: a una hora, al atardecer, al llegar a casa o cuando cambia un aparato. Cómo armarlas en DoSync.',
-      'minutes': 6,
+      'minutes': 4,
       'body': f'''
 <p class="lead">Dos ideas alcanzan para casi todo lo que una casa inteligente hace sola: las <strong>escenas</strong> y las <strong>rutinas</strong>. Cuando las entiendes, armar tu casa lleva minutos.</p>
 
@@ -89,7 +89,7 @@ GUIDES_MORE = [
 <p>Cualquier rutina puede llevar <strong>"solo si…"</strong>: "al llegar a casa, prende el aire, <em>solo si</em> hace más de 26°".</p>
 
 <h2>Avisos en vez de (o además de) una escena</h2>
-<p>Activa <strong>Avisarme con un sonido</strong> y la rutina te manda una notificación con tu propio mensaje, por ejemplo "Se está calentando la heladera". Los sonidos <em>alarma</em> y <em>sirena</em> suenan aunque el teléfono esté en silencio. En las rutinas que reaccionan a un aparato, el aviso puede repetirse cada 5, 15, 30 o 60 minutos mientras siga pasando.</p>
+<p>Activa <strong>Avisarme con un sonido</strong> y la rutina te manda una notificación con tu propio mensaje, por ejemplo "Se está calentando el refrigerador". Los sonidos <em>alarma</em> y <em>sirena</em> suenan aunque el teléfono esté en silencio. En las rutinas que reaccionan a un aparato, el aviso puede repetirse cada 5, 15, 30 o 60 minutos mientras siga pasando.</p>
 
 <h2>Que las rutinas no se duerman</h2>
 <p>Android pausa las apps para ahorrar batería, y una rutina podría correr tarde. Cuando tienes una rutina activa, en la pestaña Rutinas aparece <em>Que las rutinas no se duerman</em>: toca <strong>Abrir ajustes de batería</strong> y deja a DoSync <em>Sin restricciones</em>, y permite las alarmas exactas. Gasta poco: con rutinas por hora, DoSync solo se despierta cuando toca. Si una rutina vigila un aparato, lo revisa cada medio minuto y gasta algo más.</p>
@@ -116,7 +116,7 @@ GUIDES_MORE = [
       'title': '10 smart home routines you can copy today',
       'short': '10 routines to copy',
       'desc': 'Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.',
-      'minutes': 7,
+      'minutes': 4,
       'body': f'''
 <p class="lead">Ten useful routines, each with the scene, the trigger and what you need. New to scenes and routines? Start with <a href="{ROUTINES_EN}">scenes and routines, explained</a>.</p>
 
@@ -136,7 +136,7 @@ GUIDES_MORE = [
 <p><strong>Scene "morning":</strong> bedroom light at 30% in warm white, blinds open. <strong>Routine:</strong> At a time → 7:00, Monday to Friday. For 30% and warm white, create the scene with <strong>By typing</strong>: "bedroom light to 30% in warm white and open the blinds".</p>
 
 <h2>6. Movie night</h2>
-<p><strong>Scene "movie":</strong> with <strong>By typing</strong>: "living room light to 10%, turn off the bedroom light and turn on the TV". Name the lights you want off: "the rest" would turn off the living room ones too. No routine: you just say <span class="say">movie</span> One of the handiest scenes to have.</p>
+<p><strong>Scene "movie":</strong> with <strong>By typing</strong>: "living room light to 10%, turn off the bedroom light and turn on the TV". Name the lights you want off: without AI, DoSync doesn't understand "the rest". No routine: you just say <span class="say">movie</span> One of the handiest scenes to have.</p>
 
 <h2>7. Window open, AC off</h2>
 <p><strong>Scene "AC off":</strong> turn off the AC. <strong>Routine:</strong> When a device changes → the window sensor <em>opens</em>. You need a door/window sensor (Zigbee2MQTT, Shelly BLU, SwitchBot or Home Assistant).</p>
@@ -163,8 +163,8 @@ GUIDES_MORE = [
       'slug': '10-rutinas-para-tu-casa-inteligente',
       'title': '10 rutinas para tu casa inteligente, listas para copiar',
       'short': '10 rutinas para copiar',
-      'desc': 'Buenas noches, la luz del frente al atardecer, al salir de casa, el aire al llegar, terminó el lavarropas, se abrió una ventana… Diez rutinas, cada una con cómo armarla.',
-      'minutes': 7,
+      'desc': 'Buenas noches, la luz del frente al atardecer, al salir de casa, el aire al llegar, terminó la lavadora, se abrió una ventana… Diez rutinas, cada una con cómo armarla.',
+      'minutes': 4,
       'body': f'''
 <p class="lead">Diez rutinas útiles, cada una con la escena, cuándo se hace y qué necesitas. ¿Recién empiezas? Mira primero <a href="{ROUTINES_ES}">escenas y rutinas, explicado fácil</a>.</p>
 
@@ -184,16 +184,16 @@ GUIDES_MORE = [
 <p><strong>Escena "mañana":</strong> la luz del cuarto al 30 % en blanco cálido, las persianas abiertas. <strong>Rutina:</strong> A una hora → 7:00, de lunes a viernes. Para el 30 % y el blanco cálido, crea la escena con <strong>Escribiendo</strong>: "luz del cuarto al 30 % en blanco cálido y abre las persianas".</p>
 
 <h2>6. Noche de película</h2>
-<p><strong>Escena "cine":</strong> con <strong>Escribiendo</strong>: "luz del living al 10 %, apaga las luces del cuarto y prende la tele". Nombra las luces que quieres apagar: "el resto" apagaría también las del living. Sin rutina: dices <span class="say">cine</span> y listo. Es de las escenas más prácticas.</p>
+<p><strong>Escena "cine":</strong> con <strong>Escribiendo</strong>: "luz del living al 10 %, apaga las luces del cuarto y prende la tele". Nombra las luces que quieres apagar: sin IA, DoSync no entiende "el resto". Sin rutina: dices <span class="say">cine</span> y listo. Es de las escenas más prácticas.</p>
 
 <h2>7. Ventana abierta, aire apagado</h2>
 <p><strong>Escena "aire apagado":</strong> apaga el aire. <strong>Rutina:</strong> Cuando un aparato cambie → el sensor de la ventana <em>se abra</em>. Necesitas un sensor de puerta o ventana (Zigbee2MQTT, Shelly BLU, SwitchBot o Home Assistant).</p>
 
-<h2>8. Terminó el lavarropas</h2>
-<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → el enchufe del lavarropas, <em>potencia baje de</em> 5 W. Activa <em>Avisarme con un sonido</em>, con el mensaje "Terminó el lavarropas". Necesitas un enchufe que mida consumo y le pase el dato a DoSync por Zigbee2MQTT, Home Assistant, Hubitat o Homey; los enchufes WiFi Shelly y Tapo todavía no se lo pasan. Si el lavarropas hace pausas, el aviso puede sonar antes del final: baja el número.</p>
+<h2>8. Terminó la lavadora</h2>
+<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → el enchufe de la lavadora, <em>potencia baje de</em> 5 W. Activa <em>Avisarme con un sonido</em>, con el mensaje "Terminó la lavadora". Necesitas un enchufe que mida consumo y le pase el dato a DoSync por Zigbee2MQTT, Home Assistant, Hubitat o Homey; los enchufes WiFi Shelly y Tapo todavía no se lo pasan. Si la lavadora hace pausas, el aviso puede sonar antes del final: baja el número.</p>
 
-<h2>9. Se está calentando la heladera</h2>
-<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → un sensor de temperatura dentro de la heladera <em>salga de</em> 1–7° (toca primero esa opción: ahí aparecen los dos números para cambiar). Aviso con el sonido <em>alarma</em>, repetido cada 15 minutos mientras siga pasando. Sirve igual para una cava de vinos o el cuarto de un bebé.</p>
+<h2>9. Se está calentando el refrigerador</h2>
+<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → un sensor de temperatura dentro del refrigerador <em>salga de</em> 1–7° (toca primero esa opción: ahí aparecen los dos números para cambiar). Aviso con el sonido <em>alarma</em>, repetido cada 15 minutos mientras siga pasando. Sirve igual para una cava de vinos o el cuarto de un bebé.</p>
 
 <h2>10. Una cámara dejó de responder</h2>
 <p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → la cámara <em>deje de responder por</em> 10 min. Aviso "Revisa la cámara del patio". Sirve para enterarte de que una cámara se quedó sin luz o sin WiFi.</p>
@@ -217,7 +217,7 @@ GUIDES_MORE = [
       'title': 'Smart home alerts while you are away: power cuts, cameras and doors',
       'short': 'Alerts while you are away',
       'desc': "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.",
-      'minutes': 5,
+      'minutes': 3,
       'body': f'''
 <p class="lead">The alerts that matter most are the ones you get when you're <em>not</em> home. Here are three you can set up in DoSync today, and an honest note on what each one can and can't tell you.</p>
 
@@ -256,7 +256,7 @@ GUIDES_MORE = [
       'title': 'Avisos de seguridad cuando no estás en casa: cortes de luz, cámaras y puertas',
       'short': 'Avisos cuando no estás',
       'desc': 'Que te avise si la casa se queda sin luz o sin internet, si una cámara de seguridad se desconecta, o si la puerta se abre con la llave puesta. Qué cubre cada aviso y qué no.',
-      'minutes': 5,
+      'minutes': 3,
       'body': f'''
 <p class="lead">Los avisos que más importan son los que te llegan cuando <em>no</em> estás en casa. Acá van tres que puedes armar hoy en DoSync, con una nota honesta sobre qué te puede decir cada uno y qué no.</p>
 
@@ -300,7 +300,7 @@ GUIDES_MORE = [
       'title': 'Share your smart home with your family, without a shared account',
       'short': 'Your home for the whole family',
       'desc': 'Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.',
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
 <p class="lead">Most smart home apps want everyone in the house to share one account, or to create several and juggle permissions. DoSync has no accounts at all, so sharing works differently: you send your home to another phone, encrypted.</p>
 
@@ -337,7 +337,7 @@ GUIDES_MORE = [
       'title': 'Comparte tu casa inteligente con la familia, sin una cuenta compartida',
       'short': 'Tu casa para toda la familia',
       'desc': 'Invita a alguien a tu hogar con un código de un solo uso, o vincula varios teléfonos al mismo hub para que todos manejen los mismos aparatos. Sin cuentas ni contraseñas compartidas.',
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
 <p class="lead">La mayoría de las apps de casa inteligente quieren que todos en la casa compartan una cuenta, o que creen varias y peleen con los permisos. DoSync no tiene cuentas, así que compartir funciona distinto: le mandas tu hogar a otro teléfono, cifrado.</p>
 
@@ -379,7 +379,7 @@ GUIDES_MORE = [
       'title': 'Several homes in one app, and how to back up your smart home',
       'short': 'Several homes and backups',
       'desc': 'Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.',
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
 <p class="lead">Your house, the beach house, your parents' place: DoSync keeps each one as a separate home, with its own devices, scenes and routines. And when you change phones, you take its devices, scenes, routines and accounts with you in one encrypted text.</p>
 
@@ -413,7 +413,7 @@ GUIDES_MORE = [
       'title': 'Varias casas en una app, y cómo respaldar tu casa inteligente',
       'short': 'Varias casas y respaldo',
       'desc': 'Tu casa y la casa de la playa en una app, cada una con sus aparatos, rutinas y su propia hora. Y cómo pasar todo a un teléfono nuevo con un respaldo cifrado.',
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
 <p class="lead">Tu casa, la casa de la playa, la de tus padres: DoSync guarda cada una como un hogar aparte, con sus aparatos, escenas y rutinas. Y cuando cambias de teléfono, te llevas los aparatos, las escenas, las rutinas y las cuentas en un solo texto cifrado.</p>
 

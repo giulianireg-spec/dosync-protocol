@@ -18,7 +18,7 @@ GUIDES_HELP = [
       'title': 'Smart home not working? Common problems and how to fix them',
       'short': 'Problems and fixes',
       'desc': "Your lights don't show up, a routine didn't run, the infrared doesn't respond, the app didn't understand you. What to check first for each one in DoSync.",
-      'minutes': 6,
+      'minutes': 4,
       'body': f'''
 <p class="lead">Find your problem below. Each one lists what to check, starting with the most likely cause.</p>
 <ul>
@@ -75,7 +75,7 @@ GUIDES_HELP = [
 <h2 id="hub">It can't find the hub, or the hub stops answering</h2>
 <ul>
   <li><strong>When linking:</strong> both have to be on the same Wi-Fi. The code works once, for 10 minutes; if it expired, ask the hub for a new one.</li>
-  <li><strong>It works for a while and then stops:</strong> Android is putting the old phone to sleep. Set DoSync to <em>Unrestricted</em> there and check that the "DoSync hub active" notification is still showing.</li>
+  <li><strong>It works for a while and then stops:</strong> Android is putting the old phone to sleep. Set DoSync to <em>Unrestricted</em> there and check that the "DoSync hub on" notification is still showing.</li>
   <li><strong>It restarted:</strong> if the old phone has a PIN, unlock it once. Until then Android doesn't let any app start.</li>
 </ul>
 <p>Every brand's battery setting is in the <a href="{HUB_GUIDE_EN}">hub guide on GitHub</a>.</p>
@@ -88,7 +88,7 @@ GUIDES_HELP = [
       'title': '¿Tu casa inteligente no responde? Problemas comunes y cómo resolverlos',
       'short': 'Problemas y soluciones',
       'desc': 'No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.',
-      'minutes': 6,
+      'minutes': 4,
       'body': f'''
 <p class="lead">Busca tu problema en la lista. En cada uno está qué revisar, empezando por la causa más común.</p>
 <ul>
@@ -150,7 +150,7 @@ GUIDES_HELP = [
 </ul>
 <p>El ajuste de batería de cada marca está en la <a href="{HUB_GUIDE_ES}">guía del hub en GitHub</a>.</p>
 
-<p class="note">¿Sigue sin andar? Escribe a <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a> con la marca y el modelo, qué hiciste y qué dijo la app.</p>
+<p class="note">¿Sigue sin funcionar? Escribe a <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a> con la marca y el modelo, qué hiciste y qué dijo la app.</p>
 ''',
     },
   },
@@ -163,7 +163,7 @@ GUIDES_HELP = [
       'title': 'What you can say to your smart home without AI: phrases that work offline',
       'short': 'What you can say without AI',
       'desc': 'Lights, AC, TV, blinds, vacuum and questions: the phrases DoSync understands on the phone itself, free and offline, and the ones that need an AI.',
-      'minutes': 5,
+      'minutes': 3,
       'body': '''
 <p class="lead">DoSync understands everyday commands on the phone itself: free, without an account, and without sending anything anywhere. Type them or tap the microphone. Below, the phrases that work, by device, and the ones that need an AI.</p>
 
@@ -208,19 +208,19 @@ GUIDES_HELP = [
 <h2>Good to know</h2>
 <ul>
   <li>If a word isn't clear, DoSync says so instead of guessing.</li>
-  <li>"Everything" leaves out the devices marked <em>Don't turn off with groups</em>, like the fridge or the router. Set it on each device's card.</li>
+  <li>"Everything" means lights, TVs, speakers, ACs and fans. Name plugs and relays; and devices marked <em>Don't turn off with groups</em>, like the fridge or the router, are left out. Set it on each device's card.</li>
   <li>It works in English, Spanish, Portuguese, French, German and Italian.</li>
 </ul>
 ''',
     },
     'es': {
       'slug': 'que-decirle-sin-ia',
-      'title': 'Qué le puedes decir a tu casa inteligente sin IA: frases que andan sin internet',
+      'title': 'Qué le puedes decir a tu casa inteligente sin IA: frases que funcionan sin internet',
       'short': 'Qué le puedes decir sin IA',
       'desc': 'Luces, aire, tele, persianas, aspiradora y preguntas: las frases que DoSync entiende en el mismo teléfono, gratis y sin internet, y las que necesitan una IA.',
-      'minutes': 5,
+      'minutes': 3,
       'body': '''
-<p class="lead">DoSync entiende las órdenes de todos los días en el mismo teléfono: gratis, sin cuenta y sin mandar nada a ningún lado. Escríbelas o toca el micrófono. Acá están las frases que andan, por aparato, y las que necesitan una IA.</p>
+<p class="lead">DoSync entiende las órdenes de todos los días en el mismo teléfono: gratis, sin cuenta y sin mandar nada a ningún lado. Escríbelas o toca el micrófono. Aquí están las frases que funcionan, por aparato, y las que necesitan una IA.</p>
 
 <h2>Cómo decirlo</h2>
 <p>Una acción y un aparato o un lugar, con los nombres que les pusiste en la app. Si dices solo el lugar, es para todo lo que hay ahí. Los errores chicos de tipeo no importan.</p>
@@ -253,7 +253,7 @@ GUIDES_HELP = [
 
 <h2>Qué necesita una IA</h2>
 <ul>
-  <li>Las frases libres: "me voy a dormir", "hace mucho calor acá".</li>
+  <li>Las frases libres: "me voy a dormir", "hace mucho calor aquí".</li>
   <li>Las excepciones: "apaga todo menos el living".</li>
   <li>Lo que es para más tarde: "apaga la tele en 10 minutos", "a las 11". Para una hora fija, una <a href="../escenas-y-rutinas-explicado-facil/">rutina</a> no necesita IA.</li>
   <li>Las preguntas sobre el mundo: el clima, las noticias.</li>
@@ -263,7 +263,7 @@ GUIDES_HELP = [
 <h2>Bueno saber</h2>
 <ul>
   <li>Si una palabra no queda clara, DoSync te lo dice en vez de adivinar.</li>
-  <li>"Todo" deja afuera los aparatos marcados como <em>No apagar en grupo</em>, como la heladera o el router. Se marca en la tarjeta de cada aparato.</li>
+  <li>"Todo" es luces, teles, parlantes, aires y ventiladores. Los enchufes y relés, nómbralos; y quedan afuera los aparatos marcados como <em>No apagar en grupo</em>, como el refrigerador o el router. Se marca en la tarjeta de cada aparato.</li>
   <li>Funciona en español, inglés, portugués, francés, alemán e italiano.</li>
 </ul>
 ''',
@@ -278,7 +278,7 @@ GUIDES_HELP = [
       'title': 'Door, motion and temperature sensors: which to buy and how to use them',
       'short': 'Door, motion and temperature sensors',
       'desc': 'Sensors turn routines into something useful: the AC off when a window opens, an alert if the fridge warms up. Which ones work with DoSync and how to connect them.',
-      'minutes': 5,
+      'minutes': 3,
       'body': f'''
 <p class="lead">A sensor doesn't do anything by itself: it tells your home what's going on. A window opened, someone walked by, the fridge is warming up. With that, a routine can act or warn you.</p>
 
@@ -321,7 +321,7 @@ GUIDES_HELP = [
 <ul>
   <li>DoSync checks the sensors every half minute or so. It isn't instant, and it isn't a monitored alarm.</li>
   <li>You can also ask: <span class="say">what's the temperature in the bedroom?</span></li>
-  <li>To get the alerts while you're out, hand the sensor over to a <a href="../old-phone-smart-home-hub/">hub at home</a>.</li>
+  <li>To get the alerts while you're out, hand the sensor over to a <a href="../old-phone-smart-home-hub/">hub at home</a>. Shelly BLU sensors need an old phone as the hub: a Raspberry Pi can't hear them.</li>
   <li>These sensors are tested against simulators of their official formats, not yet with every real model: <a href="{COVERAGE}">coverage by brand</a>.</li>
 </ul>
 ''',
@@ -330,21 +330,21 @@ GUIDES_HELP = [
       'slug': 'sensores-puerta-movimiento-temperatura',
       'title': 'Sensores de puerta, movimiento y temperatura: cuáles comprar y cómo usarlos',
       'short': 'Sensores de puerta, movimiento y temperatura',
-      'desc': 'Los sensores hacen útiles a las rutinas: el aire se apaga si abres la ventana, te avisa si se calienta la heladera. Cuáles andan con DoSync y cómo conectarlos.',
-      'minutes': 5,
+      'desc': 'Los sensores hacen útiles a las rutinas: el aire se apaga si abres la ventana, te avisa si se calienta el refrigerador. Cuáles funcionan con DoSync y cómo conectarlos.',
+      'minutes': 3,
       'body': f'''
-<p class="lead">Un sensor no hace nada por sí solo: le cuenta a tu casa lo que está pasando. Se abrió una ventana, pasó alguien, se está calentando la heladera. Con eso, una rutina puede actuar o avisarte.</p>
+<p class="lead">Un sensor no hace nada por sí solo: le cuenta a tu casa lo que está pasando. Se abrió una ventana, pasó alguien, se está calentando el refrigerador. Con eso, una rutina puede actuar o avisarte.</p>
 
 <h2>Qué miden</h2>
 <ul>
   <li><strong>Puerta o ventana:</strong> se abre o se cierra.</li>
   <li><strong>Movimiento:</strong> lo detecta, o deja de detectarlo.</li>
   <li><strong>Temperatura y humedad:</strong> pasa de un número, baja de otro, o sale de un rango que eliges.</li>
-  <li><strong>Agua:</strong> una pérdida debajo de la pileta o al lado del lavarropas.</li>
+  <li><strong>Agua:</strong> una pérdida debajo del lavabo o al lado de la lavadora.</li>
   <li><strong>CO₂</strong> y <strong>consumo</strong>, en los aparatos que los miden.</li>
 </ul>
 
-<h2>Cuáles andan con DoSync</h2>
+<h2>Cuáles funcionan con DoSync</h2>
 <h3>Shelly BLU: lo más simple</h3>
 <p>Bluetooth, sin hub y sin cuenta. Hay de puerta, de movimiento, y de temperatura y humedad. Toca <em>Aparatos → Buscar todo en mi WiFi</em> con el sensor cerca del teléfono, y permite los dispositivos cercanos (Bluetooth) cuando Android lo pida. Deja apagado el cifrado del sensor: cifrado, DoSync no puede leerlo.</p>
 <p class="note">El Bluetooth llega a unos metros. Si el teléfono sale de casa, nadie escucha al sensor: para eso, deja un <a href="../telefono-viejo-hub-domotica/">teléfono viejo como hub</a>.</p>
@@ -365,7 +365,7 @@ GUIDES_HELP = [
 <ol class="steps">
   <li><strong>Ventana abierta, aire apagado:</strong> el sensor de la ventana <em>se abra</em> → una escena que apaga el aire.</li>
   <li><strong>La luz del pasillo de noche:</strong> el sensor <em>detecte movimiento</em> → una escena que prende la luz. Otra rutina con <em>deje de detectar movimiento</em> la apaga.</li>
-  <li><strong>Se está calentando la heladera:</strong> el termómetro <em>pase de</em> 8° → <em>Avisarme con un sonido</em>, cada 15 minutos mientras siga pasando.</li>
+  <li><strong>Se está calentando el refrigerador:</strong> el termómetro <em>pase de</em> 8° → <em>Avisarme con un sonido</em>, cada 15 minutos mientras siga pasando.</li>
   <li><strong>Agua en el piso:</strong> el sensor <em>detecte agua</em> → aviso con el sonido <em>sirena</em>.</li>
 </ol>
 <p>Con <em>Agregar "solo si…"</em> las afinas: la luz del pasillo, solo si otra luz está apagada.</p>
@@ -374,7 +374,7 @@ GUIDES_HELP = [
 <ul>
   <li>DoSync revisa los sensores cada medio minuto, más o menos. No es instantáneo, y no es una alarma monitoreada.</li>
   <li>También puedes preguntar: <span class="say">¿qué temperatura hay en el cuarto?</span></li>
-  <li>Para que los avisos te lleguen cuando no estás, pásale el sensor a un <a href="../telefono-viejo-hub-domotica/">hub en casa</a>.</li>
+  <li>Para que los avisos te lleguen cuando no estás, pásale el sensor a un <a href="../telefono-viejo-hub-domotica/">hub en casa</a>. Los Shelly BLU necesitan un teléfono viejo como hub: una Raspberry Pi no los escucha.</li>
   <li>Estos sensores están probados contra simuladores de sus formatos oficiales, todavía no con cada modelo real: <a href="{COVERAGE}">cobertura por marca</a>.</li>
 </ul>
 ''',
@@ -389,7 +389,7 @@ GUIDES_HELP = [
       'title': 'Smart locks, gates and garage doors: control them from your phone without surprises',
       'short': 'Locks, gates and garage doors',
       'desc': 'How DoSync handles what lets people in: it always asks before opening, also in routines and scenes. Who can open, and how to set up a gate on a relay.',
-      'minutes': 4,
+      'minutes': 3,
       'body': f'''
 <p class="lead">A light that turns on by mistake is a nuisance. A gate that opens by mistake is a problem. That's why DoSync treats anything that lets people in differently: <strong>it asks before opening, always</strong>.</p>
 
@@ -406,7 +406,7 @@ GUIDES_HELP = [
   <li><strong>Locks:</strong> Nuki, tedee, SwitchBot, and the ones you have in Home Assistant, SmartThings or Zigbee2MQTT.</li>
   <li><strong>Garage doors and gates:</strong> Tailwind, Somfy TaHoma, and any motor you control with a relay (Shelly, Sonoff, Tasmota, Smart Life).</li>
 </ul>
-<p>Look for yours in <em>Devices → Add a device</em>.</p>
+<p>Look up the brand (Nuki, Shelly, Sonoff…) in <em>Devices → Add a device</em>.</p>
 
 <h2>A gate on a relay: one thing to check</h2>
 <p>A Shelly wired to the gate's motor looks like a plug to the app. DoSync goes by its name: if it says "gate", "garage", "door" or similar, it asks before doing anything. If you named it "Relay 1", it can't know.</p>
@@ -428,7 +428,7 @@ GUIDES_HELP = [
 <p>With a <a href="../old-phone-smart-home-hub/">hub</a>, each linked phone is an <em>owner</em> or a <em>member</em>. A member can't unlock or open until an owner turns on <em>Can unlock locks and gates and disarm the alarm</em> for their phone. And only owners see who did what.</p>
 
 <h2>If someone picks up your phone</h2>
-<p>Turn on <em>Settings → App lock</em>: DoSync asks for your fingerprint, your face or a PIN before showing your home. <a href="../widget-quick-settings-app-lock/">How to set it up</a>.</p>
+<p>Turn on <em>Settings → Security</em>: DoSync asks for your fingerprint, your face or a PIN before showing your home. <a href="../widget-quick-settings-app-lock/">How to set it up</a>.</p>
 
 <h2>Good to know</h2>
 <ul>
@@ -443,7 +443,7 @@ GUIDES_HELP = [
       'title': 'Cerraduras, portones y puertas: manéjalos desde el celular sin sorpresas',
       'short': 'Cerraduras, portones y puertas',
       'desc': 'Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.',
-      'minutes': 4,
+      'minutes': 3,
       'body': f'''
 <p class="lead">Una luz que se prende por error molesta. Un portón que se abre por error es un problema. Por eso DoSync trata distinto a todo lo que deja entrar a alguien: <strong>pregunta antes de abrir, siempre</strong>.</p>
 
@@ -460,7 +460,7 @@ GUIDES_HELP = [
   <li><strong>Cerraduras:</strong> Nuki, tedee, SwitchBot, y las que tengas en Home Assistant, SmartThings o Zigbee2MQTT.</li>
   <li><strong>Portones y garages:</strong> Tailwind, Somfy TaHoma, y cualquier motor que manejes con un relé (Shelly, Sonoff, Tasmota, Smart Life).</li>
 </ul>
-<p>Busca el tuyo en <em>Aparatos → Agregar un aparato</em>.</p>
+<p>Busca la marca (Nuki, Shelly, Sonoff…) en <em>Aparatos → Agregar un aparato</em>.</p>
 
 <h2>Un portón con un relé: algo para revisar</h2>
 <p>Un Shelly conectado al motor del portón es un enchufe para la app. DoSync se guía por el nombre: si dice "portón", "garage", "puerta" o algo parecido, pregunta antes de hacer nada. Si le pusiste "Relé 1", no puede saberlo.</p>
@@ -482,7 +482,7 @@ GUIDES_HELP = [
 <p>Con un <a href="../telefono-viejo-hub-domotica/">hub</a>, cada teléfono vinculado es <em>dueño</em> o <em>miembro</em>. Un miembro no puede destrabar ni abrir hasta que un dueño activa <em>Puede abrir cerraduras, portones y desarmar la alarma</em> para su teléfono. Y solo los dueños ven quién hizo qué.</p>
 
 <h2>Si alguien agarra tu teléfono</h2>
-<p>Activa <em>Ajustes → Bloqueo de la app</em>: DoSync pide tu huella, tu cara o un PIN antes de mostrar tu casa. <a href="../widget-ajustes-rapidos-y-bloqueo/">Cómo activarlo</a>.</p>
+<p>Activa <em>Ajustes → Seguridad</em>: DoSync pide tu huella, tu cara o un PIN antes de mostrar tu casa. <a href="../widget-ajustes-rapidos-y-bloqueo/">Cómo activarlo</a>.</p>
 
 <h2>Bueno saber</h2>
 <ul>
@@ -502,7 +502,7 @@ GUIDES_HELP = [
       'title': 'Connect Home Assistant to DoSync, step by step',
       'short': 'Connect Home Assistant',
       'desc': 'Control what you have in Home Assistant by saying what you want, next to the rest of your devices. The token, what comes along and what stays there.',
-      'minutes': 4,
+      'minutes': 2,
       'body': f'''
 <p class="lead">If you already run Home Assistant, you don't have to choose. DoSync connects to it and puts its devices on the same screen as the rest, so you can control them by saying what you want. Your Home Assistant stays exactly as it is.</p>
 
@@ -518,7 +518,7 @@ GUIDES_HELP = [
 <h2>What comes along</h2>
 <ul>
   <li>Lights, switches, fans, blinds and garage doors, locks, thermostats and ACs, media players and vacuums.</li>
-  <li>Your Home Assistant scenes and scripts, to start them from DoSync.</li>
+  <li>Your Home Assistant scenes and scripts, to start them from their card in DoSync.</li>
   <li>Sensors: temperature, humidity, CO₂, power, door and window, motion and water. They work for <a href="../door-motion-temperature-sensors/">DoSync routines</a>.</li>
   <li>Lists, numbers and buttons you created there.</li>
 </ul>
@@ -546,7 +546,7 @@ GUIDES_HELP = [
       'title': 'Conecta Home Assistant a DoSync, paso a paso',
       'short': 'Conectar Home Assistant',
       'desc': 'Maneja lo que tienes en Home Assistant diciendo lo que quieres, junto al resto de tus aparatos. El token, qué viene y qué se queda allá.',
-      'minutes': 4,
+      'minutes': 2,
       'body': f'''
 <p class="lead">Si ya usas Home Assistant, no tienes que elegir. DoSync se conecta y pone sus aparatos en la misma pantalla que el resto, para que los manejes diciendo lo que quieres. Tu Home Assistant queda tal como está.</p>
 
@@ -562,7 +562,7 @@ GUIDES_HELP = [
 <h2>Qué viene</h2>
 <ul>
   <li>Luces, interruptores, ventiladores, persianas y portones, cerraduras, termostatos y aires, parlantes y teles, y aspiradoras.</li>
-  <li>Tus escenas y scripts de Home Assistant, para arrancarlos desde DoSync.</li>
+  <li>Tus escenas y scripts de Home Assistant, para arrancarlos desde su tarjeta en DoSync.</li>
   <li>Sensores: temperatura, humedad, CO₂, consumo, puerta y ventana, movimiento y agua. Sirven para las <a href="../sensores-puerta-movimiento-temperatura/">rutinas de DoSync</a>.</li>
   <li>Las listas, números y botones que creaste ahí.</li>
 </ul>
@@ -595,7 +595,7 @@ GUIDES_HELP = [
       'title': 'DoSync hub on a Raspberry Pi: install it with one command',
       'short': 'The hub on a Raspberry Pi',
       'desc': 'A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.',
-      'minutes': 5,
+      'minutes': 3,
       'body': f'''
 <p class="lead">You don't need a hub to use DoSync. But if you have a Raspberry Pi or an old computer that's always on, it can control your devices when the phone isn't home: it runs the routines and answers you from outside. It's free and optional.</p>
 
@@ -650,7 +650,7 @@ GUIDES_HELP = [
       'title': 'Hub DoSync en una Raspberry Pi: instálalo con un comando',
       'short': 'El hub en una Raspberry Pi',
       'desc': 'Una computadora chica que queda en casa, corre tus rutinas y te responde desde donde estés. Qué necesitas, el comando y cómo vincular tus teléfonos.',
-      'minutes': 5,
+      'minutes': 3,
       'body': f'''
 <p class="lead">No necesitas un hub para usar DoSync. Pero si tienes una Raspberry Pi o una computadora vieja siempre prendida, puede manejar tus aparatos cuando el teléfono no está en casa: corre las rutinas y te responde desde afuera. Es gratis y opcional.</p>
 
@@ -710,7 +710,7 @@ GUIDES_HELP = [
       'title': 'Control your home in one tap: the widget, quick settings and the app lock',
       'short': 'Widget, quick settings and app lock',
       'desc': 'Run a scene from the home screen or the quick settings, without opening the app. And lock DoSync with your fingerprint or a PIN so nobody else can use it.',
-      'minutes': 3,
+      'minutes': 2,
       'body': '''
 <p class="lead">For what you do every day, opening an app is too much. DoSync puts your scenes on the phone's home screen and in the quick settings, one tap away. And if you share the phone or leave it lying around, you can lock it.</p>
 
@@ -725,10 +725,10 @@ GUIDES_HELP = [
 </ol>
 
 <h2>Quick settings</h2>
-<p>They're the buttons you see when you swipe down from the top (Wi-Fi, flashlight…). Swipe down twice, tap the pencil and drag up <strong>DoSync scene</strong>. There are three, one for each of your first three scenes. They're handy because they work from any app.</p>
+<p>They're the buttons you see when you swipe down from the top (Wi-Fi, flashlight…). Swipe down twice, tap the pencil and drag up <strong>DoSync 1</strong>. There are three (DoSync 1, 2 and 3), one for each of your first three scenes. They're handy because they work from any app.</p>
 
 <h2>Lock the app</h2>
-<p>Anyone holding your unlocked phone could open DoSync and control your home. To prevent it, go to <em>Settings → App lock</em>:</p>
+<p>Anyone holding your unlocked phone could open DoSync and control your home. To prevent it, go to <em>Settings → Security</em>:</p>
 <ul>
   <li><strong>With the phone's lock:</strong> your fingerprint, your face, or the PIN you already use.</li>
   <li><strong>With a DoSync PIN:</strong> a different one, from 4 to 8 digits. Useful if other people know your phone's PIN.</li>
@@ -754,7 +754,7 @@ GUIDES_HELP = [
       'title': 'Tu casa a un toque: el widget, los ajustes rápidos y el bloqueo de la app',
       'short': 'Widget, ajustes rápidos y bloqueo',
       'desc': 'Haz una escena desde la pantalla de inicio o los ajustes rápidos, sin abrir la app. Y bloquea DoSync con tu huella o un PIN para que no lo use nadie más.',
-      'minutes': 3,
+      'minutes': 2,
       'body': '''
 <p class="lead">Para lo de todos los días, abrir una app es mucho. DoSync pone tus escenas en la pantalla de inicio del teléfono y en los ajustes rápidos, a un toque. Y si compartes el teléfono o lo dejas por ahí, puedes bloquearlo.</p>
 
@@ -769,10 +769,10 @@ GUIDES_HELP = [
 </ol>
 
 <h2>Los ajustes rápidos</h2>
-<p>Son los botones que ves al deslizar desde arriba (WiFi, linterna…). Desliza dos veces hacia abajo, toca el lápiz y arrastra <strong>Escena DoSync</strong> hacia arriba. Hay tres, una para cada una de tus primeras tres escenas. Son cómodos porque andan desde cualquier app.</p>
+<p>Son los botones que ves al deslizar desde arriba (WiFi, linterna…). Desliza dos veces hacia abajo, toca el lápiz y arrastra <strong>DoSync 1</strong> hacia arriba. Hay tres (DoSync 1, 2 y 3), uno para cada una de tus primeras tres escenas. Son cómodos porque funcionan desde cualquier app.</p>
 
 <h2>Bloquear la app</h2>
-<p>Quien tenga tu teléfono desbloqueado en la mano podría abrir DoSync y manejar tu casa. Para evitarlo, ve a <em>Ajustes → Bloqueo de la app</em>:</p>
+<p>Quien tenga tu teléfono desbloqueado en la mano podría abrir DoSync y manejar tu casa. Para evitarlo, ve a <em>Ajustes → Seguridad</em>:</p>
 <ul>
   <li><strong>Con el bloqueo del teléfono:</strong> tu huella, tu cara o el PIN que ya usas.</li>
   <li><strong>Con un PIN de DoSync:</strong> uno distinto, de 4 a 8 números. Sirve si otras personas saben el PIN de tu teléfono.</li>

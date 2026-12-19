@@ -18,7 +18,7 @@ GUIDES = [
       'title': 'Turn an old Android phone into your smart home hub',
       'short': 'An old phone as your hub',
       'desc': 'Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.',
-      'minutes': 6,
+      'minutes': 4,
       'body': f'''
 <p class="lead">That phone in the drawer has Wi-Fi, Bluetooth, often an infrared emitter and its own battery. Plugged in at home, it can run your smart home while you're out, and your everyday phone controls it from anywhere.</p>
 
@@ -72,7 +72,7 @@ GUIDES = [
       'title': 'Convierte un Android viejo en el hub de tu casa inteligente',
       'short': 'Un teléfono viejo como hub',
       'desc': 'Dale una segunda vida al teléfono del cajón: enchufado en casa, maneja tus luces, el aire y los enchufes aunque no estés. Sin comprar nada y sin servidor.',
-      'minutes': 6,
+      'minutes': 4,
       'body': f'''
 <p class="lead">Ese teléfono que quedó en un cajón tiene WiFi, Bluetooth, muchas veces un emisor infrarrojo y su propia batería. Enchufado en casa, puede manejar tu casa inteligente mientras estás afuera, y lo manejas desde tu teléfono de siempre, desde donde estés.</p>
 
@@ -131,7 +131,7 @@ GUIDES = [
       'title': 'A Home Assistant alternative that runs on your phone',
       'short': 'A Home Assistant alternative, no server',
       'desc': 'Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.',
-      'minutes': 5,
+      'minutes': 2,
       'body': f'''
 <p class="lead">Home Assistant is one of the best things that happened to smart homes. It also asks for a server that's always on, updates, and an afternoon of YAML. If what you want is to control your lights, AC and plugs from one app, there's a simpler way: let your phone be the hub.</p>
 
@@ -179,7 +179,7 @@ GUIDES = [
       'title': 'Una alternativa a Home Assistant que corre en tu teléfono',
       'short': 'Alternativa a Home Assistant, sin servidor',
       'desc': 'Home Assistant es ideal si quieres un servidor. Si solo quieres manejar luces, aires y enchufes diciendo lo que quieres, tu teléfono puede ser el hub.',
-      'minutes': 5,
+      'minutes': 2,
       'body': f'''
 <p class="lead">Home Assistant es de lo mejor que le pasó a la casa inteligente. También pide un servidor siempre prendido, actualizaciones y una tarde de YAML. Si lo que quieres es manejar luces, aires y enchufes desde una sola app, hay un camino más simple: que tu teléfono sea el hub.</p>
 
@@ -232,7 +232,7 @@ GUIDES = [
       'title': 'Control your air conditioner from your phone, with no extra hardware',
       'short': 'Your AC from your phone (infrared)',
       'desc': "If your phone has an infrared emitter, it's already a remote for your AC: 288 models from 111 brands, and you can say \"set the bedroom AC to 22\".",
-      'minutes': 4,
+      'minutes': 2,
       'body': f'''
 <p class="lead">Lost the AC remote, or tired of looking for it? If your phone has an infrared emitter, it already is the remote. And unlike a remote app, you can also just say "set the bedroom AC to 22" or put it in a routine.</p>
 
@@ -271,7 +271,7 @@ GUIDES = [
       'title': 'Maneja tu aire acondicionado desde el celular, sin comprar nada',
       'short': 'El aire desde el celular (infrarrojo)',
       'desc': 'Si tu teléfono tiene emisor infrarrojo, ya es el control de tu aire: 288 modelos de 111 marcas, y puedes decir "pon el aire del cuarto en 22".',
-      'minutes': 4,
+      'minutes': 2,
       'body': f'''
 <p class="lead">¿Perdiste el control del aire, o te cansaste de buscarlo? Si tu teléfono tiene emisor infrarrojo, ya es el control. Y, a diferencia de una app de control remoto, también puedes decir "pon el aire del cuarto en 22" o ponerlo en una rutina.</p>
 
@@ -287,7 +287,7 @@ GUIDES = [
   <li>Toca <em>Buscar marca y modelo</em> y escribe tu marca: la lista solo muestra las primeras. La biblioteca tiene <strong>288 aires de 111 marcas</strong>.</li>
   <li>Apunta el teléfono al aire y toca <em>Probar</em>: se prende en frío a 24°. Si no responde, prueba el modelo siguiente. Cuando responda, toca <strong>Usar</strong> y después <strong>Crear</strong>.</li>
 </ol>
-<p class="note">¿No está tu marca? Muchas marcas usan el control de otra: los códigos de Midea, Carrier y Gree andan en un montón (Surrey y BGH, por ejemplo).</p>
+<p class="note">¿No está tu marca? Muchas marcas usan el control de otra: los códigos de Midea, Carrier y Gree funcionan en un montón (Surrey y BGH, por ejemplo).</p>
 
 <h2>Qué puedes hacer después</h2>
 <ul>
@@ -315,7 +315,7 @@ GUIDES = [
       'title': 'Smart Life, WiZ, Shelly and Hue in one app, with no hub to buy',
       'short': 'Smart Life, WiZ, Shelly and Hue in one app',
       'desc': 'Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.',
-      'minutes': 5,
+      'minutes': 2,
       'body': f'''
 <p class="lead">Smart Life for the plugs, WiZ for the bulbs, Shelly behind the switch, Hue in the living room: four apps to turn off the lights before bed. DoSync puts them on one screen, and one sentence reaches all of them: <span class="say">turn off all the lights</span></p>
 
@@ -357,11 +357,11 @@ GUIDES = [
       'title': 'Smart Life, WiZ, Shelly y Hue en una sola app, sin comprar un hub',
       'short': 'Smart Life, WiZ, Shelly y Hue en una app',
       'desc': '¿Cuatro marcas, cuatro apps? DoSync las junta en una pantalla y las manejas diciendo lo que quieres. Cómo agregar cada una.',
-      'minutes': 5,
+      'minutes': 2,
       'body': f'''
 <p class="lead">Smart Life para los enchufes, WiZ para las lámparas, Shelly detrás de la llave, Hue en el living: cuatro apps para apagar las luces antes de dormir. DoSync las pone en una sola pantalla, y una frase llega a todas: <span class="say">apaga todas las luces</span></p>
 
-<h2>Empieza por acá: busca en tu WiFi</h2>
+<h2>Empieza por aquí: busca en tu WiFi</h2>
 <p>Instala DoSync y ve a <em>Aparatos → Buscar todo en mi WiFi</em>. Muchos aparatos aparecen solos (WiZ, Shelly, TP-Link, puentes Hue, teles, Chromecast, Sonos…). Para el resto, abajo está cómo agregar cada marca.</p>
 
 <h2>Smart Life / Tuya</h2>
@@ -385,7 +385,7 @@ GUIDES = [
 
 <h2>Después: háblales a todas juntas</h2>
 <ul>
-  <li>Lugares: pon cada aparato en su cuarto, y <span class="say">apaga todo en el living</span> anda sea de la marca que sea.</li>
+  <li>Lugares: pon cada aparato en su cuarto, y <span class="say">apaga todo en el living</span> funciona sea de la marca que sea.</li>
   <li>Escenas: "noche" apaga la Hue, la WiZ y el enchufe Smart Life a la vez.</li>
   <li>Rutinas: a las 23, o al llegar a casa.</li>
 </ul>
@@ -404,7 +404,7 @@ GUIDES = [
       'title': 'Control your smart home in plain words, with a local AI (Ollama)',
       'short': 'Your home with a local AI (Ollama)',
       'desc': '"I\'m going to bed", "I\'m hot": free-form phrases understood by a model running on your own computer. Your commands never leave home.',
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
 <p class="lead">"Turn off the living room light" is easy. "I'm going to bed" or "it's too hot in here" needs a language model. DoSync can use one running on your own computer with Ollama: free, and your commands never leave your home.</p>
 
@@ -440,9 +440,9 @@ GUIDES = [
       'title': 'Maneja tu casa diciendo lo que quieres, con una IA local (Ollama)',
       'short': 'Tu casa con una IA local (Ollama)',
       'desc': '"Me voy a dormir", "tengo calor": frases libres que entiende un modelo en tu propia computadora. Tus órdenes no salen de tu casa.',
-      'minutes': 4,
+      'minutes': 2,
       'body': '''
-<p class="lead">"Apaga la luz del living" es fácil. "Me voy a dormir" o "hace mucho calor acá" necesita un modelo de lenguaje. DoSync puede usar uno que corre en tu propia computadora con Ollama: gratis, y tus órdenes no salen de tu casa.</p>
+<p class="lead">"Apaga la luz del living" es fácil. "Me voy a dormir" o "hace mucho calor aquí" necesita un modelo de lenguaje. DoSync puede usar uno que corre en tu propia computadora con Ollama: gratis, y tus órdenes no salen de tu casa.</p>
 
 <h2>Primero: quizás no necesites IA</h2>
 <p>DoSync entiende las órdenes simples en el mismo teléfono, sin internet y gratis, en seis idiomas: <span class="say">apaga todo en el living</span> <span class="say">pon el aire del cuarto en 22</span> <span class="say">¿quedó alguna luz prendida?</span> Con errores de tipeo también. La IA es para las frases libres y para pedidos como "apaga todo menos el living". <a href="../que-decirle-sin-ia/">Qué le puedes decir sin IA</a>.</p>
@@ -465,7 +465,7 @@ GUIDES = [
 <h2>Bueno saber</h2>
 <ul>
   <li>La computadora tiene que estar prendida y en el mismo WiFi. Cuando no lo está, las órdenes simples siguen andando en el teléfono.</li>
-  <li>Un modelo de 8B anda bien en una computadora reciente con 16 GB de RAM; con placa de video, más rápido.</li>
+  <li>Un modelo de 8B funciona bien en una computadora reciente con 16 GB de RAM; con placa de video, más rápido.</li>
   <li>Las búsquedas en internet ("¿cómo está el clima?") siguen necesitando una IA en la nube.</li>
   <li>Entienda lo que entienda la IA, todo lo que abre algo (puertas, portones, cerraduras) o prende algo que calienta (un horno, una estufa) te pide confirmación antes.</li>
 </ul>
