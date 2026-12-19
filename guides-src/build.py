@@ -112,7 +112,8 @@ T = {
          'path_total': 'min in all', 'step': 'Step {n} of {total}', 'next': 'Next step', 'then': 'What next',
          'help_h': 'Something not working?', 'help_p': 'What to check first when a device does not show up, a routine did not run or the app did not understand you.',
          'help_btn': 'Problems and fixes', 'topics': 'Topics', 'start_sec': 'Start here', 'related': 'You may also need',
-         'see_all': 'See all the guides', 'lead': 'How to run your home with DoSync, step by step. Start with the first five; the rest you read when you need them.'},
+         'see_all': 'See all the guides', 'video': 'How it looks in the app (no sound)',
+         'video_alt': 'Video: {title}. Your browser can\'t play it here: <a href="{src}">download it</a>.', 'lead': 'How to run your home with DoSync, step by step. Start with the first five; the rest you read when you need them.'},
   'es': {'protocol': 'Protocolo', 'concepts': 'Conceptos', 'guides': 'Guías', 'guide': 'Guía', 'min': 'min de lectura',
          'all': 'Todas las guías', 'more': 'Más guías', 'skip': 'Ir al contenido',
          'cta_h': 'Prueba DoSync, gratis', 'cta_p': 'Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.',
@@ -124,7 +125,8 @@ T = {
          'path_total': 'min en total', 'step': 'Paso {n} de {total}', 'next': 'Siguiente paso', 'then': 'Y después',
          'help_h': '¿Algo no funciona?', 'help_p': 'Qué revisar primero cuando un aparato no aparece, una rutina no corrió o la app no te entendió.',
          'help_btn': 'Problemas y soluciones', 'topics': 'Temas', 'start_sec': 'Empieza aquí', 'related': 'Te puede servir',
-         'see_all': 'Ver todas las guías', 'lead': 'Cómo manejar tu casa con DoSync, paso a paso. Empieza por las cinco primeras; las demás, cuando las necesites.'},
+         'see_all': 'Ver todas las guías', 'video': 'Así se ve en la app (sin sonido)',
+         'video_alt': 'Video: {title}. Tu navegador no puede mostrarlo aquí: <a href="{src}">descárgalo</a>.', 'lead': 'Cómo manejar tu casa con DoSync, paso a paso. Empieza por las cinco primeras; las demás, cuando las necesites.'},
 }
 
 CSS = r'''
@@ -220,6 +222,9 @@ ol.path small{display:block;font-size:12px;font-weight:600;color:var(--faint);ma
 .list.compact b{font-size:16.5px;line-height:1.35}
 .list.compact span,ol.path span{font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .list.compact small{margin-top:6px}
+.demo{margin:26px 0 10px;display:flex;flex-direction:column;align-items:center}
+.demo video{display:block;width:100%;max-width:300px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#1E1E1C}
+.demo figcaption{font-size:13px;font-weight:600;color:var(--faint);margin-top:10px;text-align:center}
 .next{display:block;margin:44px 0 0;background:var(--plate);border:2px solid var(--pilot);border-radius:8px;padding:18px 20px;text-decoration:none;color:var(--text)}
 .next:hover{color:var(--text);transform:translateY(1.5px)}
 .next small{display:block;font-size:12px;font-weight:700;color:var(--pilot-text);letter-spacing:1px;text-transform:uppercase}
@@ -326,6 +331,25 @@ def footer(lang):
 '''
 
 
+VIDEO = os.path.join(OUT, 'video')
+
+
+def video(g, lang):
+    """A short demo recorded in the app, if there is one for this guide and language: guides/video/<key>-<lang>.mp4
+    plus its poster .jpg. Nothing loads until it's played (preload none), so the page stays light."""
+    name = f'{g["key"]}-{lang}'
+    if not os.path.exists(os.path.join(VIDEO, name + '.mp4')):
+        return '', None
+    t, d = T[lang], g[lang]
+    src, poster = f'/guides/video/{name}.mp4', f'/guides/video/{name}.jpg'
+    tag = (f'<figure class="demo"><video controls muted playsinline preload="none" width="720" height="1280" poster="{poster}">'
+           f'<source src="{src}" type="video/mp4">{t["video_alt"].format(title=html.escape(d["short"]), src=src)}</video>'
+           f'<figcaption>{t["video"]}</figcaption></figure>\n')
+    ld = {'@type': 'VideoObject', 'name': d['short'], 'description': d['desc'], 'inLanguage': lang,
+          'thumbnailUrl': SITE + poster, 'contentUrl': SITE + src, 'uploadDate': TODAY}
+    return tag, ld
+
+
 def guide_page(g, lang):
     other = 'es' if lang == 'en' else 'en'
     d, o, t = g[lang], g[other], T[lang]
@@ -334,6 +358,9 @@ def guide_page(g, lang):
           'inLanguage': lang, 'author': {'@type': 'Person', 'name': 'Rodrigo Giuliani'},
           'publisher': {'@type': 'Organization', 'name': 'DoSync', 'url': SITE},
           'dateModified': TODAY, 'mainEntityOfPage': SITE + url, 'image': SITE + '/app/img/og.png'}
+    demo, vld = video(g, lang)
+    if vld:
+        ld['video'] = vld
     extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     en_url, es_url = (url, ourl) if lang == 'en' else (ourl, url)
     switch = (f'<a href="{es_url}" hreflang="es" aria-current="{str(lang == "es").lower()}">ES</a>'
@@ -352,6 +379,10 @@ def guide_page(g, lang):
     eyebrow = (t['step'].format(n=PATH.index(key) + 1, total=len(PATH)) if key in PATH else t['guide'])
     crumb = f'<a href="/guides/{q}">{t["guides"]}</a> › <a href="/guides/{q}#{section_id(key)}">{section_name(key, lang)}</a>'
     body = d['body'].strip()
+    if demo:
+        # Right after the lead paragraph: what the guide is about, then what it looks like.
+        cut = body.index('</p>') + len('</p>') if body.startswith('<p class="lead">') else 0
+        body = body[:cut] + '\n' + demo + body[cut:].lstrip('\n')
     return (head(lang, f'{d["title"]} · DoSync', d['desc'], url, [('en', en_url), ('es', es_url)], extra)
             + nav(lang, switch) + f'''<main id="main" class="wrap">
 <p class="crumbs">{crumb}</p>
