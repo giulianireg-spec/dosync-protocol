@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve · DoSync</title>
+<meta name="description" content="Una cámara IP sirve para más que mirar: puede prender una luz, avisarte solo si ve a una persona o decirte que llegó un camión al portón. Cómo armarlo, cuánto cuesta y adónde va la foto.">
+<link rel="canonical" href="https://dosync.dev/guides/camara-ip-como-sensor-de-movimiento/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/security-camera-as-motion-sensor/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/camara-ip-como-sensor-de-movimiento/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/security-camera-as-motion-sensor/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve · DoSync">
+<meta property="og:description" content="Una cámara IP sirve para más que mirar: puede prender una luz, avisarte solo si ve a una persona o decirte que llegó un camión al portón. Cómo armarlo, cuánto cuesta y adónde va la foto.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/camara-ip-como-sensor-de-movimiento/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve", "description": "Una cámara IP sirve para más que mirar: puede prender una luz, avisarte solo si ve a una persona o decirte que llegó un camión al portón. Cómo armarlo, cuánto cuesta y adónde va la foto.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-20", "mainEntityOfPage": "https://dosync.dev/guides/camara-ip-como-sensor-de-movimiento/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Ir al contenido</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocolo</a>
+    <a href="/concepts" class="hide-sm">Conceptos</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Menú de la app">▾</button><div class="nav-drop"><a href="/app/?lang=es">App</a><a href="/guides/?lang=es" class="active">Guías</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/camara-ip-como-sensor-de-movimiento/" hreflang="es" aria-current="true">ES</a><a href="/guides/security-camera-as-motion-sensor/" hreflang="en" aria-current="false">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/?lang=es">Guías</a> › <a href="/guides/?lang=es#devices">Tus aparatos</a></p>
+<article>
+<p class="eyebrow">Guía · 5 min de lectura</p>
+<h1>Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve</h1>
+<p class="lead">La mayoría de las cámaras IP ya detectan movimiento. DoSync lee ese aviso y lo usa como cualquier otro sensor: para prender algo, para avisarte, o para no hacer nada si fue el viento. En una casa, un local, un depósito o un campo, la idea es la misma.</p>
+
+<h2>Qué necesitas</h2>
+<ul>
+  <li>Una cámara con <strong>ONVIF</strong> en tu red (Hikvision, Dahua, Imou, Reolink, Amcrest, Tapo y la mayoría de las demás), agregada en DoSync con su usuario y contraseña. En Imou y Dahua, la contraseña es el código de seguridad de la etiqueta de la cámara.</li>
+  <li>DoSync lee sus avisos de <strong>movimiento</strong>, y de <strong>persona</strong> si la cámara sabe distinguirlas (muchos modelos recientes de Hikvision y Dahua lo hacen).</li>
+  <li>Para que <em>mire la foto</em> antes de avisarte (persona, animal o vehículo), un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a>: una Raspberry Pi, una PC o un teléfono que quede en el lugar.</li>
+</ul>
+
+<h2>Cinco ideas para combinar</h2>
+<p><strong>1. La luz del pasillo de noche.</strong> <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>detecte movimiento</strong>. En <em>Solo si…</em>, toca <strong>+ Un horario</strong>: de 22:00 a 06:00. Escena: la luz del pasillo al 20 %.</p>
+<p><strong>2. Movimiento que dura, no una sombra que pasa.</strong> El mismo disparador, y en <em>Que siga así</em> elige <strong>3 min seguidos</strong>. La rutina solo se hace si el movimiento sigue.</p>
+<p><strong>3. El local después de cerrar.</strong> Movimiento, <em>solo si</em> entre las 21:00 y las 08:00 <em>y</em> <strong>no hay nadie</strong> (DoSync lo sabe por los teléfonos vinculados al hub). Aviso con el sonido <em>sirena</em>.</p>
+<p><strong>4. Un vehículo en el portón.</strong> Movimiento, <em>solo si</em> <strong>la cámara ve un vehículo</strong>. Aviso normal: "Llegó alguien al portón". Sirve en un campo, un depósito o una casa con un camino largo.</p>
+<p><strong>5. El perro se metió en el jardín.</strong> Movimiento, <em>solo si</em> la cámara ve <strong>un animal</strong>. Escena: prender el riego un minuto, o solo un aviso.</p>
+<p>El botón <em>+ O cuando otro aparato…</em> deja que una sola rutina vigile varias cámaras o sensores a la vez: "cuando la cámara del patio <em>o</em> el sensor de la puerta de atrás detecten movimiento".</p>
+
+<h2>Mirar la foto antes de avisar</h2>
+<p>El viento mueve las ramas, y una cámara que solo detecta movimiento también te avisa por eso. Con un hub, la rutina puede pedir <strong>"solo si la cámara ve una persona"</strong> (o un animal, o un vehículo). El hub saca una foto cuando empieza el movimiento y la mira:</p>
+<ul>
+  <li><strong>Con el detector de personas del hub:</strong> corre en el mismo hub, sin internet y sin costo. En una Raspberry Pi o una PC, actívalo en <em>Ajustes → Hub DoSync → Instalar el detector de personas</em> (unos 18 MB, una sola vez). Un teléfono que hace de hub ya lo trae.</li>
+  <li><strong>Con IA:</strong> en <em>Ajustes → Hub DoSync</em>, activa <strong>Que el hub mire las fotos de las cámaras con IA</strong>. El hub usa la IA que configuraste en tu teléfono y suma al aviso una descripción corta: "una persona junto al portón".</li>
+</ul>
+<p>Si eran las ramas, no hay aviso. Si el movimiento sigue, el hub vuelve a mirar cada minuto, así que una persona que entra después también avisa. Si el hub no puede mirar (sin IA, sin detector, llegó al tope del día), eliges tú: <strong>avisar igual</strong> o <strong>no avisar</strong>.</p>
+
+<h2>Cuánto cuesta</h2>
+<p>Con el detector, nada. Con tu propia clave de IA, una foto chica cuesta una fracción de centavo con los modelos más baratos: una cámara que salta 100 veces por día cuesta unos centavos por mes. Con la suscripción de IA de la versión de Google Play, cada foto usa un crédito. En los dos casos, pon un tope por día (100, 300 o 1000 fotos) en la tarjeta del hub; ahí también ves cuántas fotos miró hoy.</p>
+
+<h2>Adónde va la foto</h2>
+<p>La foto del aviso queda en el hub 7 días y después se borra; solo la ven el dueño y quien tenga permiso para abrir y desarmar. Con el detector o con Ollama en una computadora del lugar, la foto no sale de ahí. Con una IA en la nube, va a ese proveedor. El hub no saca fotos si ninguna rutina lo pide.</p>
+<p class="note">DoSync no es una alarma monitoreada: tus avisos no los mira nadie más que tú. Si una cámara deja de responder, mira <a href="../por-que-un-aparato-deja-de-responder/">por qué un aparato deja de responder</a>.</p>
+</article>
+<aside class="cta">
+  <h2>Prueba DoSync, gratis</h2>
+  <p>Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-camera">Bajarla de Google Play</a><a class="btn" href="/app/?lang=es">Más sobre la app</a></div>
+</aside>
+<h2>Te puede servir</h2>
+<ul class="list compact"><li><a href="/guides/cerraduras-portones-y-puertas/"><b>Cerraduras, portones y puertas</b><span>Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-una-app/"><b>Smart Life, WiZ, Shelly y Hue en una app</b><span>¿Cuatro marcas, cuatro apps? DoSync las junta en una pantalla y las manejas diciendo lo que quieres. Cómo agregar cada una.</span></a></li><li><a href="/guides/controlar-la-tele-desde-el-celular/"><b>La tele desde el celular</b><span>Samsung, LG, Sony, Philips, Android TV, Roku y Fire TV por WiFi, y cualquier tele con control por infrarrojo. Volumen, apps, entradas, escribir en el buscador y prenderla.</span></a></li></ul>
+<a class="all-link" href="/guides/?lang=es">Ver todas las guías →</a>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/?lang=es">DoSync App</a>
+      <a href="/guides/?lang=es">Guías</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacidad</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contacto</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App es gratis; su código no es público.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

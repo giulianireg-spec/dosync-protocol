@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why a smart device stopped responding: the device, a power cut, the Wi-Fi or the internet · DoSync</title>
+<meta name="description" content="When a camera, a sensor or a lock stops responding, DoSync tells you why if it can: only that device, a whole area, the Wi-Fi, the internet or the power. And alerts for power and internet cuts.">
+<link rel="canonical" href="https://dosync.dev/guides/why-a-smart-device-stopped-responding/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/why-a-smart-device-stopped-responding/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/por-que-un-aparato-deja-de-responder/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/why-a-smart-device-stopped-responding/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="Why a smart device stopped responding: the device, a power cut, the Wi-Fi or the internet · DoSync">
+<meta property="og:description" content="When a camera, a sensor or a lock stops responding, DoSync tells you why if it can: only that device, a whole area, the Wi-Fi, the internet or the power. And alerts for power and internet cuts.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/why-a-smart-device-stopped-responding/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why a smart device stopped responding: the device, a power cut, the Wi-Fi or the internet", "description": "When a camera, a sensor or a lock stops responding, DoSync tells you why if it can: only that device, a whole area, the Wi-Fi, the internet or the power. And alerts for power and internet cuts.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-20", "mainEntityOfPage": "https://dosync.dev/guides/why-a-smart-device-stopped-responding/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocol</a>
+    <a href="/concepts" class="hide-sm">Concepts</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/por-que-un-aparato-deja-de-responder/" hreflang="es" aria-current="false">ES</a><a href="/guides/why-a-smart-device-stopped-responding/" hreflang="en" aria-current="true">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/">Guides</a> › <a href="/guides/#away">When you're away</a></p>
+<article>
+<p class="eyebrow">Guide · 4 min read</p>
+<h1>Why a smart device stopped responding: the device, a power cut, the Wi-Fi or the internet</h1>
+<p class="lead">"The camera stopped responding" is worrying. "The camera stopped responding: the rest of the place responds, it was probably unplugged" is something you can act on. DoSync works out which one it is by asking everything else.</p>
+
+<h2>How it finds out</h2>
+<p>When a routine alerts you that a device stopped responding, the hub (or your phone, when it's on the place's Wi-Fi) checks right away:</p>
+<ul>
+  <li>whether the <strong>router</strong> answers;</li>
+  <li>whether there's <strong>internet</strong>;</li>
+  <li>whether the <strong>other devices</strong> answer, starting with the ones in the same room;</li>
+  <li>the device's <strong>battery</strong>, if it reports it;</li>
+  <li>and, on a phone acting as hub, whether it's still <strong>plugged in</strong>.</li>
+</ul>
+
+<h2>What the alert says</h2>
+<ul>
+  <li><strong>"Everything else at the place responds: it was unplugged, ran out of battery, or is out of WiFi range."</strong> Only that device went down.</li>
+  <li><strong>"Everything else responds and its battery was low: it probably ran out."</strong></li>
+  <li><strong>"Several devices in the same room went down at once…"</strong> It may be the power in that area, or a Wi-Fi repeater.</li>
+  <li><strong>"Several devices went down at once while the router kept working…"</strong> It may be the power in part of the place.</li>
+  <li><strong>"The router isn't responding: the WiFi went down or it was unplugged."</strong></li>
+  <li><strong>"The internet went down; everything on the local network keeps working."</strong> Devices that depend on a brand's cloud stop; the local ones go on.</li>
+  <li><strong>"The power went out at the place."</strong> Only a phone acting as hub, plugged into the wall, can tell.</li>
+</ul>
+
+<h2>Alerts for power, internet and Wi-Fi</h2>
+<p>These aren't devices, but routines can watch them. <em>+ New routine → When a device changes</em>, and at the end of the list: <strong>The power</strong>, <strong>Internet</strong> and <strong>The WiFi</strong>. For example, <em>when the power goes out</em> → alert with the <em>alarm</em> sound; or <em>when the internet comes back</em> → a normal alert.</p>
+<p>They also work as <em>only if…</em>: "when the freezer goes above −15°, <em>only if there is power</em>", so you aren't alerted twice for the same power cut.</p>
+<p class="note">Knowing about the power needs a phone acting as hub, plugged in: a Raspberry Pi or a PC can't tell whether they're running on the mains or on a UPS. And if the router has no battery, a power cut also takes the internet down: the alert reaches you when the hub can reach the internet again.</p>
+
+<h2>If the hub itself went off</h2>
+<p>When the hub comes back after being off for more than 10 minutes, it tells you: <strong>"The hub was off. From 03:10 to 04:25: probably a power cut, or it was unplugged."</strong> To be alerted <em>while</em> it's off, turn on <em>Alert me if contact with home is lost</em> in <em>Settings → DoSync hub</em>: see <a href="../smart-home-alerts-while-away/">alerts while you are away</a>.</p>
+
+<h2>Good to know</h2>
+<ul>
+  <li>Alerts with the <em>alarm</em> or <em>siren</em> sound reach your phone in about half a minute; the others, in about two.</li>
+  <li>The explanation is a best guess, not a certainty: a camera that rebooted for an update looks like one that was unplugged.</li>
+</ul>
+</article>
+<aside class="cta">
+  <h2>Try DoSync, free</h2>
+  <p>A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-offline">Get it on Google Play</a><a class="btn" href="/app/">More about the app</a></div>
+</aside>
+<h2>You may also need</h2>
+<ul class="list compact"><li><a href="/guides/old-phone-smart-home-hub/"><b>An old phone as your hub</b><span>Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.</span></a></li><li><a href="/guides/smart-home-alerts-while-away/"><b>Alerts while you are away</b><span>Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it&#x27;s locked. What each alert covers, and what it doesn&#x27;t.</span></a></li><li><a href="/guides/smart-home-troubleshooting/"><b>Problems and fixes</b><span>Your lights don&#x27;t show up, a routine didn&#x27;t run, the infrared doesn&#x27;t respond, the app didn&#x27;t understand you. What to check first for each one in DoSync.</span></a></li></ul>
+<a class="all-link" href="/guides/">See all the guides →</a>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/">DoSync App</a>
+      <a href="/guides/">Guides</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacy</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App is free; its source code is not public.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

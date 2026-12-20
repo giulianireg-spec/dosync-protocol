@@ -9,6 +9,14 @@ ROUTINES_ES = '../escenas-y-rutinas-explicado-facil/'
 ROUTINES_EN = '../smart-home-scenes-and-routines-explained/'
 RECIPES_ES = '../10-rutinas-para-tu-casa-inteligente/'
 RECIPES_EN = '../10-smart-home-routines-to-copy/'
+HUB_ES = '../telefono-viejo-hub-domotica/'
+HUB_EN = '../old-phone-smart-home-hub/'
+SECURITY_ES = '../avisos-de-seguridad-cuando-no-estas/'
+SECURITY_EN = '../smart-home-alerts-while-away/'
+OFFLINE_ES = '../por-que-un-aparato-deja-de-responder/'
+OFFLINE_EN = '../why-a-smart-device-stopped-responding/'
+CAMERA_ES = '../camara-ip-como-sensor-de-movimiento/'
+CAMERA_EN = '../security-camera-as-motion-sensor/'
 
 GUIDES_MORE = [
   # ─── Escenas y rutinas ──────────────────────────────────────────────────────
@@ -40,7 +48,16 @@ GUIDES_MORE = [
   <li><strong>When I get home / When I leave:</strong> detected through your home Wi-Fi, not GPS. It can take a minute. You need at least one device connected to your home Wi-Fi: infrared or accounts alone aren't enough.</li>
   <li><strong>When a device changes:</strong> a door opens, a light turns on, a sensor detects movement or water, the temperature goes above or below a number, the power of a plug that reports it drops, a camera stops responding.</li>
 </ul>
-<p>Any routine can add <strong>"only if…"</strong>: "when I get home, turn on the AC, <em>only if</em> it's above 26°".</p>
+<p>A routine that reacts to a device can watch several at once: <strong>+ Or when another device…</strong> ("when the back door <em>or</em> the garage door opens"). And under <em>For how long</em>, the change has to last a few minutes ("motion for 3 minutes in a row", "the freezer above −15° for 10 minutes").</p>
+<h2>"Only if…": combine conditions</h2>
+<p>Any routine can add <strong>"only if…"</strong>, and add up several; all of them have to hold:</p>
+<ul>
+  <li><strong>+ A device:</strong> "when I get home, turn on the AC, <em>only if</em> it's above 26°". With <strong>+ Another device</strong>, up to five.</li>
+  <li><strong>+ A time window:</strong> only between 22:00 and 07:00. It can cross midnight.</li>
+  <li><strong>+ If someone is there:</strong> <em>Nobody is in</em> or <em>Somebody is in</em>, worked out from the phones linked to the place. You choose how a phone that doesn't report where it is counts.</li>
+  <li><strong>+ What a camera sees:</strong> a person, an animal or a vehicle. The hub looks at a photo first: see <a href="{CAMERA_EN}">the camera as a sensor</a>.</li>
+</ul>
+<p>The power, the internet and the WiFi of the place can be used too, at the end of the device list: "when the freezer goes above −15°, <em>only if there is power</em>". More in <a href="{OFFLINE_EN}">when something stops responding</a>.</p>
 
 <h2>Alerts instead of (or as well as) a scene</h2>
 <p>Turn on <strong>Alert me with a sound</strong> and the routine sends you a notification with a message of your own, for example "The fridge is warming up". The <em>alarm</em> and <em>siren</em> sounds play even with the phone on silent. For routines that react to a device, the alert can repeat every 5, 15, 30 or 60 minutes while the problem lasts.</p>
@@ -50,7 +67,7 @@ GUIDES_MORE = [
 <h2>Phone or hub: where routines run</h2>
 <p>Routines run on your phone. When the phone leaves home, the ones that need your home network go with it. With a <a href="../old-phone-smart-home-hub/">hub at home</a> (an old phone or a Raspberry Pi), many of them move to the hub <strong>by themselves</strong>: there's no button to send them.</p>
 <ul>
-  <li><strong>They move to the hub:</strong> routines <em>at a time</em> (fixed, sunrise or sunset) and <em>when a device changes</em>, as long as <strong>all their devices</strong> are handed over to the hub: the scene's, the one being watched and the one in "only if…". Alert-only routines move too if the device they watch is on the hub, and the alert reaches you away from home.</li>
+  <li><strong>They move to the hub:</strong> routines <em>at a time</em> (fixed, sunrise or sunset) and <em>when a device changes</em>, as long as <strong>all their devices</strong> are handed over to the hub: the scene's, the ones being watched and the ones in "only if…". Alert-only routines move too if the device they watch is on the hub, and the alert reaches you away from home.</li>
   <li><strong>They stay on the phone:</strong> <em>When I get home</em> and <em>When I leave</em> (only your phone knows where it is), routines with a device the hub doesn't have, and a time reminder that only alerts without watching a device (on the phone it rings right on time).</li>
 </ul>
 <p>To move a routine, hand over its devices: <em>Settings → DoSync hub → Choose which devices the hub controls</em>. The hub card then says "The hub runs N routines by itself, even with the phone off". Meanwhile the phone skips those, so nothing runs twice. Only the hub's owner hands it routines, and each owner's routines are kept apart.</p>
@@ -86,7 +103,16 @@ GUIDES_MORE = [
   <li><strong>Al llegar a casa / Al irme:</strong> se detecta por el WiFi de tu casa, no por GPS. Puede tardar un minuto. Necesitas al menos un aparato conectado al WiFi de tu casa: solo con infrarrojo o cuentas no alcanza.</li>
   <li><strong>Cuando un aparato cambie:</strong> se abre una puerta, se prende una luz, un sensor detecta movimiento o agua, la temperatura pasa o baja de un número, baja la potencia de un enchufe que informa su consumo, una cámara deja de responder.</li>
 </ul>
-<p>Cualquier rutina puede llevar <strong>"solo si…"</strong>: "al llegar a casa, prende el aire, <em>solo si</em> hace más de 26°".</p>
+<p>Una rutina que reacciona a un aparato puede vigilar varios a la vez: <strong>+ O cuando otro aparato…</strong> ("cuando se abra la puerta de atrás <em>o</em> la del garaje"). Y en <em>Que siga así</em>, el cambio tiene que durar unos minutos ("movimiento 3 minutos seguidos", "el freezer arriba de −15° por 10 minutos").</p>
+<h2>"Solo si…": combinar condiciones</h2>
+<p>Cualquier rutina puede llevar <strong>"solo si…"</strong>, y sumar varios; tienen que cumplirse todos:</p>
+<ul>
+  <li><strong>+ Un aparato:</strong> "al llegar a casa, prende el aire, <em>solo si</em> hace más de 26°". Con <strong>+ Otro aparato</strong>, hasta cinco.</li>
+  <li><strong>+ Un horario:</strong> solo entre las 22:00 y las 07:00. Puede pasar la medianoche.</li>
+  <li><strong>+ Si hay gente:</strong> <em>No hay nadie</em> o <em>Hay alguien</em>, según los teléfonos vinculados al lugar. Eliges cómo cuenta un teléfono que no avisa dónde está.</li>
+  <li><strong>+ Lo que ve una cámara:</strong> una persona, un animal o un vehículo. El hub mira una foto antes: mira <a href="{CAMERA_ES}">la cámara como sensor</a>.</li>
+</ul>
+<p>También se pueden usar la luz, internet y el WiFi del lugar, al final de la lista de aparatos: "cuando el freezer pase de −15°, <em>solo si hay luz</em>". Más en <a href="{OFFLINE_ES}">cuando algo deja de responder</a>.</p>
 
 <h2>Avisos en vez de (o además de) una escena</h2>
 <p>Activa <strong>Avisarme con un sonido</strong> y la rutina te manda una notificación con tu propio mensaje, por ejemplo "Se está calentando el refrigerador". Los sonidos <em>alarma</em> y <em>sirena</em> suenan aunque el teléfono esté en silencio. En las rutinas que reaccionan a un aparato, el aviso puede repetirse cada 5, 15, 30 o 60 minutos mientras siga pasando.</p>
@@ -96,7 +122,7 @@ GUIDES_MORE = [
 <h2>Teléfono o hub: dónde corren las rutinas</h2>
 <p>Las rutinas corren en tu teléfono. Cuando el teléfono sale de casa, las que necesitan la red de tu casa se van con él. Con un <a href="../telefono-viejo-hub-domotica/">hub en casa</a> (un teléfono viejo o una Raspberry Pi), muchas pasan al hub <strong>solas</strong>: no hay un botón para enviarlas.</p>
 <ul>
-  <li><strong>Pasan al hub:</strong> las rutinas <em>a una hora</em> (fija, al amanecer o al atardecer) y <em>cuando un aparato cambie</em>, siempre que <strong>todos sus aparatos</strong> estén pasados al hub: los de la escena, el que vigila y el del "solo si…". Las que solo avisan también pasan si el aparato que vigilan está en el hub, y el aviso te llega aunque estés afuera.</li>
+  <li><strong>Pasan al hub:</strong> las rutinas <em>a una hora</em> (fija, al amanecer o al atardecer) y <em>cuando un aparato cambie</em>, siempre que <strong>todos sus aparatos</strong> estén pasados al hub: los de la escena, los que vigila y los del "solo si…". Las que solo avisan también pasan si el aparato que vigilan está en el hub, y el aviso te llega aunque estés afuera.</li>
   <li><strong>Quedan en el teléfono:</strong> <em>Al llegar a casa</em> y <em>Al irme</em> (solo tu teléfono sabe dónde está), las que usan algún aparato que el hub no tiene, y un recordatorio por hora que solo avisa sin vigilar un aparato (en el teléfono suena justo a la hora).</li>
 </ul>
 <p>Para pasar una rutina, pásale sus aparatos: <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>. La tarjeta del hub va a decir "El hub corre N rutinas solo, aunque el teléfono esté apagado". Mientras tanto, el teléfono se saltea esas, así nada corre dos veces. Solo el dueño del hub le pasa rutinas, y las de cada dueño se guardan aparte.</p>
@@ -130,7 +156,7 @@ GUIDES_MORE = [
 <p><strong>Scene "leaving":</strong> turn off all the lights, the AC and the TV. <strong>Routine:</strong> When I leave. Detected through your Wi-Fi, so it can take a minute after you walk out. You need at least one Wi-Fi device at home.</p>
 
 <h2>4. Cool house when you get home</h2>
-<p><strong>Scene "arriving":</strong> living room light on, AC on at 23°. <strong>Routine:</strong> When I get home, with <em>Add "only if…"</em> → the temperature goes above 26°. You need something that reports the temperature: a Wi-Fi AC or a sensor (an infrared AC doesn't report it).</p>
+<p><strong>Scene "arriving":</strong> living room light on, AC on at 23°. <strong>Routine:</strong> When I get home, and under <em>Only if…</em> → <strong>+ A device</strong> → the temperature goes above 26°. You need something that reports the temperature: a Wi-Fi AC or a sensor (an infrared AC doesn't report it).</p>
 
 <h2>5. Gentle wake-up</h2>
 <p><strong>Scene "morning":</strong> bedroom light at 30% in warm white, blinds open. <strong>Routine:</strong> At a time → 7:00, Monday to Friday. For 30% and warm white, create the scene with <strong>By typing</strong>: "bedroom light to 30% in warm white and open the blinds".</p>
@@ -148,7 +174,12 @@ GUIDES_MORE = [
 <p><strong>Routine with no scene:</strong> When a device changes → a temperature sensor inside the fridge <em>goes outside</em> 1–7° (tap that option first: the two numbers to change appear then). Alert with the <em>alarm</em> sound, repeating every 15 minutes while it lasts. It works the same for a wine cellar or a baby's room.</p>
 
 <h2>10. A camera stopped responding</h2>
-<p><strong>Routine with no scene:</strong> When a device changes → the camera <em>stops responding for</em> 10 min. Alert "Check the yard camera". Useful for knowing a camera lost power or Wi-Fi.</p>
+<p><strong>Routine with no scene:</strong> When a device changes → the camera <em>stops responding for</em> 10 min. Alert "Check the yard camera". The alert also says what DoSync found: only the camera, a whole room, the Wi-Fi, the internet or the power (<a href="{OFFLINE_EN}">how it finds out</a>).</p>
+
+<h2>Three more, combined</h2>
+<p><strong>The shop after closing.</strong> When a device changes → the camera or the motion sensor <em>detects motion</em> (<strong>+ Or when another device…</strong> for the second one). Under <em>Only if…</em>: <strong>+ A time window</strong> 21:00–08:00 and <strong>+ If someone is there</strong> → <em>Nobody is in</em>. Alert with the <em>siren</em> sound.</p>
+<p><strong>The cold room on a farm or in a shop.</strong> When a device changes → the thermometer <em>goes above</em> 8°, <em>for</em> 10 min in a row. <em>Only if</em> <strong>the power</strong> is on: during a power cut you get a single alert, the power one, not two.</p>
+<p><strong>Someone arrived at the gate.</strong> When a device changes → the gate camera <em>detects motion</em>, <em>only if</em> <strong>the camera sees</strong> a person or a vehicle. You need a hub at the place: <a href="{CAMERA_EN}">the camera as a sensor</a>.</p>
 
 <h2>Tips</h2>
 <ul>
@@ -178,7 +209,7 @@ GUIDES_MORE = [
 <p><strong>Escena "salida":</strong> apaga todas las luces, el aire y la tele. <strong>Rutina:</strong> Al irme. Se detecta por el WiFi, así que puede tardar un minuto después de que sales. Necesitas al menos un aparato WiFi en casa.</p>
 
 <h2>4. La casa fresca al llegar</h2>
-<p><strong>Escena "llegada":</strong> prende la luz del living y el aire en 23°. <strong>Rutina:</strong> Al llegar a casa, con <em>Agregar "solo si…"</em> → la temperatura pase de 26°. Necesitas algo que informe la temperatura: un aire con WiFi o un sensor (un aire por infrarrojo no la informa).</p>
+<p><strong>Escena "llegada":</strong> prende la luz del living y el aire en 23°. <strong>Rutina:</strong> Al llegar a casa, y en <em>Solo si…</em> → <strong>+ Un aparato</strong> → la temperatura pase de 26°. Necesitas algo que informe la temperatura: un aire con WiFi o un sensor (un aire por infrarrojo no la informa).</p>
 
 <h2>5. Despertar suave</h2>
 <p><strong>Escena "mañana":</strong> la luz del cuarto al 30 % en blanco cálido, las persianas abiertas. <strong>Rutina:</strong> A una hora → 7:00, de lunes a viernes. Para el 30 % y el blanco cálido, crea la escena con <strong>Escribiendo</strong>: "luz del cuarto al 30 % en blanco cálido y abre las persianas".</p>
@@ -196,7 +227,12 @@ GUIDES_MORE = [
 <p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → un sensor de temperatura dentro del refrigerador <em>salga de</em> 1–7° (toca primero esa opción: ahí aparecen los dos números para cambiar). Aviso con el sonido <em>alarma</em>, repetido cada 15 minutos mientras siga pasando. Sirve igual para una cava de vinos o el cuarto de un bebé.</p>
 
 <h2>10. Una cámara dejó de responder</h2>
-<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → la cámara <em>deje de responder por</em> 10 min. Aviso "Revisa la cámara del patio". Sirve para enterarte de que una cámara se quedó sin luz o sin WiFi.</p>
+<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → la cámara <em>deje de responder por</em> 10 min. Aviso "Revisa la cámara del patio". El aviso también dice qué encontró DoSync: solo la cámara, todo un ambiente, el WiFi, internet o la luz (<a href="{OFFLINE_ES}">cómo lo averigua</a>).</p>
+
+<h2>Tres más, combinadas</h2>
+<p><strong>El local después de cerrar.</strong> Cuando un aparato cambie → la cámara o el sensor de movimiento <em>detecte movimiento</em> (<strong>+ O cuando otro aparato…</strong> para el segundo). En <em>Solo si…</em>: <strong>+ Un horario</strong> 21:00–08:00 y <strong>+ Si hay gente</strong> → <em>No hay nadie</em>. Aviso con el sonido <em>sirena</em>.</p>
+<p><strong>La cámara de frío de un campo o de un negocio.</strong> Cuando un aparato cambie → el termómetro <em>pase de</em> 8°, <em>por</em> 10 min seguidos. <em>Solo si</em> hay <strong>luz</strong>: en un corte te llega un solo aviso, el de la luz, y no dos.</p>
+<p><strong>Llegó alguien al portón.</strong> Cuando un aparato cambie → la cámara del portón <em>detecte movimiento</em>, <em>solo si</em> <strong>la cámara ve</strong> una persona o un vehículo. Necesitas un hub en el lugar: <a href="{CAMERA_ES}">la cámara como sensor</a>.</p>
 
 <h2>Consejos</h2>
 <ul>
@@ -237,7 +273,7 @@ GUIDES_MORE = [
 <p>Smart locks report whether they're locked or not, but none tells DoSync "someone forced me". What you can catch is something that should never happen: <strong>the door opening while the lock is locked</strong>.</p>
 <ol class="steps">
   <li><em>+ New routine → When a device changes</em> → the door's sensor → <strong>opens</strong>.</li>
-  <li><em>Add "only if…"</em> → the lock → <strong>is closed</strong>.</li>
+  <li>Under <em>Only if…</em> → <strong>+ A device</strong> → the lock → <strong>is closed</strong>.</li>
   <li>Turn on <em>Alert me with a sound</em> → <em>siren</em>, message "The front door opened while locked".</li>
 </ol>
 <p>You need a door/window sensor on that door (Zigbee2MQTT, Shelly BLU, SwitchBot or Home Assistant) and a lock that reports its state. A simpler version, without the door sensor: alert when the lock <strong>opens</strong>, and you'll hear about every unlock while you're out.</p>
@@ -276,7 +312,7 @@ GUIDES_MORE = [
 <p>Las cerraduras inteligentes informan si están cerradas o no, pero ninguna le dice a DoSync "me forzaron". Lo que sí puedes detectar es algo que no debería pasar nunca: <strong>que la puerta se abra mientras la cerradura está cerrada</strong>.</p>
 <ol class="steps">
   <li><em>+ Nueva rutina → Cuando un aparato cambie</em> → el sensor de la puerta → <strong>se abra</strong>.</li>
-  <li><em>Agregar "solo si…"</em> → la cerradura → <strong>esté cerrado</strong>.</li>
+  <li>En <em>Solo si…</em> → <strong>+ Un aparato</strong> → la cerradura → <strong>esté cerrado</strong>.</li>
   <li>Activa <em>Avisarme con un sonido</em> → <em>sirena</em>, con el mensaje "Se abrió la puerta del frente con llave".</li>
 </ol>
 <p>Necesitas un sensor de puerta en esa puerta (Zigbee2MQTT, Shelly BLU, SwitchBot o Home Assistant) y una cerradura que informe su estado. Una versión más simple, sin sensor de puerta: que te avise cuando la cerradura <strong>se abra</strong>, y te enteras de cada vez que la abren mientras no estás.</p>
@@ -288,6 +324,186 @@ GUIDES_MORE = [
   <li>Todos los avisos quedan en la pestaña <em>Historial</em>, en <em>Avisos</em>.</li>
 </ul>
 <p>Más ideas: <a href="{RECIPES_ES}">10 rutinas para copiar</a>.</p>
+''',
+    },
+  },
+
+  # ─── La cámara como sensor ──────────────────────────────────────────────────
+  {
+    'key': 'camera',
+    'en': {
+      'slug': 'security-camera-as-motion-sensor',
+      'title': 'Your IP camera as a motion sensor: routines that react to what it sees',
+      'short': 'The camera as a sensor',
+      'desc': 'An IP camera can do more than show video: it can turn on a light, alert you only if it sees a person, or tell you a truck reached the gate. How to set it up, what it costs and where the photo goes.',
+      'minutes': 5,
+      'body': f'''
+<p class="lead">Most IP cameras already detect motion. DoSync reads that signal and uses it like any other sensor: to turn something on, to send you an alert, or to do nothing if it was just the wind. In a home, a shop, a warehouse or a field, the idea is the same.</p>
+
+<h2>What you need</h2>
+<ul>
+  <li>A camera with <strong>ONVIF</strong> on your network (Hikvision, Dahua, Imou, Reolink, Amcrest, Tapo and most others), added in DoSync with its user and password. For Imou and Dahua the password is the safety code on the camera's label.</li>
+  <li>DoSync reads its <strong>motion</strong> alerts, and <strong>person</strong> alerts if the camera can tell people apart (many recent Hikvision and Dahua models can).</li>
+  <li>To have it <em>look at the photo</em> before alerting you (person, animal or vehicle), a <a href="{HUB_EN}">DoSync hub</a>: a Raspberry Pi, a PC or a phone that stays at the place.</li>
+</ul>
+
+<h2>Five ideas to mix</h2>
+<p><strong>1. Hallway light at night.</strong> <em>+ New routine → When a device changes</em> → the camera → <strong>detects motion</strong>. Under <em>Only if…</em>, tap <strong>+ A time window</strong>: 22:00 to 06:00. Scene: hallway light at 20%.</p>
+<p><strong>2. Movement for a while, not a passing shadow.</strong> Same trigger, and under <em>For how long</em> choose <strong>3 min in a row</strong>. The routine only runs if the motion lasts.</p>
+<p><strong>3. The shop after closing.</strong> Motion, <em>only if</em> between 21:00 and 08:00 <em>and</em> <strong>nobody is in</strong> (DoSync knows it from the phones linked to the hub). Alert with the <em>siren</em> sound.</p>
+<p><strong>4. A vehicle at the gate.</strong> Motion, <em>only if</em> <strong>the camera sees a vehicle</strong>. Normal alert: "Someone arrived at the gate". Useful in a field, a warehouse or a house with a long driveway.</p>
+<p><strong>5. The dog got into the garden.</strong> Motion, <em>only if</em> the camera sees <strong>an animal</strong>. Scene: turn on the sprinkler for a minute, or just an alert.</p>
+<p>The <em>or when another device…</em> button lets one routine watch several cameras or sensors at once: "when the yard camera <em>or</em> the back door sensor detects movement".</p>
+
+<h2>Look at the photo before alerting</h2>
+<p>Wind moves branches, and a camera that only detects motion will alert you for that too. With a hub, the routine can ask <strong>"only if the camera sees a person"</strong> (or an animal, or a vehicle). The hub takes a photo when the motion starts and looks at it:</p>
+<ul>
+  <li><strong>With the hub's person detector:</strong> it runs on the hub itself, with no internet and no cost. On a Raspberry Pi or PC, turn it on in <em>Settings → DoSync hub → Install the person detector</em> (about 18 MB, once). A phone acting as hub already has it.</li>
+  <li><strong>With AI:</strong> in <em>Settings → DoSync hub</em>, turn on <strong>Let the hub check camera photos with AI</strong>. The hub uses the AI you set up on your phone and adds a short description to the alert: "a person next to the gate".</li>
+</ul>
+<p>If it was the branches, there's no alert. If the motion goes on, the hub looks again every minute, so a person who walks in later still sets it off. If the hub can't look (no AI, no detector, the daily limit was reached), you choose: <strong>alert anyway</strong> or <strong>don't alert</strong>.</p>
+
+<h2>How much it costs</h2>
+<p>With the detector, nothing. With your own AI key, a small photo costs a fraction of a cent with the cheapest models: a camera that triggers 100 times a day costs a few cents a month. With the AI subscription of the Google Play version, each photo uses one credit. Either way, set a daily limit (100, 300 or 1000 photos) in the hub card; the card also shows how many photos it checked today.</p>
+
+<h2>Where the photo goes</h2>
+<p>The alert's photo stays on the hub for 7 days and is then deleted; only the owner and those allowed to unlock and disarm can see it. With the detector or with Ollama on a computer at home, the photo never leaves the place. With an AI in the cloud, it goes to that provider. The hub takes no photos unless a routine asks for one.</p>
+<p class="note">DoSync isn't a monitored alarm: nobody watches your alerts but you. If a camera stops responding, see <a href="{OFFLINE_EN}">why a device stopped responding</a>.</p>
+''',
+    },
+    'es': {
+      'slug': 'camara-ip-como-sensor-de-movimiento',
+      'title': 'Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve',
+      'short': 'La cámara como sensor',
+      'desc': 'Una cámara IP sirve para más que mirar: puede prender una luz, avisarte solo si ve a una persona o decirte que llegó un camión al portón. Cómo armarlo, cuánto cuesta y adónde va la foto.',
+      'minutes': 5,
+      'body': f'''
+<p class="lead">La mayoría de las cámaras IP ya detectan movimiento. DoSync lee ese aviso y lo usa como cualquier otro sensor: para prender algo, para avisarte, o para no hacer nada si fue el viento. En una casa, un local, un depósito o un campo, la idea es la misma.</p>
+
+<h2>Qué necesitas</h2>
+<ul>
+  <li>Una cámara con <strong>ONVIF</strong> en tu red (Hikvision, Dahua, Imou, Reolink, Amcrest, Tapo y la mayoría de las demás), agregada en DoSync con su usuario y contraseña. En Imou y Dahua, la contraseña es el código de seguridad de la etiqueta de la cámara.</li>
+  <li>DoSync lee sus avisos de <strong>movimiento</strong>, y de <strong>persona</strong> si la cámara sabe distinguirlas (muchos modelos recientes de Hikvision y Dahua lo hacen).</li>
+  <li>Para que <em>mire la foto</em> antes de avisarte (persona, animal o vehículo), un <a href="{HUB_ES}">hub DoSync</a>: una Raspberry Pi, una PC o un teléfono que quede en el lugar.</li>
+</ul>
+
+<h2>Cinco ideas para combinar</h2>
+<p><strong>1. La luz del pasillo de noche.</strong> <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>detecte movimiento</strong>. En <em>Solo si…</em>, toca <strong>+ Un horario</strong>: de 22:00 a 06:00. Escena: la luz del pasillo al 20 %.</p>
+<p><strong>2. Movimiento que dura, no una sombra que pasa.</strong> El mismo disparador, y en <em>Que siga así</em> elige <strong>3 min seguidos</strong>. La rutina solo se hace si el movimiento sigue.</p>
+<p><strong>3. El local después de cerrar.</strong> Movimiento, <em>solo si</em> entre las 21:00 y las 08:00 <em>y</em> <strong>no hay nadie</strong> (DoSync lo sabe por los teléfonos vinculados al hub). Aviso con el sonido <em>sirena</em>.</p>
+<p><strong>4. Un vehículo en el portón.</strong> Movimiento, <em>solo si</em> <strong>la cámara ve un vehículo</strong>. Aviso normal: "Llegó alguien al portón". Sirve en un campo, un depósito o una casa con un camino largo.</p>
+<p><strong>5. El perro se metió en el jardín.</strong> Movimiento, <em>solo si</em> la cámara ve <strong>un animal</strong>. Escena: prender el riego un minuto, o solo un aviso.</p>
+<p>El botón <em>+ O cuando otro aparato…</em> deja que una sola rutina vigile varias cámaras o sensores a la vez: "cuando la cámara del patio <em>o</em> el sensor de la puerta de atrás detecten movimiento".</p>
+
+<h2>Mirar la foto antes de avisar</h2>
+<p>El viento mueve las ramas, y una cámara que solo detecta movimiento también te avisa por eso. Con un hub, la rutina puede pedir <strong>"solo si la cámara ve una persona"</strong> (o un animal, o un vehículo). El hub saca una foto cuando empieza el movimiento y la mira:</p>
+<ul>
+  <li><strong>Con el detector de personas del hub:</strong> corre en el mismo hub, sin internet y sin costo. En una Raspberry Pi o una PC, actívalo en <em>Ajustes → Hub DoSync → Instalar el detector de personas</em> (unos 18 MB, una sola vez). Un teléfono que hace de hub ya lo trae.</li>
+  <li><strong>Con IA:</strong> en <em>Ajustes → Hub DoSync</em>, activa <strong>Que el hub mire las fotos de las cámaras con IA</strong>. El hub usa la IA que configuraste en tu teléfono y suma al aviso una descripción corta: "una persona junto al portón".</li>
+</ul>
+<p>Si eran las ramas, no hay aviso. Si el movimiento sigue, el hub vuelve a mirar cada minuto, así que una persona que entra después también avisa. Si el hub no puede mirar (sin IA, sin detector, llegó al tope del día), eliges tú: <strong>avisar igual</strong> o <strong>no avisar</strong>.</p>
+
+<h2>Cuánto cuesta</h2>
+<p>Con el detector, nada. Con tu propia clave de IA, una foto chica cuesta una fracción de centavo con los modelos más baratos: una cámara que salta 100 veces por día cuesta unos centavos por mes. Con la suscripción de IA de la versión de Google Play, cada foto usa un crédito. En los dos casos, pon un tope por día (100, 300 o 1000 fotos) en la tarjeta del hub; ahí también ves cuántas fotos miró hoy.</p>
+
+<h2>Adónde va la foto</h2>
+<p>La foto del aviso queda en el hub 7 días y después se borra; solo la ven el dueño y quien tenga permiso para abrir y desarmar. Con el detector o con Ollama en una computadora del lugar, la foto no sale de ahí. Con una IA en la nube, va a ese proveedor. El hub no saca fotos si ninguna rutina lo pide.</p>
+<p class="note">DoSync no es una alarma monitoreada: tus avisos no los mira nadie más que tú. Si una cámara deja de responder, mira <a href="{OFFLINE_ES}">por qué un aparato deja de responder</a>.</p>
+''',
+    },
+  },
+
+  # ─── Por qué un aparato deja de responder ───────────────────────────────────
+  {
+    'key': 'offline',
+    'en': {
+      'slug': 'why-a-smart-device-stopped-responding',
+      'title': 'Why a smart device stopped responding: the device, a power cut, the Wi-Fi or the internet',
+      'short': 'When something stops responding',
+      'desc': 'When a camera, a sensor or a lock stops responding, DoSync tells you why if it can: only that device, a whole area, the Wi-Fi, the internet or the power. And alerts for power and internet cuts.',
+      'minutes': 4,
+      'body': f'''
+<p class="lead">"The camera stopped responding" is worrying. "The camera stopped responding: the rest of the place responds, it was probably unplugged" is something you can act on. DoSync works out which one it is by asking everything else.</p>
+
+<h2>How it finds out</h2>
+<p>When a routine alerts you that a device stopped responding, the hub (or your phone, when it's on the place's Wi-Fi) checks right away:</p>
+<ul>
+  <li>whether the <strong>router</strong> answers;</li>
+  <li>whether there's <strong>internet</strong>;</li>
+  <li>whether the <strong>other devices</strong> answer, starting with the ones in the same room;</li>
+  <li>the device's <strong>battery</strong>, if it reports it;</li>
+  <li>and, on a phone acting as hub, whether it's still <strong>plugged in</strong>.</li>
+</ul>
+
+<h2>What the alert says</h2>
+<ul>
+  <li><strong>"Everything else at the place responds: it was unplugged, ran out of battery, or is out of WiFi range."</strong> Only that device went down.</li>
+  <li><strong>"Everything else responds and its battery was low: it probably ran out."</strong></li>
+  <li><strong>"Several devices in the same room went down at once…"</strong> It may be the power in that area, or a Wi-Fi repeater.</li>
+  <li><strong>"Several devices went down at once while the router kept working…"</strong> It may be the power in part of the place.</li>
+  <li><strong>"The router isn't responding: the WiFi went down or it was unplugged."</strong></li>
+  <li><strong>"The internet went down; everything on the local network keeps working."</strong> Devices that depend on a brand's cloud stop; the local ones go on.</li>
+  <li><strong>"The power went out at the place."</strong> Only a phone acting as hub, plugged into the wall, can tell.</li>
+</ul>
+
+<h2>Alerts for power, internet and Wi-Fi</h2>
+<p>These aren't devices, but routines can watch them. <em>+ New routine → When a device changes</em>, and at the end of the list: <strong>The power</strong>, <strong>Internet</strong> and <strong>The WiFi</strong>. For example, <em>when the power goes out</em> → alert with the <em>alarm</em> sound; or <em>when the internet comes back</em> → a normal alert.</p>
+<p>They also work as <em>only if…</em>: "when the freezer goes above −15°, <em>only if there is power</em>", so you aren't alerted twice for the same power cut.</p>
+<p class="note">Knowing about the power needs a phone acting as hub, plugged in: a Raspberry Pi or a PC can't tell whether they're running on the mains or on a UPS. And if the router has no battery, a power cut also takes the internet down: the alert reaches you when the hub can reach the internet again.</p>
+
+<h2>If the hub itself went off</h2>
+<p>When the hub comes back after being off for more than 10 minutes, it tells you: <strong>"The hub was off. From 03:10 to 04:25: probably a power cut, or it was unplugged."</strong> To be alerted <em>while</em> it's off, turn on <em>Alert me if contact with home is lost</em> in <em>Settings → DoSync hub</em>: see <a href="{SECURITY_EN}">alerts while you are away</a>.</p>
+
+<h2>Good to know</h2>
+<ul>
+  <li>Alerts with the <em>alarm</em> or <em>siren</em> sound reach your phone in about half a minute; the others, in about two.</li>
+  <li>The explanation is a best guess, not a certainty: a camera that rebooted for an update looks like one that was unplugged.</li>
+</ul>
+''',
+    },
+    'es': {
+      'slug': 'por-que-un-aparato-deja-de-responder',
+      'title': 'Por qué un aparato inteligente deja de responder: el aparato, la luz, el WiFi o internet',
+      'short': 'Cuando algo deja de responder',
+      'desc': 'Cuando una cámara, un sensor o una cerradura dejan de responder, DoSync te dice por qué si puede saberlo: solo ese aparato, todo un sector, el WiFi, internet o la luz. Y avisos de cortes de luz y de internet.',
+      'minutes': 4,
+      'body': f'''
+<p class="lead">"La cámara dejó de responder" preocupa. "La cámara dejó de responder: el resto del lugar responde, probablemente la desenchufaron" es algo con lo que puedes hacer algo. DoSync averigua cuál es preguntándole a todo lo demás.</p>
+
+<h2>Cómo lo averigua</h2>
+<p>Cuando una rutina te avisa que un aparato dejó de responder, el hub (o tu teléfono, cuando está en el WiFi del lugar) revisa enseguida:</p>
+<ul>
+  <li>si responde el <strong>router</strong>;</li>
+  <li>si hay <strong>internet</strong>;</li>
+  <li>si responden los <strong>demás aparatos</strong>, empezando por los del mismo ambiente;</li>
+  <li>la <strong>pila</strong> del aparato, si la informa;</li>
+  <li>y, en un teléfono que hace de hub, si sigue <strong>enchufado</strong>.</li>
+</ul>
+
+<h2>Qué dice el aviso</h2>
+<ul>
+  <li><strong>"El resto del lugar responde: lo desenchufaron, se quedó sin pila o quedó lejos del WiFi."</strong> Se cayó solo ese aparato.</li>
+  <li><strong>"El resto responde y su pila estaba baja: probablemente se quedó sin pila."</strong></li>
+  <li><strong>"Se cayeron a la vez varios aparatos del mismo ambiente…"</strong> Puede ser la luz de ese sector o un repetidor de WiFi.</li>
+  <li><strong>"Se cayeron a la vez varios aparatos, con el router andando…"</strong> Puede ser la luz de una parte del lugar.</li>
+  <li><strong>"No responde el router: se cayó el WiFi o lo desenchufaron."</strong></li>
+  <li><strong>"Se cortó internet; lo de la red del lugar sigue andando."</strong> Lo que depende de la nube de una marca se detiene; lo local sigue.</li>
+  <li><strong>"Se cortó la luz en el lugar."</strong> Solo puede saberlo un teléfono que hace de hub, enchufado a la pared.</li>
+</ul>
+
+<h2>Avisos de luz, internet y WiFi</h2>
+<p>No son aparatos, pero las rutinas pueden vigilarlos. <em>+ Nueva rutina → Cuando un aparato cambie</em>, y al final de la lista: <strong>La luz del lugar</strong>, <strong>Internet</strong> y <strong>El WiFi</strong>. Por ejemplo, <em>cuando se corte la luz</em> → aviso con el sonido <em>alarma</em>; o <em>cuando vuelva internet</em> → un aviso normal.</p>
+<p>También sirven como <em>solo si…</em>: "cuando el freezer pase de −15°, <em>solo si hay luz</em>", para que no te avise dos veces por el mismo corte.</p>
+<p class="note">Saber de la luz requiere un teléfono que hace de hub, enchufado: una Raspberry Pi o una PC no saben si andan con la luz de la red o con una UPS. Y si el router no tiene batería, un corte de luz también corta internet: el aviso te llega cuando el hub vuelve a tener internet.</p>
+
+<h2>Si el que se apagó fue el hub</h2>
+<p>Cuando el hub vuelve después de estar apagado más de 10 minutos, te lo cuenta: <strong>"El hub estuvo apagado. De 03:10 a 04:25: probablemente se cortó la luz, o lo desenchufaron."</strong> Para enterarte <em>mientras</em> está apagado, activa <em>Avisarme si se pierde contacto con la casa</em> en <em>Ajustes → Hub DoSync</em>: mira <a href="{SECURITY_ES}">avisos cuando no estás</a>.</p>
+
+<h2>Bueno saber</h2>
+<ul>
+  <li>Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en medio minuto, más o menos; los demás, en unos dos.</li>
+  <li>La explicación es la más probable, no una certeza: una cámara que se reinició por una actualización se ve igual que una que desenchufaron.</li>
+</ul>
 ''',
     },
   },

@@ -315,7 +315,7 @@ GUIDES_HELP = [
   <li><strong>The fridge is warming up:</strong> the thermometer <em>goes above</em> 8° → <em>Alert me with a sound</em>, every 15 minutes while it lasts.</li>
   <li><strong>Water on the floor:</strong> the sensor <em>detects water</em> → alert with the <em>siren</em> sound.</li>
 </ol>
-<p>With <em>Add "only if…"</em> you narrow them down: the hallway light, only if another light is off.</p>
+<p>Under <em>Only if…</em> you narrow them down: the hallway light, only if another light is off (<strong>+ A device</strong>), or only between 22:00 and 07:00 (<strong>+ A time window</strong>). And under <em>For how long</em>, the motion has to last a few minutes before the routine runs.</p>
 
 <h2>Good to know</h2>
 <ul>
@@ -368,7 +368,7 @@ GUIDES_HELP = [
   <li><strong>Se está calentando el refrigerador:</strong> el termómetro <em>pase de</em> 8° → <em>Avisarme con un sonido</em>, cada 15 minutos mientras siga pasando.</li>
   <li><strong>Agua en el piso:</strong> el sensor <em>detecte agua</em> → aviso con el sonido <em>sirena</em>.</li>
 </ol>
-<p>Con <em>Agregar "solo si…"</em> las afinas: la luz del pasillo, solo si otra luz está apagada.</p>
+<p>En <em>Solo si…</em> las afinas: la luz del pasillo, solo si otra luz está apagada (<strong>+ Un aparato</strong>), o solo entre las 22:00 y las 07:00 (<strong>+ Un horario</strong>). Y en <em>Que siga así</em>, el movimiento tiene que durar unos minutos antes de que la rutina se haga.</p>
 
 <h2>Bueno saber</h2>
 <ul>

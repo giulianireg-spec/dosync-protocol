@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "10 smart home routines you can copy today", "description": "Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-19", "mainEntityOfPage": "https://dosync.dev/guides/10-smart-home-routines-to-copy/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "10 routines to copy", "description": "Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/recipes-en.jpg", "contentUrl": "https://dosync.dev/guides/video/recipes-en.mp4", "uploadDate": "2026-12-19"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "10 smart home routines you can copy today", "description": "Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-20", "mainEntityOfPage": "https://dosync.dev/guides/10-smart-home-routines-to-copy/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "10 routines to copy", "description": "Good night, sunset porch light, leaving home, AC when you arrive, the washing machine is done, a window opens… Ten routines, each with how to set it up.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/recipes-en.jpg", "contentUrl": "https://dosync.dev/guides/video/recipes-en.mp4", "uploadDate": "2026-12-20"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -54,7 +54,7 @@
 <p><strong>Scene "leaving":</strong> turn off all the lights, the AC and the TV. <strong>Routine:</strong> When I leave. Detected through your Wi-Fi, so it can take a minute after you walk out. You need at least one Wi-Fi device at home.</p>
 
 <h2>4. Cool house when you get home</h2>
-<p><strong>Scene "arriving":</strong> living room light on, AC on at 23°. <strong>Routine:</strong> When I get home, with <em>Add "only if…"</em> → the temperature goes above 26°. You need something that reports the temperature: a Wi-Fi AC or a sensor (an infrared AC doesn't report it).</p>
+<p><strong>Scene "arriving":</strong> living room light on, AC on at 23°. <strong>Routine:</strong> When I get home, and under <em>Only if…</em> → <strong>+ A device</strong> → the temperature goes above 26°. You need something that reports the temperature: a Wi-Fi AC or a sensor (an infrared AC doesn't report it).</p>
 
 <h2>5. Gentle wake-up</h2>
 <p><strong>Scene "morning":</strong> bedroom light at 30% in warm white, blinds open. <strong>Routine:</strong> At a time → 7:00, Monday to Friday. For 30% and warm white, create the scene with <strong>By typing</strong>: "bedroom light to 30% in warm white and open the blinds".</p>
@@ -72,7 +72,12 @@
 <p><strong>Routine with no scene:</strong> When a device changes → a temperature sensor inside the fridge <em>goes outside</em> 1–7° (tap that option first: the two numbers to change appear then). Alert with the <em>alarm</em> sound, repeating every 15 minutes while it lasts. It works the same for a wine cellar or a baby's room.</p>
 
 <h2>10. A camera stopped responding</h2>
-<p><strong>Routine with no scene:</strong> When a device changes → the camera <em>stops responding for</em> 10 min. Alert "Check the yard camera". Useful for knowing a camera lost power or Wi-Fi.</p>
+<p><strong>Routine with no scene:</strong> When a device changes → the camera <em>stops responding for</em> 10 min. Alert "Check the yard camera". The alert also says what DoSync found: only the camera, a whole room, the Wi-Fi, the internet or the power (<a href="../why-a-smart-device-stopped-responding/">how it finds out</a>).</p>
+
+<h2>Three more, combined</h2>
+<p><strong>The shop after closing.</strong> When a device changes → the camera or the motion sensor <em>detects motion</em> (<strong>+ Or when another device…</strong> for the second one). Under <em>Only if…</em>: <strong>+ A time window</strong> 21:00–08:00 and <strong>+ If someone is there</strong> → <em>Nobody is in</em>. Alert with the <em>siren</em> sound.</p>
+<p><strong>The cold room on a farm or in a shop.</strong> When a device changes → the thermometer <em>goes above</em> 8°, <em>for</em> 10 min in a row. <em>Only if</em> <strong>the power</strong> is on: during a power cut you get a single alert, the power one, not two.</p>
+<p><strong>Someone arrived at the gate.</strong> When a device changes → the gate camera <em>detects motion</em>, <em>only if</em> <strong>the camera sees</strong> a person or a vehicle. You need a hub at the place: <a href="../security-camera-as-motion-sensor/">the camera as a sensor</a>.</p>
 
 <h2>Tips</h2>
 <ul>

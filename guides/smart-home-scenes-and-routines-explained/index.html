@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home scenes and routines, explained simply", "description": "A scene is several things at once (\"night\"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-19", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-scenes-and-routines-explained/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Scenes and routines, explained", "description": "A scene is several things at once (\"night\"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/routines-en.jpg", "contentUrl": "https://dosync.dev/guides/video/routines-en.mp4", "uploadDate": "2026-12-19"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home scenes and routines, explained simply", "description": "A scene is several things at once (\"night\"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-20", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-scenes-and-routines-explained/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Scenes and routines, explained", "description": "A scene is several things at once (\"night\"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/routines-en.jpg", "contentUrl": "https://dosync.dev/guides/video/routines-en.mp4", "uploadDate": "2026-12-20"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -61,7 +61,16 @@
   <li><strong>When I get home / When I leave:</strong> detected through your home Wi-Fi, not GPS. It can take a minute. You need at least one device connected to your home Wi-Fi: infrared or accounts alone aren't enough.</li>
   <li><strong>When a device changes:</strong> a door opens, a light turns on, a sensor detects movement or water, the temperature goes above or below a number, the power of a plug that reports it drops, a camera stops responding.</li>
 </ul>
-<p>Any routine can add <strong>"only if…"</strong>: "when I get home, turn on the AC, <em>only if</em> it's above 26°".</p>
+<p>A routine that reacts to a device can watch several at once: <strong>+ Or when another device…</strong> ("when the back door <em>or</em> the garage door opens"). And under <em>For how long</em>, the change has to last a few minutes ("motion for 3 minutes in a row", "the freezer above −15° for 10 minutes").</p>
+<h2>"Only if…": combine conditions</h2>
+<p>Any routine can add <strong>"only if…"</strong>, and add up several; all of them have to hold:</p>
+<ul>
+  <li><strong>+ A device:</strong> "when I get home, turn on the AC, <em>only if</em> it's above 26°". With <strong>+ Another device</strong>, up to five.</li>
+  <li><strong>+ A time window:</strong> only between 22:00 and 07:00. It can cross midnight.</li>
+  <li><strong>+ If someone is there:</strong> <em>Nobody is in</em> or <em>Somebody is in</em>, worked out from the phones linked to the place. You choose how a phone that doesn't report where it is counts.</li>
+  <li><strong>+ What a camera sees:</strong> a person, an animal or a vehicle. The hub looks at a photo first: see <a href="../security-camera-as-motion-sensor/">the camera as a sensor</a>.</li>
+</ul>
+<p>The power, the internet and the WiFi of the place can be used too, at the end of the device list: "when the freezer goes above −15°, <em>only if there is power</em>". More in <a href="../why-a-smart-device-stopped-responding/">when something stops responding</a>.</p>
 
 <h2>Alerts instead of (or as well as) a scene</h2>
 <p>Turn on <strong>Alert me with a sound</strong> and the routine sends you a notification with a message of your own, for example "The fridge is warming up". The <em>alarm</em> and <em>siren</em> sounds play even with the phone on silent. For routines that react to a device, the alert can repeat every 5, 15, 30 or 60 minutes while the problem lasts.</p>
@@ -71,7 +80,7 @@
 <h2>Phone or hub: where routines run</h2>
 <p>Routines run on your phone. When the phone leaves home, the ones that need your home network go with it. With a <a href="../old-phone-smart-home-hub/">hub at home</a> (an old phone or a Raspberry Pi), many of them move to the hub <strong>by themselves</strong>: there's no button to send them.</p>
 <ul>
-  <li><strong>They move to the hub:</strong> routines <em>at a time</em> (fixed, sunrise or sunset) and <em>when a device changes</em>, as long as <strong>all their devices</strong> are handed over to the hub: the scene's, the one being watched and the one in "only if…". Alert-only routines move too if the device they watch is on the hub, and the alert reaches you away from home.</li>
+  <li><strong>They move to the hub:</strong> routines <em>at a time</em> (fixed, sunrise or sunset) and <em>when a device changes</em>, as long as <strong>all their devices</strong> are handed over to the hub: the scene's, the ones being watched and the ones in "only if…". Alert-only routines move too if the device they watch is on the hub, and the alert reaches you away from home.</li>
   <li><strong>They stay on the phone:</strong> <em>When I get home</em> and <em>When I leave</em> (only your phone knows where it is), routines with a device the hub doesn't have, and a time reminder that only alerts without watching a device (on the phone it rings right on time).</li>
 </ul>
 <p>To move a routine, hand over its devices: <em>Settings → DoSync hub → Choose which devices the hub controls</em>. The hub card then says "The hub runs N routines by itself, even with the phone off". Meanwhile the phone skips those, so nothing runs twice. Only the hub's owner hands it routines, and each owner's routines are kept apart.</p>
