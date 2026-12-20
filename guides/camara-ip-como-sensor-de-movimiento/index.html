@@ -40,39 +40,64 @@
 <main id="main" class="wrap">
 <p class="crumbs"><a href="/guides/?lang=es">Guías</a> › <a href="/guides/?lang=es#devices">Tus aparatos</a></p>
 <article>
-<p class="eyebrow">Guía · 5 min de lectura</p>
+<p class="eyebrow">Guía · 7 min de lectura</p>
 <h1>Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve</h1>
 <p class="lead">La mayoría de las cámaras IP ya detectan movimiento. DoSync lee ese aviso y lo usa como cualquier otro sensor: para prender algo, para avisarte, o para no hacer nada si fue el viento. En una casa, un local, un depósito o un campo, la idea es la misma.</p>
 
 <h2>Qué necesitas</h2>
 <ul>
-  <li>Una cámara con <strong>ONVIF</strong> en tu red (Hikvision, Dahua, Imou, Reolink, Amcrest, Tapo y la mayoría de las demás), agregada en DoSync con su usuario y contraseña. En Imou y Dahua, la contraseña es el código de seguridad de la etiqueta de la cámara.</li>
-  <li>DoSync lee sus avisos de <strong>movimiento</strong>, y de <strong>persona</strong> si la cámara sabe distinguirlas (muchos modelos recientes de Hikvision y Dahua lo hacen).</li>
-  <li>Para que <em>mire la foto</em> antes de avisarte (persona, animal o vehículo), un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a>: una Raspberry Pi, una PC o un teléfono que quede en el lugar.</li>
+  <li><strong>Una cámara con ONVIF</strong> en tu red. ONVIF es un idioma común que hablan muchas cámaras (Hikvision, Dahua, Imou, Reolink, Amcrest, Tapo y la mayoría de las demás): si aparece en la caja, el manual o la app de tu cámara, sirve. En varias marcas viene apagado o usa un usuario aparte: en Hikvision se activa en su página, con un usuario ONVIF propio; en Tapo, creando una "cuenta de la cámara" en su app; en algunos Imou y Reolink, desde su app. En Imou, el usuario es admin y la contraseña es el código de seguridad de la etiqueta.</li>
+  <li><strong>La detección de movimiento prendida en la cámara</strong>, desde su app o su página, con su zona y su horario. DoSync no detecta el movimiento por su cuenta: recibe el aviso que manda la cámara.</li>
+  <li>La cámara agregada en DoSync <strong>con su usuario y contraseña</strong>. Sin usuario, DoSync no puede leer sus avisos.</li>
+  <li><strong>Un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a></strong> que quede en el lugar (una Raspberry Pi, una PC o un teléfono), con la cámara pasada al hub en <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>. Sin hub, la rutina solo anda mientras tu teléfono está en el WiFi del lugar, y no puede mirar la foto.</li>
 </ul>
+<p><strong>Pruébala:</strong> muévete frente a la cámara y mira su tarjeta en DoSync: tiene que decir <em>Movimiento</em>. Si no cambia, la cámara no está mandando sus avisos; el editor de rutinas también lo dice en rojo al elegirla.</p>
+<p>El aviso de <strong>persona</strong> solo aparece si la cámara lo manda por ONVIF; muchas lo muestran en su propia app, pero por ONVIF mandan solo "movimiento". DoSync ofrece <em>vea a una persona</em> recién cuando la cámara avisó alguna. Las cámaras que solo van por la nube de su marca (Ring, Wyze, Blink, Arlo y parecidas) no le hablan a DoSync en tu red. Las Google Nest avisan movimiento con tu cuenta de Google, pero el hub no puede mirar su foto.</p>
 
 <h2>Cinco ideas para combinar</h2>
-<p><strong>1. La luz del pasillo de noche.</strong> <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>detecte movimiento</strong>. En <em>Solo si…</em>, toca <strong>+ Un horario</strong>: de 22:00 a 06:00. Escena: la luz del pasillo al 20 %.</p>
-<p><strong>2. Movimiento que dura, no una sombra que pasa.</strong> El mismo disparador, y en <em>Que siga así</em> elige <strong>3 min seguidos</strong>. La rutina solo se hace si el movimiento sigue.</p>
-<p><strong>3. El local después de cerrar.</strong> Movimiento, <em>solo si</em> entre las 21:00 y las 08:00 <em>y</em> <strong>no hay nadie</strong> (DoSync lo sabe por los teléfonos vinculados al hub). Aviso con el sonido <em>sirena</em>.</p>
+<p><strong>1. La luz del pasillo de noche.</strong> <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>detecte movimiento</strong>. En <em>Solo si…</em>, toca <strong>+ Un horario</strong>: de 22:00 a 06:00 (con la hora del lugar, aunque estés de viaje). Escena: la luz del pasillo al 20 %.</p>
+<p><strong>2. Movimiento que dura, no algo que pasa.</strong> El mismo disparador, y en <em>Que siga así</em> elige <strong>3 min seguidos</strong>. Filtra una sombra o las luces de un auto que pasa. El viento en las ramas también dura: para eso, usa <em>lo que ve una cámara</em> (más abajo).</p>
+<p><strong>3. El local después de cerrar.</strong> Movimiento, <em>solo si</em> entre las 21:00 y las 08:00 <em>y</em> <strong>no hay nadie</strong>. Aviso con el sonido <em>sirena</em>. DoSync sabe si hay gente por los teléfonos con DoSync vinculados al hub, no por la cámara: alguien sin la app no cuenta, y quien sale sin su teléfono lo confunde. En las rutinas con cámara, un teléfono apagado o sin señal cuenta como <em>Fuera</em>, así que puede llegarte un aviso de más. Al llegar, el hub tarda un par de minutos en saberlo: termina el horario un poco antes de abrir.</p>
 <p><strong>4. Un vehículo en el portón.</strong> Movimiento, <em>solo si</em> <strong>la cámara ve un vehículo</strong>. Aviso normal: "Llegó alguien al portón". Sirve en un campo, un depósito o una casa con un camino largo.</p>
 <p><strong>5. El perro se metió en el jardín.</strong> Movimiento, <em>solo si</em> la cámara ve <strong>un animal</strong>. Escena: prender el riego un minuto, o solo un aviso.</p>
-<p>El botón <em>+ O cuando otro aparato…</em> deja que una sola rutina vigile varias cámaras o sensores a la vez: "cuando la cámara del patio <em>o</em> el sensor de la puerta de atrás detecten movimiento".</p>
+<p>El botón <em>+ O cuando otro aparato…</em> deja que una sola rutina vigile varias cámaras o sensores a la vez. Si además pides <em>lo que ve una cámara</em>, el hub mira la foto de la cámara que se movió.</p>
 
 <h2>Mirar la foto antes de avisar</h2>
-<p>El viento mueve las ramas, y una cámara que solo detecta movimiento también te avisa por eso. Con un hub, la rutina puede pedir <strong>"solo si la cámara ve una persona"</strong> (o un animal, o un vehículo). El hub saca una foto cuando empieza el movimiento y la mira:</p>
+<p>El viento mueve las ramas, y una cámara que solo detecta movimiento también te avisa por eso. Con un hub, la rutina puede pedir <strong>"solo si la cámara ve una persona"</strong> (o un animal, o un vehículo). El hub escucha los avisos de la cámara todo el tiempo y, cuando llega el movimiento, saca una foto en uno o dos segundos y la mira:</p>
 <ul>
   <li><strong>Con el detector de personas del hub:</strong> corre en el mismo hub, sin internet y sin costo. En una Raspberry Pi o una PC, actívalo en <em>Ajustes → Hub DoSync → Instalar el detector de personas</em> (unos 18 MB, una sola vez). Un teléfono que hace de hub ya lo trae.</li>
-  <li><strong>Con IA:</strong> en <em>Ajustes → Hub DoSync</em>, activa <strong>Que el hub mire las fotos de las cámaras con IA</strong>. El hub usa la IA que configuraste en tu teléfono y suma al aviso una descripción corta: "una persona junto al portón".</li>
+  <li><strong>Con IA:</strong> en <em>Ajustes → Hub DoSync</em>, activa <strong>Que el hub mire las fotos de las cámaras con IA</strong>. Si el detector ya vio a alguien, avisa sin gastar; si no lo ve o duda, decide la IA, que ve mejor de lejos y de noche, y suma al aviso una frase corta: "una persona junto al portón".</li>
 </ul>
-<p>Si eran las ramas, no hay aviso. Si el movimiento sigue, el hub vuelve a mirar cada minuto, así que una persona que entra después también avisa. Si el hub no puede mirar (sin IA, sin detector, llegó al tope del día), eliges tú: <strong>avisar igual</strong> o <strong>no avisar</strong>.</p>
+<p>Si en la foto no está lo que buscabas, no hay aviso. Eso filtra las ramas y las sombras, pero tiene un costo: una persona muy lejos, de espaldas, a contraluz o borrosa de noche puede no aparecer, y entonces tampoco hay aviso. Si el movimiento sigue, el hub vuelve a mirar cada minuto. Cuando no se puede saber, el aviso lo dice: si la foto salió negra o pareja ("¿la cámara está tapada o girada?"), si el detector dudó y no hay IA, o si la IA no contestó claro. Si el hub no puede mirar (sin IA ni detector, la cámara no dio la foto, o llegó al tope del día de la IA), eliges tú: <strong>avisar igual</strong> (lo recomendado) o <strong>no avisar</strong>.</p>
+<p>Para lo que no te puedes perder, no uses este filtro: usa el aviso de persona de la propia cámara si lo manda, o avisa con cada movimiento en el horario que importa.</p>
+
+<h2>De noche y lejos</h2>
+<p>Con infrarrojo, la foto sale en blanco y negro y la luz alcanza menos. A más de 8 o 10 metros, al detector le cuesta ver a una persona, sobre todo con una cámara de lente ancha. Ubica la cámara para que lo que te importa pase cerca, o suma una luz con sensor. Las telarañas o la lluvia delante del infrarrojo generan movimiento toda la noche: límpiala, o achica la zona de detección en la app de la cámara.</p>
+
+<h2>Cuida la cámara</h2>
+<ul>
+  <li>Si la cámara lo permite, crea un usuario para DoSync que no sea el administrador.</li>
+  <li>Una contraseña propia para cada cámara, que no uses en otro lado.</li>
+  <li>Firmware al día, desde la app o la página de la marca.</li>
+  <li>No abras puertos de la cámara en el router, y apaga UPnP en la cámara: DoSync la usa desde la red del lugar y, cuando estás afuera, a través del hub.</li>
+  <li>Dale una IP fija en el router (una reserva DHCP): si cambia, DoSync deja de encontrarla.</li>
+</ul>
+<p>Si una cámara con rutinas deja de mandar sus avisos por más de 10 minutos (cambió la contraseña, se apagó ONVIF, su reloj quedó corrido), el hub te avisa: hasta que vuelva, esas rutinas no van a saltar.</p>
 
 <h2>Cuánto cuesta</h2>
-<p>Con el detector, nada. Con tu propia clave de IA, una foto chica cuesta una fracción de centavo con los modelos más baratos: una cámara que salta 100 veces por día cuesta unos centavos por mes. Con la suscripción de IA de la versión de Google Play, cada foto usa un crédito. En los dos casos, pon un tope por día (100, 300 o 1000 fotos) en la tarjeta del hub; ahí también ves cuántas fotos miró hoy.</p>
+<p>Con el detector, nada. Con tu propia clave de IA, cada foto se cobra como un mensaje con imagen (el hub la achica a 1280 px antes de mandarla). Para una cámara que salta 100 veces por día, va de centavos a unos pocos dólares por mes, según el proveedor y el modelo. Instala primero el detector: la IA solo mira las fotos donde el detector no está seguro. Sin detector, con viento, el hub mira una foto por minuto mientras dure el movimiento, y el tope del día se gasta rápido. Con la suscripción de IA de la versión de Google Play, cada foto usa un crédito. En los dos casos, pon un tope por día (100, 300 o 1000 fotos) en la tarjeta del hub; ahí también ves cuántas miró hoy. El tope es de la IA: el detector sigue mirando.</p>
 
 <h2>Adónde va la foto</h2>
-<p>La foto del aviso queda en el hub 7 días y después se borra; solo la ven el dueño y quien tenga permiso para abrir y desarmar. Con el detector o con Ollama en una computadora del lugar, la foto no sale de ahí. Con una IA en la nube, va a ese proveedor. El hub no saca fotos si ninguna rutina lo pide.</p>
-<p class="note">DoSync no es una alarma monitoreada: tus avisos no los mira nadie más que tú. Si una cámara deja de responder, mira <a href="../por-que-un-aparato-deja-de-responder/">por qué un aparato deja de responder</a>.</p>
+<p>El hub guarda solo la foto de lo que avisa, no la de cada rama: en una Raspberry o una PC, 7 días y como mucho 300 fotos; en un teléfono que hace de hub, las últimas 20, hasta que se reinicia. Por ahora la app no la muestra: el aviso dice lo que se vio. Con el detector o con Ollama en una computadora del lugar, la foto no sale de ahí. Con una IA en la nube, va a ese proveedor. El hub no saca fotos si ninguna rutina lo pide.</p>
+
+<h2>Preguntas comunes</h2>
+<ul>
+  <li><strong>Sin internet en el lugar:</strong> el detector y las rutinas siguen andando; los avisos te llegan cuando vuelve internet, o al momento si estás en el WiFi del lugar.</li>
+  <li><strong>Una cámara que gira sola</strong> (patrulla o seguimiento) detecta movimiento al moverse, y la foto puede salir de otro lado: apaga la patrulla, o usa <em>lo que ve una cámara</em>.</li>
+  <li><strong>Con mascotas:</strong> un perro o un gato no cuentan como persona; en un patio con mascotas, elige solo <em>una persona</em>.</li>
+  <li><strong>Cuánto tarda:</strong> con hub, la foto sale apenas la cámara avisa. Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en medio minuto, más o menos; los demás, en unos dos.</li>
+</ul>
+<p class="note">DoSync no reemplaza una alarma ni un servicio de monitoreo. Sus avisos dependen de que haya luz, WiFi e internet en el lugar, de que la cámara mande sus avisos, y de tu teléfono: si alguien corta la luz, tapa la cámara o la desconecta, el aviso puede llegar tarde o no llegar. DoSync tampoco graba: para tener la grabación, usa la tarjeta de memoria o el grabador de la cámara. Si necesitas proteger un lugar en serio, úsalo junto a una alarma. Si una cámara deja de responder, mira <a href="../por-que-un-aparato-deja-de-responder/">por qué un aparato deja de responder</a>.</p>
 </article>
 <aside class="cta">
   <h2>Prueba DoSync, gratis</h2>

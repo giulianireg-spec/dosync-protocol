@@ -73,7 +73,7 @@
 <p>Todas en <em>+ Nueva rutina → Cuando un aparato cambie</em>:</p>
 <ol class="steps">
   <li><strong>Ventana abierta, aire apagado:</strong> el sensor de la ventana <em>se abra</em> → una escena que apaga el aire.</li>
-  <li><strong>La luz del pasillo de noche:</strong> el sensor <em>detecte movimiento</em> → una escena que prende la luz. Otra rutina con <em>deje de detectar movimiento</em> la apaga.</li>
+  <li><strong>La luz del pasillo de noche:</strong> el sensor <em>detecte movimiento</em> → una escena que prende la luz. Otra rutina con <em>deje de detectar movimiento</em> y, en <em>Que siga así</em>, <strong>3 min seguidos</strong>, la apaga cuando de verdad no queda nadie: alguien quieto deja de verse en uno o dos minutos.</li>
   <li><strong>Se está calentando el refrigerador:</strong> el termómetro <em>pase de</em> 8° → <em>Avisarme con un sonido</em>, cada 15 minutos mientras siga pasando.</li>
   <li><strong>Agua en el piso:</strong> el sensor <em>detecte agua</em> → aviso con el sonido <em>sirena</em>.</li>
 </ol>
@@ -81,7 +81,8 @@
 
 <h2>Bueno saber</h2>
 <ul>
-  <li>DoSync revisa los sensores cada medio minuto, más o menos. No es instantáneo, y no es una alarma monitoreada.</li>
+  <li>DoSync no reemplaza una alarma ni un servicio de monitoreo: sus avisos dependen de que haya luz, WiFi e internet en el lugar y de tu teléfono.</li>
+  <li>DoSync revisa los sensores cada medio minuto, más o menos: no es instantáneo. Para prender una luz al pasar, un sensor conectado directo a la luz responde más rápido.</li>
   <li>También puedes preguntar: <span class="say">¿qué temperatura hay en el cuarto?</span></li>
   <li>Para que los avisos te lleguen cuando no estás, pásale el sensor a un <a href="../telefono-viejo-hub-domotica/">hub en casa</a>. Los Shelly BLU necesitan un teléfono viejo como hub: una Raspberry Pi no los escucha.</li>
   <li>Estos sensores están probados contra simuladores de sus formatos oficiales, todavía no con cada modelo real: <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">cobertura por marca</a>.</li>

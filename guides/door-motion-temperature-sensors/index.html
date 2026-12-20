@@ -73,7 +73,7 @@
 <p>All of them in <em>+ New routine → When a device changes</em>:</p>
 <ol class="steps">
   <li><strong>Window open, AC off:</strong> the window sensor <em>opens</em> → a scene that turns off the AC.</li>
-  <li><strong>Light in the hallway at night:</strong> the sensor <em>detects motion</em> → a scene that turns on the light. A second routine with <em>stops detecting motion</em> turns it off.</li>
+  <li><strong>Light in the hallway at night:</strong> the sensor <em>detects motion</em> → a scene that turns on the light. A second routine with <em>stops detecting motion</em> and, under <em>For how long</em>, <strong>3 min in a row</strong>, turns it off when nobody is really left: someone sitting still stops being seen in a minute or two.</li>
   <li><strong>The fridge is warming up:</strong> the thermometer <em>goes above</em> 8° → <em>Alert me with a sound</em>, every 15 minutes while it lasts.</li>
   <li><strong>Water on the floor:</strong> the sensor <em>detects water</em> → alert with the <em>siren</em> sound.</li>
 </ol>
@@ -81,7 +81,8 @@
 
 <h2>Good to know</h2>
 <ul>
-  <li>DoSync checks the sensors every half minute or so. It isn't instant, and it isn't a monitored alarm.</li>
+  <li>DoSync doesn't replace an alarm or a monitoring service: its alerts depend on there being power, Wi-Fi and internet at the place, and on your phone.</li>
+  <li>DoSync checks the sensors every half minute or so: it isn't instant. To turn on a light as you walk by, a sensor wired straight to the light responds faster.</li>
   <li>You can also ask: <span class="say">what's the temperature in the bedroom?</span></li>
   <li>To get the alerts while you're out, hand the sensor over to a <a href="../old-phone-smart-home-hub/">hub at home</a>. Shelly BLU sensors need an old phone as the hub: a Raspberry Pi can't hear them.</li>
   <li>These sensors are tested against simulators of their official formats, not yet with every real model: <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">coverage by brand</a>.</li>

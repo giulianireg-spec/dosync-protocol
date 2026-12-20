@@ -45,15 +45,16 @@
 <p class="lead">The alerts that matter most are the ones you get when you're <em>not</em> home. Here are three you can set up in DoSync today, and an honest note on what each one can and can't tell you.</p>
 <figure class="demo"><video controls muted playsinline preload="none" width="720" height="1280" poster="/guides/video/security-en.jpg"><source src="/guides/video/security-en.mp4" type="video/mp4">Video: Alerts while you are away. Your browser can't play it here: <a href="/guides/video/security-en.mp4">download it</a>.</video><figcaption>How it looks in the app (no sound)</figcaption></figure>
 <h2>First: you need a hub at home</h2>
-<p>When you're out, your phone can't see the devices on your home network. Something has to stay home and watch: a <a href="../old-phone-smart-home-hub/">DoSync hub</a> (an old phone or a Raspberry Pi) using the encrypted relay. Its alerts reach your phone wherever you are, within about two minutes.</p>
+<p>When you're out, your phone can't see the devices on your home network. Something has to stay home and watch: a <a href="../old-phone-smart-home-hub/">DoSync hub</a> (an old phone or a Raspberry Pi) using the encrypted relay. Its alerts reach your phone wherever you are: those with the <em>alarm</em> or <em>siren</em> sound in about half a minute; the others, in about two.</p>
 
 <h2>1. Your home lost power or internet</h2>
 <p>This one isn't a routine: it's a switch. On your everyday phone, <em>Settings → DoSync hub</em>, turn on <strong>Alert me if contact with home is lost</strong>. Choose after how many minutes (5, 15 or 30) and the sound.</p>
 <p>If the hub stops answering, your phone notices it from outside and alerts you: "Not responding since 14:32. It may be a power or internet outage at home". And another alert when contact is back.</p>
+<p>If you use DoSync to watch over the place, set it to <strong>5 minutes</strong>: during a power or internet cut it's the only alert that reaches you in time, because the hub has no way out. To keep the other alerts going during a cut, plug the router and the hub (and the camera, if you like) into a small UPS: with the router and the hub on the same unbacked outlet, a cut silences everything.</p>
 <p class="note">It can't tell a power cut from an internet cut: in both cases the house goes silent. And if your router and hub both stay up on batteries during a power cut, nothing goes silent, so there's no alert.</p>
 
 <h2>2. A security camera went offline</h2>
-<p>A routine with no scene: <em>+ New routine → When a device changes</em> → the camera → <strong>stops responding for</strong> 10 min. Turn on <em>Alert me with a sound</em>, with a message like "Check the yard camera". With the <em>alarm</em> sound it plays even on silent.</p>
+<p>A routine with no scene: <em>+ New routine → When a device changes</em> → the camera → <strong>stops responding for 5 min</strong>, and change the 5 to 10 in the field below. Turn on <em>Alert me with a sound</em>, with a message like "Check the yard camera". With the <em>alarm</em> sound it plays even on silent.</p>
 <p>Hand the camera over to the hub (<em>Settings → DoSync hub → Choose which devices the hub controls</em>) so the hub checks it while you're away. Without a hub, your phone only checks it while it's on your home Wi-Fi.</p>
 
 <h2>3. The door opened while it was locked</h2>
@@ -67,7 +68,7 @@
 
 <h2>Good to know</h2>
 <ul>
-  <li>DoSync isn't a monitored alarm system: nobody watches your alerts but you.</li>
+  <li>DoSync doesn't replace an alarm or a monitoring service: nobody watches your alerts but you, and they depend on there being power, Wi-Fi and internet at the place, and on your phone. If someone cuts the power or unplugs a device, the alert may come late or not at all. If you need to protect a place seriously, use it alongside an alarm.</li>
   <li>Alerts with the <em>alarm</em> or <em>siren</em> sound play even with the phone on silent, and repeat until you open them. They don't play in "Do not disturb".</li>
   <li>Every alert is kept in the <em>History</em> tab, under <em>Alerts</em>.</li>
 </ul>

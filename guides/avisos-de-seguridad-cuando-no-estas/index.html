@@ -45,15 +45,16 @@
 <p class="lead">Los avisos que más importan son los que te llegan cuando <em>no</em> estás en casa. Aquí van tres que puedes armar hoy en DoSync, con una nota honesta sobre qué te puede decir cada uno y qué no.</p>
 <figure class="demo"><video controls muted playsinline preload="none" width="720" height="1280" poster="/guides/video/security-es.jpg"><source src="/guides/video/security-es.mp4" type="video/mp4">Video: Avisos cuando no estás. Tu navegador no puede mostrarlo aquí: <a href="/guides/video/security-es.mp4">descárgalo</a>.</video><figcaption>Así se ve en la app (sin sonido)</figcaption></figure>
 <h2>Primero: necesitas un hub en casa</h2>
-<p>Cuando estás afuera, tu teléfono no ve los aparatos de la red de tu casa. Algo tiene que quedarse vigilando: un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a> (un teléfono viejo o una Raspberry Pi) con el relevo cifrado. Sus avisos te llegan donde estés, en unos dos minutos.</p>
+<p>Cuando estás afuera, tu teléfono no ve los aparatos de la red de tu casa. Algo tiene que quedarse vigilando: un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a> (un teléfono viejo o una Raspberry Pi) con el relevo cifrado. Sus avisos te llegan donde estés: los de sonido <em>alarma</em> o <em>sirena</em>, en medio minuto, más o menos; los demás, en unos dos.</p>
 
 <h2>1. La casa se quedó sin luz o sin internet</h2>
 <p>Este no es una rutina: es un interruptor. En tu teléfono de siempre, <em>Ajustes → Hub DoSync</em>, activa <strong>Avisarme si se pierde contacto con la casa</strong>. Elige después de cuántos minutos (5, 15 o 30) y el sonido.</p>
 <p>Si el hub deja de responder, tu teléfono lo nota desde afuera y te avisa: "No responde desde las 14:32. Puede ser un corte de luz o de internet en la casa". Y otro aviso cuando vuelve el contacto.</p>
+<p>Si usas DoSync para vigilar el lugar, ponle <strong>5 minutos</strong>: durante un corte de luz o de internet es el único aviso que te llega a tiempo, porque el hub no tiene por dónde avisar. Para que los demás avisos sigan saliendo en un corte, conecta el router y el hub (y la cámara, si quieres) a una UPS chica: con el router y el hub en el mismo enchufe sin respaldo, un corte deja todo mudo.</p>
 <p class="note">No distingue un corte de luz de uno de internet: en los dos casos la casa queda muda. Y si el router y el hub siguen funcionando a batería durante un corte de luz, nada queda mudo, así que no hay aviso.</p>
 
 <h2>2. Una cámara de seguridad se desconectó</h2>
-<p>Una rutina sin escena: <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>deje de responder por</strong> 10 min. Activa <em>Avisarme con un sonido</em>, con un mensaje como "Revisa la cámara del patio". Con el sonido <em>alarma</em> suena aunque el teléfono esté en silencio.</p>
+<p>Una rutina sin escena: <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>deje de responder por 5 min</strong>, y cambia el 5 por 10 en el campo de abajo. Activa <em>Avisarme con un sonido</em>, con un mensaje como "Revisa la cámara del patio". Con el sonido <em>alarma</em> suena aunque el teléfono esté en silencio.</p>
 <p>Pásale la cámara al hub (<em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>) para que la revise mientras no estás. Sin hub, tu teléfono solo la revisa cuando está en el WiFi de tu casa.</p>
 
 <h2>3. La puerta se abrió con la llave puesta</h2>
@@ -67,7 +68,7 @@
 
 <h2>Bueno saber</h2>
 <ul>
-  <li>DoSync no es una alarma monitoreada: tus avisos no los mira nadie más que tú.</li>
+  <li>DoSync no reemplaza una alarma ni un servicio de monitoreo: tus avisos no los mira nadie más que tú, y dependen de que haya luz, WiFi e internet en el lugar y de tu teléfono. Si alguien corta la luz o desconecta un aparato, el aviso puede llegar tarde o no llegar. Si necesitas proteger un lugar en serio, úsalo junto a una alarma.</li>
   <li>Los avisos con sonido <em>alarma</em> o <em>sirena</em> suenan aunque el teléfono esté en silencio, y se repiten hasta que los abras. En "No molestar" no suenan.</li>
   <li>Todos los avisos quedan en la pestaña <em>Historial</em>, en <em>Avisos</em>.</li>
 </ul>

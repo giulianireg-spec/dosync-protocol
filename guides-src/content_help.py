@@ -311,7 +311,7 @@ GUIDES_HELP = [
 <p>All of them in <em>+ New routine → When a device changes</em>:</p>
 <ol class="steps">
   <li><strong>Window open, AC off:</strong> the window sensor <em>opens</em> → a scene that turns off the AC.</li>
-  <li><strong>Light in the hallway at night:</strong> the sensor <em>detects motion</em> → a scene that turns on the light. A second routine with <em>stops detecting motion</em> turns it off.</li>
+  <li><strong>Light in the hallway at night:</strong> the sensor <em>detects motion</em> → a scene that turns on the light. A second routine with <em>stops detecting motion</em> and, under <em>For how long</em>, <strong>3 min in a row</strong>, turns it off when nobody is really left: someone sitting still stops being seen in a minute or two.</li>
   <li><strong>The fridge is warming up:</strong> the thermometer <em>goes above</em> 8° → <em>Alert me with a sound</em>, every 15 minutes while it lasts.</li>
   <li><strong>Water on the floor:</strong> the sensor <em>detects water</em> → alert with the <em>siren</em> sound.</li>
 </ol>
@@ -319,7 +319,8 @@ GUIDES_HELP = [
 
 <h2>Good to know</h2>
 <ul>
-  <li>DoSync checks the sensors every half minute or so. It isn't instant, and it isn't a monitored alarm.</li>
+  <li>DoSync doesn't replace an alarm or a monitoring service: its alerts depend on there being power, Wi-Fi and internet at the place, and on your phone.</li>
+  <li>DoSync checks the sensors every half minute or so: it isn't instant. To turn on a light as you walk by, a sensor wired straight to the light responds faster.</li>
   <li>You can also ask: <span class="say">what's the temperature in the bedroom?</span></li>
   <li>To get the alerts while you're out, hand the sensor over to a <a href="../old-phone-smart-home-hub/">hub at home</a>. Shelly BLU sensors need an old phone as the hub: a Raspberry Pi can't hear them.</li>
   <li>These sensors are tested against simulators of their official formats, not yet with every real model: <a href="{COVERAGE}">coverage by brand</a>.</li>
@@ -364,7 +365,7 @@ GUIDES_HELP = [
 <p>Todas en <em>+ Nueva rutina → Cuando un aparato cambie</em>:</p>
 <ol class="steps">
   <li><strong>Ventana abierta, aire apagado:</strong> el sensor de la ventana <em>se abra</em> → una escena que apaga el aire.</li>
-  <li><strong>La luz del pasillo de noche:</strong> el sensor <em>detecte movimiento</em> → una escena que prende la luz. Otra rutina con <em>deje de detectar movimiento</em> la apaga.</li>
+  <li><strong>La luz del pasillo de noche:</strong> el sensor <em>detecte movimiento</em> → una escena que prende la luz. Otra rutina con <em>deje de detectar movimiento</em> y, en <em>Que siga así</em>, <strong>3 min seguidos</strong>, la apaga cuando de verdad no queda nadie: alguien quieto deja de verse en uno o dos minutos.</li>
   <li><strong>Se está calentando el refrigerador:</strong> el termómetro <em>pase de</em> 8° → <em>Avisarme con un sonido</em>, cada 15 minutos mientras siga pasando.</li>
   <li><strong>Agua en el piso:</strong> el sensor <em>detecte agua</em> → aviso con el sonido <em>sirena</em>.</li>
 </ol>
@@ -372,7 +373,8 @@ GUIDES_HELP = [
 
 <h2>Bueno saber</h2>
 <ul>
-  <li>DoSync revisa los sensores cada medio minuto, más o menos. No es instantáneo, y no es una alarma monitoreada.</li>
+  <li>DoSync no reemplaza una alarma ni un servicio de monitoreo: sus avisos dependen de que haya luz, WiFi e internet en el lugar y de tu teléfono.</li>
+  <li>DoSync revisa los sensores cada medio minuto, más o menos: no es instantáneo. Para prender una luz al pasar, un sensor conectado directo a la luz responde más rápido.</li>
   <li>También puedes preguntar: <span class="say">¿qué temperatura hay en el cuarto?</span></li>
   <li>Para que los avisos te lleguen cuando no estás, pásale el sensor a un <a href="../telefono-viejo-hub-domotica/">hub en casa</a>. Los Shelly BLU necesitan un teléfono viejo como hub: una Raspberry Pi no los escucha.</li>
   <li>Estos sensores están probados contra simuladores de sus formatos oficiales, todavía no con cada modelo real: <a href="{COVERAGE}">cobertura por marca</a>.</li>
