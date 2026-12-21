@@ -45,6 +45,7 @@ GUIDES_HELP = [
   <li>Check that it responds in its own app. If it doesn't there either, it's the device or the Wi-Fi.</li>
   <li>The router may have given it another address. Tap <em>Search everything on my WiFi</em>: DoSync finds it at the new one. If it isn't sure, it asks <em>Is it the same device?</em>, and if you say yes it keeps its name, room, scenes and routines.</li>
   <li>If you're away from home, devices on your network only answer through a <a href="../old-phone-smart-home-hub/">hub</a>.</li>
+  <li>If the list says <em>Rejects its login</em>, the device turned down its password, token or key. That happens when you changed it or the device was reset. Tap it in <em>Devices</em> and use <em>Pair again</em> or <em>Change login details</em>: DoSync tests them before saving and tells you whether the device accepted them. You don't need to remove it or reinstall anything. Brand accounts work the same way, with <em>Change details</em>, without disconnecting them.</li>
 </ul>
 
 <h2 id="routine">My routine didn't run</h2>
@@ -65,6 +66,7 @@ GUIDES_HELP = [
   <li>Point the phone's top edge at the device, from close by, with nothing in between.</li>
   <li>Try the next model of the same brand. If your brand isn't there, try another: many share the same remote.</li>
   <li>When one works, tap <strong>Use</strong> and then <strong>Create</strong>.</li>
+  <li>Already created and it doesn't react? Tap it in <em>Devices</em>: each button has <strong>Test</strong>, and below you can pick another model from the library or tap <strong>Change where the signal comes from</strong> without deleting it. What you learned from the original remote is kept.</li>
   <li>It turns on and off with the same order? That remote has a single power button, so "on" and "off" alternate.</li>
   <li>Some gates, blinds and fans use radio, not infrared. The phone can't send that. More in <a href="../phone-as-universal-remote/">your phone as a universal remote</a>.</li>
 </ul>
@@ -115,6 +117,7 @@ GUIDES_HELP = [
   <li>Prueba si responde en su propia app. Si ahí tampoco, es el aparato o el WiFi.</li>
   <li>Puede que el router le haya cambiado la dirección. Toca <em>Buscar todo en mi WiFi</em>: DoSync lo encuentra en la nueva. Si no está seguro, pregunta <em>¿Es el mismo aparato?</em>; si dices que sí, conserva su nombre, su lugar, sus escenas y sus rutinas.</li>
   <li>Si estás fuera de casa, los aparatos de tu red solo responden con un <a href="../telefono-viejo-hub-domotica/">hub</a>.</li>
+  <li>Si en la lista dice <em>No acepta sus datos</em>, el aparato rechazó su contraseña, su token o su clave. Pasa si la cambiaste o si el aparato se reseteó. Tócalo en <em>Aparatos</em> y usa <em>Volver a emparejar</em> o <em>Cambiar los datos de acceso</em>: DoSync los prueba antes de guardarlos y te dice si el aparato los aceptó. No hace falta quitarlo ni reinstalar nada. Las cuentas de marcas se cambian igual, con <em>Cambiar datos</em>, sin desconectarlas.</li>
 </ul>
 
 <h2 id="rutina">Mi rutina no corrió</h2>
@@ -135,6 +138,7 @@ GUIDES_HELP = [
   <li>Apunta el borde de arriba del teléfono al aparato, de cerca y sin nada en el medio.</li>
   <li>Prueba el modelo siguiente de la misma marca. Si no está tu marca, prueba otra: muchas comparten el control.</li>
   <li>Cuando uno funcione, toca <strong>Usar</strong> y después <strong>Crear</strong>.</li>
+  <li>¿Ya lo creaste y no reacciona? Tócalo en <em>Aparatos</em>: cada tecla tiene <strong>Probar</strong>, y abajo puedes elegir otro modelo de la biblioteca o tocar <strong>Cambiar por dónde sale la señal</strong> sin borrarlo. Lo que aprendiste del control original se conserva.</li>
   <li>¿Se prende y se apaga con la misma orden? Ese control tiene un solo botón de encendido, así que "prender" y "apagar" se alternan.</li>
   <li>Algunos portones, persianas y ventiladores usan radio, no infrarrojo, y el teléfono no puede mandarla. Más en <a href="../celular-como-control-remoto-universal/">tu celular como control remoto universal</a>.</li>
 </ul>
