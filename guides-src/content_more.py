@@ -346,7 +346,8 @@ GUIDES_MORE = [
 
 <h2>What you need</h2>
 <ul>
-  <li><strong>A camera with ONVIF</strong> on your network. ONVIF is a common language many cameras speak (Hikvision, Dahua, Imou, Reolink, Amcrest, Tapo and most others): if it's on the box, the manual or your camera's app, it works. On several brands it's off by default or uses a separate user: on Hikvision you turn it on in its web page, with its own ONVIF user; on Tapo, by creating a "camera account" in its app; on some Imou and Reolink models, from their app. On Imou, the user is usually admin and the password the safety code on the label.</li>
+  <li><strong>A camera with ONVIF</strong> on your network. ONVIF is a common standard that most IP cameras support: if it's on the box, the manual or your camera's app, it works. On some cameras it's off by default, or it uses its own user that you create in the camera's app or web page.</li>
+  <li><strong>The camera's user and password.</strong> It's not always the one on the label or your account in the brand's app: if DoSync says they're wrong, set a password of your own for the device from the camera's app or web page and use that one. Many cameras lock the user for a while after several wrong tries.</li>
   <li><strong>Motion detection turned on in the camera</strong>, from its app or web page, with its zone and schedule. DoSync doesn't detect motion by itself: it receives the alert the camera sends.</li>
   <li>The camera added in DoSync <strong>with its user and password</strong>. Without a user, DoSync can't read its alerts. When you save them, DoSync tests them: it tells you whether the camera sent a photo and its alerts, or turned them down. To change them later, tap the camera in <em>Devices</em> → <em>Change username and password</em>.</li>
   <li><strong>A <a href="{HUB_EN}">DoSync hub</a></strong> that stays at the place (a Raspberry Pi, a PC or a phone), with the camera moved to the hub in <em>Settings → DoSync hub → Choose which devices the hub controls</em>. Without a hub, the routine only works while your phone is on the place's Wi-Fi, and it can't look at the photo.</li>
@@ -397,7 +398,17 @@ GUIDES_MORE = [
   <li><strong>With pets:</strong> a dog or a cat doesn't count as a person; in a yard with pets, choose only <em>a person</em>.</li>
   <li><strong>How long it takes:</strong> with a hub, the photo is taken as soon as the camera reports. Alerts with the <em>alarm</em> or <em>siren</em> sound reach your phone in about half a minute; the others, in about two.</li>
 </ul>
-<p class="note">DoSync doesn't replace an alarm or a monitoring service. Its alerts depend on there being power, Wi-Fi and internet at the place, on the camera sending its alerts, and on your phone: if someone cuts the power, covers the camera or unplugs it, the alert may come late or not at all. DoSync doesn't record either: for recordings, use the camera's memory card or recorder. If you need to protect a place seriously, use it alongside an alarm. If a camera stops responding, see <a href="{OFFLINE_EN}">why a device stopped responding</a>.</p>
+<h2>What I tested it with</h2>
+<p>I tested every step of this guide (connecting it, the photo, moving it, its motion alerts and the routines that use them) with an Imou camera, model IPC-K7CP-3H1WE. I mention it only so you know what it was tried on: it's not a recommendation, I have no relationship with the brand and I get nothing for naming it. Any camera with ONVIF should work the same way, although each brand names its menus differently.</p>
+
+<h2>Safety, privacy and responsibility</h2>
+<ul>
+  <li><strong>It's not an alarm.</strong> DoSync doesn't replace an alarm or a monitoring service. Its alerts depend on there being power, Wi-Fi and internet at the place, on the camera sending its alerts, and on your phone: if someone cuts the power, covers the camera or unplugs it, the alert may come late or not at all. DoSync doesn't record either: for recordings, use the camera's memory card or recorder. If you need to protect a place seriously, use it alongside an alarm.</li>
+  <li><strong>Your passwords.</strong> The camera's user and password are kept in your phone's secure storage (Android's Keystore), not in the backup, and they only travel to the camera on your network and, if you use one, to your hub over an encrypted link. They don't go to any server of mine.</li>
+  <li><strong>Other people's privacy.</strong> A camera that sees the street, a neighbor's house or employees may be regulated where you live. Check the rules, let people know if needed, and point the camera only where you have a right to watch.</li>
+  <li><strong>Your responsibility.</strong> DoSync is offered as is, without guarantees. You decide how to use it and what each routine does; I'm not responsible for damage or losses from an alert that didn't arrive, arrived late, or a routine that ran or didn't run.</li>
+</ul>
+<p>If a camera stops responding, see <a href="{OFFLINE_EN}">why a device stopped responding</a>.</p>
 ''',
     },
     'es': {
@@ -411,7 +422,8 @@ GUIDES_MORE = [
 
 <h2>Qué necesitas</h2>
 <ul>
-  <li><strong>Una cámara con ONVIF</strong> en tu red. ONVIF es un idioma común que hablan muchas cámaras (Hikvision, Dahua, Imou, Reolink, Amcrest, Tapo y la mayoría de las demás): si aparece en la caja, el manual o la app de tu cámara, sirve. En varias marcas viene apagado o usa un usuario aparte: en Hikvision se activa en su página, con un usuario ONVIF propio; en Tapo, creando una "cuenta de la cámara" en su app; en algunos Imou y Reolink, desde su app. En Imou, el usuario suele ser admin y la contraseña, el código de seguridad de la etiqueta.</li>
+  <li><strong>Una cámara con ONVIF</strong> en tu red. ONVIF es un estándar común que soportan la mayoría de las cámaras IP: si aparece en la caja, el manual o la app de tu cámara, sirve. En algunas viene apagado, o usa un usuario propio que se crea en la app o la página de la cámara.</li>
+  <li><strong>El usuario y la contraseña de la cámara.</strong> No siempre es la de la etiqueta ni la de tu cuenta en la app de la marca: si DoSync te dice que son incorrectos, ponle una contraseña propia al aparato desde la app o la página de la cámara y usa esa. Muchas cámaras bloquean el usuario un rato después de varios intentos fallidos.</li>
   <li><strong>La detección de movimiento prendida en la cámara</strong>, desde su app o su página, con su zona y su horario. DoSync no detecta el movimiento por su cuenta: recibe el aviso que manda la cámara.</li>
   <li>La cámara agregada en DoSync <strong>con su usuario y contraseña</strong>. Sin usuario, DoSync no puede leer sus avisos. Al guardarlos, DoSync los prueba: te dice si la cámara mandó una foto y sus avisos, o si los rechazó. Para cambiarlos después, toca la cámara en <em>Aparatos</em> → <em>Cambiar usuario y contraseña</em>.</li>
   <li><strong>Un <a href="{HUB_ES}">hub DoSync</a></strong> que quede en el lugar (una Raspberry Pi, una PC o un teléfono), con la cámara pasada al hub en <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>. Sin hub, la rutina solo anda mientras tu teléfono está en el WiFi del lugar, y no puede mirar la foto.</li>
@@ -462,7 +474,17 @@ GUIDES_MORE = [
   <li><strong>Con mascotas:</strong> un perro o un gato no cuentan como persona; en un patio con mascotas, elige solo <em>una persona</em>.</li>
   <li><strong>Cuánto tarda:</strong> con hub, la foto sale apenas la cámara avisa. Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en medio minuto, más o menos; los demás, en unos dos.</li>
 </ul>
-<p class="note">DoSync no reemplaza una alarma ni un servicio de monitoreo. Sus avisos dependen de que haya luz, WiFi e internet en el lugar, de que la cámara mande sus avisos, y de tu teléfono: si alguien corta la luz, tapa la cámara o la desconecta, el aviso puede llegar tarde o no llegar. DoSync tampoco graba: para tener la grabación, usa la tarjeta de memoria o el grabador de la cámara. Si necesitas proteger un lugar en serio, úsalo junto a una alarma. Si una cámara deja de responder, mira <a href="{OFFLINE_ES}">por qué un aparato deja de responder</a>.</p>
+<h2>Con qué lo probé</h2>
+<p>Probé cada paso de esta guía (conectarla, la foto, moverla, sus avisos de movimiento y las rutinas que los usan) con una cámara Imou, modelo IPC-K7CP-3H1WE. La menciono solo para que sepas con qué se probó: no es una recomendación, no tengo relación con la marca ni recibo nada por nombrarla. Cualquier cámara con ONVIF debería andar igual, aunque cada marca llama distinto a sus menús.</p>
+
+<h2>Seguridad, privacidad y responsabilidad</h2>
+<ul>
+  <li><strong>No es una alarma.</strong> DoSync no reemplaza una alarma ni un servicio de monitoreo. Sus avisos dependen de que haya luz, WiFi e internet en el lugar, de que la cámara mande sus avisos, y de tu teléfono: si alguien corta la luz, tapa la cámara o la desconecta, el aviso puede llegar tarde o no llegar. DoSync tampoco graba: para tener la grabación, usa la tarjeta de memoria o el grabador de la cámara. Si necesitas proteger un lugar en serio, úsalo junto a una alarma.</li>
+  <li><strong>Tus contraseñas.</strong> El usuario y la contraseña de la cámara se guardan en el almacenamiento seguro del teléfono (el Keystore de Android), no en el respaldo, y solo viajan a la cámara por tu red y, si usas uno, a tu hub por un enlace cifrado. No van a ningún servidor mío.</li>
+  <li><strong>La privacidad de otros.</strong> Una cámara que ve la calle, la casa de un vecino o a empleados puede estar regulada donde vives. Revisa las reglas, avisa si hace falta, y apunta la cámara solo adonde tienes derecho a mirar.</li>
+  <li><strong>Tu responsabilidad.</strong> DoSync se ofrece tal como está, sin garantías. Tú decides cómo usarlo y qué hace cada rutina; no me hago responsable de daños o pérdidas por un aviso que no llegó, llegó tarde, o una rutina que corrió o no corrió.</li>
+</ul>
+<p>Si una cámara deja de responder, mira <a href="{OFFLINE_ES}">por qué un aparato deja de responder</a>.</p>
 ''',
     },
   },
