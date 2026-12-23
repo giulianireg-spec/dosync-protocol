@@ -524,6 +524,7 @@ GUIDES_MORE = [
 
 <h2>Alerts for power, internet and Wi-Fi</h2>
 <p>These aren't devices, but routines can watch them. <em>+ New routine → When a device changes</em>, and at the end of the list: <strong>Internet</strong>, <strong>The WiFi</strong> and, if the hub is a phone, <strong>The power</strong>. For example, <em>when the power goes out</em> → alert with the <em>alarm</em> sound; or <em>when the internet comes back</em> → a normal alert.</p>
+<p class="note">The internet and Wi-Fi alerts take a minute or two: DoSync checks twice before telling you, so a few seconds without signal doesn't wake you up at night.</p>
 <p>They also work as <em>only if…</em>: "when the freezer goes above −15°, <em>only if there is power</em>", so you aren't alerted twice for the same power cut.</p>
 <p class="note">Knowing about the power needs a phone acting as hub, plugged in: a Raspberry Pi or a PC can't tell whether they're running on the mains or on a UPS. And if the router has no battery, a power cut also takes the internet down: the alert reaches you when the hub can reach the internet again.</p>
 
@@ -569,6 +570,7 @@ GUIDES_MORE = [
 
 <h2>Avisos de luz, internet y WiFi</h2>
 <p>No son aparatos, pero las rutinas pueden vigilarlos. <em>+ Nueva rutina → Cuando un aparato cambie</em>, y al final de la lista: <strong>Internet</strong>, <strong>El WiFi</strong> y, si el hub es un teléfono, <strong>La luz del lugar</strong>. Por ejemplo, <em>cuando se corte la luz</em> → aviso con el sonido <em>alarma</em>; o <em>cuando vuelva internet</em> → un aviso normal.</p>
+<p class="note">Los avisos de internet y WiFi tardan uno o dos minutos: DoSync revisa dos veces antes de avisarte, así unos segundos sin señal no te despiertan de noche.</p>
 <p>También sirven como <em>solo si…</em>: "cuando el freezer pase de −15°, <em>solo si hay luz</em>", para que no te avise dos veces por el mismo corte.</p>
 <p class="note">Saber de la luz requiere un teléfono que hace de hub, enchufado: una Raspberry Pi o una PC no saben si andan con la luz de la red o con una UPS. Y si el router no tiene batería, un corte de luz también corta internet: el aviso te llega cuando el hub vuelve a tener internet.</p>
 

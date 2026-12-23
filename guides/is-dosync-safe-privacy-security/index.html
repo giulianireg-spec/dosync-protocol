@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Is DoSync safe? How it protects your home, your cameras and your data · DoSync</title>
+<meta name="description" content="What stays on your phone, what always asks for confirmation, how the hub and remote access are encrypted, what happens with camera photos, and what DoSync can&#x27;t protect.">
+<link rel="canonical" href="https://dosync.dev/guides/is-dosync-safe-privacy-security/">
+<link rel="alternate" hreflang="en" href="https://dosync.dev/guides/is-dosync-safe-privacy-security/"><link rel="alternate" hreflang="es" href="https://dosync.dev/guides/es-seguro-dosync-privacidad-seguridad/"><link rel="alternate" hreflang="x-default" href="https://dosync.dev/guides/is-dosync-safe-privacy-security/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DoSync">
+<meta property="og:title" content="Is DoSync safe? How it protects your home, your cameras and your data · DoSync">
+<meta property="og:description" content="What stays on your phone, what always asks for confirmation, how the hub and remote access are encrypted, what happens with camera photos, and what DoSync can&#x27;t protect.">
+<meta property="og:image" content="https://dosync.dev/app/img/og.png">
+<meta property="og:url" content="https://dosync.dev/guides/is-dosync-safe-privacy-security/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dosync.dev/app/img/og.png">
+<meta name="theme-color" content="#E4E2DD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1E1C'/%3E%3Cg transform='translate(.5 1)'%3E%3Cpath d='M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z' fill='%23F4F3EF'/%3E%3Ccircle cx='29' cy='31' r='8' fill='%23F26B1D'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/guides/guides.css">
+<link rel="stylesheet" href="/nav-menu.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is DoSync safe? How it protects your home, your cameras and your data", "description": "What stays on your phone, what always asks for confirmation, how the hub and remote access are encrypted, what happens with camera photos, and what DoSync can't protect.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-22", "mainEntityOfPage": "https://dosync.dev/guides/is-dosync-safe-privacy-security/", "image": "https://dosync.dev/app/img/og.png"}</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/" aria-label="DoSync"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E1E1C"/><g transform="translate(.5 1)"><path d="M14 10h14c13 0 21 8 21 21s-8 21-21 21H14z" fill="#F4F3EF"/><circle cx="29" cy="31" r="8" fill="#F26B1D"/></g></svg><span class="wordmark" aria-hidden="true">d<span class="o"></span>sync</span></a>
+  <div class="nav-links">
+    <a href="/" class="hide-sm">Protocol</a>
+    <a href="/concepts" class="hide-sm">Concepts</a>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a></div></div>
+    <span class="lang-switch" role="group" aria-label="Idioma / Language"><a href="/guides/es-seguro-dosync-privacidad-seguridad/" hreflang="es" aria-current="false">ES</a><a href="/guides/is-dosync-safe-privacy-security/" hreflang="en" aria-current="true">EN</a></span>
+  </div>
+</nav>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="/guides/">Guides</a> › <a href="/guides/#family">Family, homes and phones</a></p>
+<article>
+<p class="eyebrow">Guide · 4 min read</p>
+<h1>Is DoSync safe? How it protects your home, your cameras and your data</h1>
+<p class="lead">DoSync handles things that matter: the door, the gate, the cameras. This page explains what the app does to protect them, what leaves your phone and what doesn't, and what it can't protect. The app is closed source; the <a href="/">protocol it's built on</a> is open.</p>
+
+<h2>What stays on your phone</h2>
+<ul>
+  <li><strong>Your devices, scenes, routines and history</strong> are stored only on your phone.</li>
+  <li><strong>Passwords and keys</strong> for your devices, brand accounts and AI are stored encrypted in Android's secure storage. They only travel to the device or service they belong to.</li>
+  <li><strong>There's no DoSync account.</strong> There's no server of ours with a list of your devices, and the app collects no usage data.</li>
+</ul>
+
+<h2>What always asks for confirmation</h2>
+<p>Some actions wait for a person to say yes, wherever the command comes from: a button, a typed command, a routine or an AI.</p>
+<ul>
+  <li><strong>Unlocking a lock,</strong> on any device.</li>
+  <li><strong>Opening a gate or a garage door.</strong></li>
+  <li><strong>Turning on an oven or changing its temperature.</strong></li>
+  <li><strong>Other risky actions,</strong> like stopping a 3D printer or sending a drone home.</li>
+</ul>
+<p>You can remove the confirmation for a specific device, but an AI can't. Even if an AI "decides" to open the door, the app still asks you. And you can lock the app with your phone's fingerprint, face or PIN, or with a DoSync PIN.</p>
+
+<h2>The history</h2>
+<p>Every action is logged, with who asked for it and what happened. Each entry keeps a fingerprint (hash) of the one before it: if someone deletes or edits an entry in the middle, the app notices. It can't stop someone who rewrites the whole history on your phone, and it doesn't claim to.</p>
+
+<h2>The hub and remote access</h2>
+<ul>
+  <li><strong>End-to-end encrypted.</strong> Everything between your phone and the hub is encrypted with Noise, the same scheme ESPHome uses. The first time they pair with a one-time code (the QR the hub shows); after that each phone gets its own key, kept in its secure storage.</li>
+  <li><strong>The relay for remote access only sees bytes it can't read.</strong> You don't need to open router ports. The hub signs a challenge when it connects, so no one else can pose as your hub.</li>
+  <li><strong>Hub updates</strong> come only from DoSync's public repository and are digitally signed (Ed25519). A file that is unsigned, signed with another key or from anywhere else is never installed. If a new version fails to start three times in a row, the hub goes back to the previous one on its own.</li>
+  <li><strong>The adapter catalog</strong> the app downloads and <strong>the hub's person detector</strong> are signed too. Even with a valid signature, an adapter can only talk to your home network.</li>
+</ul>
+
+<h2>Cameras</h2>
+<ul>
+  <li><strong>The camera's username and password</strong> are stored encrypted and only sent to that same camera.</li>
+  <li><strong>"Alert only when it sees a person":</strong> a detector on the hub checks the photo first, offline. If you set up an AI, the photo also goes to that AI, with a daily cap.</li>
+  <li><strong>The hub keeps only alert photos,</strong> in a folder only it can read, and deletes old ones.</li>
+  <li><strong>DoSync doesn't record video and isn't a replacement for an alarm.</strong> More in the <a href="../security-camera-as-motion-sensor/">camera guide</a>.</li>
+</ul>
+
+<h2>DoSync's servers (both optional)</h2>
+<ul>
+  <li><strong>The app's AI subscription</strong> forwards your command and a short list of your devices to the AI, and keeps no commands, answers or photos. It stores an identifier for your Google Play subscription and how many credits you have left. To stop abuse it counts requests per connection using a fingerprint of your internet address (not the address itself), and deletes it after a few hours.</li>
+  <li><strong>The hub relay</strong> only passes encrypted bytes.</li>
+</ul>
+
+<h2>What DoSync can't protect</h2>
+<ul>
+  <li><strong>An unlocked phone without the app lock:</strong> whoever holds it controls the home.</li>
+  <li><strong>Many local devices talk without encryption,</strong> because that's how their maker built them. Anyone on your Wi-Fi can talk to them, with or without DoSync. Protect your Wi-Fi with a strong password and, if you can, keep a separate network for guests.</li>
+  <li><strong>Brand clouds</strong> (Smart Life, LG, SmartThings and others): when you connect an account, those devices' security also depends on that brand.</li>
+  <li><strong>The cloud AI you choose</strong> receives what you send it. That provider's privacy policy applies.</li>
+</ul>
+
+<h2>How to report a security issue</h2>
+<p>Email <a href="mailto:rgiuliani@dosync.dev?subject=Security">rgiuliani@dosync.dev</a> with the subject "Security". I'll reply within 7 days. Please don't publish it until it's fixed; I'll let you know when the fix ships and, if you like, credit you in the release notes.</p>
+</article>
+<aside class="cta">
+  <h2>Try DoSync, free</h2>
+  <p>A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p>
+  <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-privacy">Get it on Google Play</a><a class="btn" href="/app/">More about the app</a></div>
+</aside>
+<h2>You may also need</h2>
+<ul class="list compact"><li><a href="/guides/share-smart-home-with-family/"><b>Your home for the whole family</b><span>Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.</span></a></li><li><a href="/guides/several-homes-and-backup/"><b>Several homes and backups</b><span>Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.</span></a></li><li><a href="/guides/new-or-lost-phone/"><b>New phone or lost phone</b><span>How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.</span></a></li></ul>
+<a class="all-link" href="/guides/">See all the guides →</a>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/app/">DoSync App</a>
+      <a href="/guides/">Guides</a>
+      <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Privacy</a>
+      <a href="mailto:rgiuliani@dosync.dev">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 Rodrigo Giuliani · DoSync App is free; its source code is not public.</div>
+  </div>
+</footer>
+<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){var m=b.parentNode,o=m.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});});document.addEventListener("click",function(e){document.querySelectorAll(".nav-menu.open").forEach(function(m){if(!m.contains(e.target)){m.classList.remove("open");m.querySelector(".nav-caret").setAttribute("aria-expanded","false");}});});</script>
+</body>
+</html>

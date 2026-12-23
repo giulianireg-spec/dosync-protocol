@@ -1,0 +1,5 @@
+Contact: mailto:rgiuliani@dosync.dev
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: es, en
+Policy: https://dosync.dev/guides/is-dosync-safe-privacy-security/
+Canonical: https://dosync.dev/.well-known/security.txt

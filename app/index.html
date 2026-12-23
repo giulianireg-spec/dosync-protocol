@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DoSync">
 <meta property="og:title" content="DoSync App — your home, in your own words">
-<meta property="og:description" content="Free Android app: lights, ACs, TVs and appliances from 80+ brands, in your own words. Your phone is the hub.">
+<meta property="og:description" content="Free Android app, no account: lights, ACs, TVs, cameras and appliances from the brands you already have, in your own words. Your phone is the hub.">
 <meta property="og:image" content="https://dosync.dev/app/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -115,6 +115,7 @@ p{color:var(--muted)}
 .shots figcaption{font-size:12.5px;font-weight:600;color:var(--muted);padding:10px 12px}
 
 .brands{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.brands .card:last-child:nth-child(3n+1){grid-column:1/-1}
 .brands .card p{font-size:13.5px}
 
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
@@ -281,8 +282,8 @@ footer{padding:40px 0;background:var(--ink)}
 <section id="marcas">
   <div class="wrap">
     <div class="eyebrow"><span lang="es">Compatibilidad</span><span lang="en">Compatibility</span></div>
-    <h2 lang="es">Más de 80 marcas, en América y Europa</h2>
-    <h2 lang="en">80+ brands, across the Americas and Europe</h2>
+    <h2 lang="es">Las marcas que ya tienes en casa</h2>
+    <h2 lang="en">The brands already in your home</h2>
     <p class="lead" lang="es">Muchas por tu WiFi, sin internet; otras con la cuenta de la marca. La guía de la app muestra primero las más comunes en tu país.</p>
     <p class="lead" lang="en">Many over your Wi-Fi, without internet; others through the brand's account. The in-app guide shows the most common brands in your country first.</p>
     <div class="brands">
@@ -290,6 +291,7 @@ footer{padding:40px 0;background:var(--ink)}
       <div class="card"><h3 lang="es">Teles y audio</h3><h3 lang="en">TVs and audio</h3><p>Samsung · LG · Philips · Android TV / Google TV · Fire TV · Roku · Vizio · Chromecast · Sonos · Denon / Marantz · Yamaha · Onkyo</p></div>
       <div class="card"><h3 lang="es">Clima</h3><h3 lang="en">Climate</h3><p><span lang="es">Aires con control remoto</span><span lang="en">ACs with a remote</span> · Gree · Daikin · tado° · Netatmo · Google Nest · Bosch Smart Home · Homematic · FRITZ!DECT</p></div>
       <div class="card"><h3 lang="es">Electrodomésticos</h3><h3 lang="en">Appliances</h3><p>Bosch / Siemens (Home Connect) · Electrolux / AEG · Miele · LG ThinQ · Samsung SmartThings · Roomba · Xiaomi</p></div>
+      <div class="card"><h3 lang="es">Cámaras</h3><h3 lang="en">Cameras</h3><p><span lang="es">Cámaras IP con ONVIF</span><span lang="en">IP cameras with ONVIF</span> · Dahua · Imou · Hikvision · Reolink · TP-Link Tapo · Amcrest · Ezviz · Google Nest</p></div>
       <div class="card"><h3 lang="es">Puertas y persianas</h3><h3 lang="en">Doors and blinds</h3><p>Nuki · Tedee · Somfy TaHoma · Hunter Douglas PowerView · Legrand / BTicino · SwitchBot</p></div>
       <div class="card"><h3 lang="es">Y todo lo de tu sistema</h3><h3 lang="en">Plus your own system</h3><p>Home Assistant · Zigbee2MQTT · SmartThings · ESPHome</p></div>
     </div>
@@ -359,9 +361,9 @@ footer{padding:40px 0;background:var(--ink)}
     <div class="eyebrow"><span lang="es">Privacidad</span><span lang="en">Privacy</span></div>
     <h2 lang="es">Tus datos se quedan en tu teléfono</h2>
     <h2 lang="en">Your data stays on your phone</h2>
-    <p class="lead" lang="es">DoSync no tiene servidores que reciban tus datos ni crea cuentas. Las claves de tus aparatos y cuentas quedan cifradas en el teléfono, y casi todo funciona por tu WiFi, sin internet. <a href="/guides/"><span lang="es">Guías</span><span lang="en">Guides</span></a>
+    <p class="lead" lang="es">DoSync no tiene servidores que reciban tus datos ni crea cuentas. Las claves de tus aparatos y cuentas quedan cifradas en el teléfono, y casi todo funciona por tu WiFi, sin internet. <a href="/guides/es-seguro-dosync-privacidad-seguridad/">Cómo protege tu casa</a> ·
       <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">Política de privacidad</a>.</p>
-    <p class="lead" lang="en">DoSync has no servers that receive your data and creates no accounts. Your device and account keys are encrypted on the phone, and most things work over your Wi-Fi, without internet. <a href="https://giulianireg-spec.github.io/dosync-adapters/privacy/">Privacy policy</a>.</p>
+    <p class="lead" lang="en">DoSync has no servers that receive your data and creates no accounts. Your device and account keys are encrypted on the phone, and most things work over your Wi-Fi, without internet. <a href="/guides/is-dosync-safe-privacy-security/">How it protects your home</a> · <a href="https://giulianireg-spec.github.io/dosync-adapters/privacy/">Privacy policy</a>.</p>
   </div>
 </section>
 </main>

@@ -800,4 +800,134 @@ GUIDES_HELP = [
 ''',
     },
   },
+  # ─── Seguridad y privacidad ─────────────────────────────────────────────────
+  {
+    'key': 'privacy',
+    'en': {
+      'slug': 'is-dosync-safe-privacy-security',
+      'title': 'Is DoSync safe? How it protects your home, your cameras and your data',
+      'short': 'Security and privacy',
+      'desc': "What stays on your phone, what always asks for confirmation, how the hub and remote access are encrypted, what happens with camera photos, and what DoSync can't protect.",
+      'minutes': 4,
+      'body': '''
+<p class="lead">DoSync handles things that matter: the door, the gate, the cameras. This page explains what the app does to protect them, what leaves your phone and what doesn't, and what it can't protect. The app is closed source; the <a href="/">protocol it's built on</a> is open.</p>
+
+<h2>What stays on your phone</h2>
+<ul>
+  <li><strong>Your devices, scenes, routines and history</strong> are stored only on your phone.</li>
+  <li><strong>Passwords and keys</strong> for your devices, brand accounts and AI are stored encrypted in Android's secure storage. They only travel to the device or service they belong to.</li>
+  <li><strong>There's no DoSync account.</strong> There's no server of ours with a list of your devices, and the app collects no usage data.</li>
+</ul>
+
+<h2>What always asks for confirmation</h2>
+<p>Some actions wait for a person to say yes, wherever the command comes from: a button, a typed command, a routine or an AI.</p>
+<ul>
+  <li><strong>Unlocking a lock,</strong> on any device.</li>
+  <li><strong>Opening a gate or a garage door.</strong></li>
+  <li><strong>Turning on an oven or changing its temperature.</strong></li>
+  <li><strong>Other risky actions,</strong> like stopping a 3D printer or sending a drone home.</li>
+</ul>
+<p>You can remove the confirmation for a specific device, but an AI can't. Even if an AI "decides" to open the door, the app still asks you. And you can lock the app with your phone's fingerprint, face or PIN, or with a DoSync PIN.</p>
+
+<h2>The history</h2>
+<p>Every action is logged, with who asked for it and what happened. Each entry keeps a fingerprint (hash) of the one before it: if someone deletes or edits an entry in the middle, the app notices. It can't stop someone who rewrites the whole history on your phone, and it doesn't claim to.</p>
+
+<h2>The hub and remote access</h2>
+<ul>
+  <li><strong>End-to-end encrypted.</strong> Everything between your phone and the hub is encrypted with Noise, the same scheme ESPHome uses. The first time they pair with a one-time code (the QR the hub shows); after that each phone gets its own key, kept in its secure storage.</li>
+  <li><strong>The relay for remote access only sees bytes it can't read.</strong> You don't need to open router ports. The hub signs a challenge when it connects, so no one else can pose as your hub.</li>
+  <li><strong>Hub updates</strong> come only from DoSync's public repository and are digitally signed (Ed25519). A file that is unsigned, signed with another key or from anywhere else is never installed. If a new version fails to start three times in a row, the hub goes back to the previous one on its own.</li>
+  <li><strong>The adapter catalog</strong> the app downloads and <strong>the hub's person detector</strong> are signed too. Even with a valid signature, an adapter can only talk to your home network.</li>
+</ul>
+
+<h2>Cameras</h2>
+<ul>
+  <li><strong>The camera's username and password</strong> are stored encrypted and only sent to that same camera.</li>
+  <li><strong>"Alert only when it sees a person":</strong> a detector on the hub checks the photo first, offline. If you set up an AI, the photo also goes to that AI, with a daily cap.</li>
+  <li><strong>The hub keeps only alert photos,</strong> in a folder only it can read, and deletes old ones.</li>
+  <li><strong>DoSync doesn't record video and isn't a replacement for an alarm.</strong> More in the <a href="../security-camera-as-motion-sensor/">camera guide</a>.</li>
+</ul>
+
+<h2>DoSync's servers (both optional)</h2>
+<ul>
+  <li><strong>The app's AI subscription</strong> forwards your command and a short list of your devices to the AI, and keeps no commands, answers or photos. It stores an identifier for your Google Play subscription and how many credits you have left. To stop abuse it counts requests per connection using a fingerprint of your internet address (not the address itself), and deletes it after a few hours.</li>
+  <li><strong>The hub relay</strong> only passes encrypted bytes.</li>
+</ul>
+
+<h2>What DoSync can't protect</h2>
+<ul>
+  <li><strong>An unlocked phone without the app lock:</strong> whoever holds it controls the home.</li>
+  <li><strong>Many local devices talk without encryption,</strong> because that's how their maker built them. Anyone on your Wi-Fi can talk to them, with or without DoSync. Protect your Wi-Fi with a strong password and, if you can, keep a separate network for guests.</li>
+  <li><strong>Brand clouds</strong> (Smart Life, LG, SmartThings and others): when you connect an account, those devices' security also depends on that brand.</li>
+  <li><strong>The cloud AI you choose</strong> receives what you send it. That provider's privacy policy applies.</li>
+</ul>
+
+<h2>How to report a security issue</h2>
+<p>Email <a href="mailto:rgiuliani@dosync.dev?subject=Security">rgiuliani@dosync.dev</a> with the subject "Security". I'll reply within 7 days. Please don't publish it until it's fixed; I'll let you know when the fix ships and, if you like, credit you in the release notes.</p>
+''',
+    },
+    'es': {
+      'slug': 'es-seguro-dosync-privacidad-seguridad',
+      'title': '¿Es seguro DoSync? Cómo protege tu casa, tus cámaras y tus datos',
+      'short': 'Seguridad y privacidad',
+      'desc': 'Qué se queda en tu teléfono, qué pide siempre confirmación, cómo se cifran el hub y el acceso desde afuera, qué pasa con las fotos de las cámaras y qué no puede proteger DoSync.',
+      'minutes': 4,
+      'body': '''
+<p class="lead">DoSync maneja cosas que importan: la puerta, el portón, las cámaras. Esta página cuenta qué hace la app para protegerlas, qué sale de tu teléfono y qué no, y qué cosas no puede proteger. La app es de código cerrado; el <a href="/">protocolo en el que se basa</a> es abierto.</p>
+
+<h2>Lo que se queda en tu teléfono</h2>
+<ul>
+  <li><strong>Tus aparatos, escenas, rutinas e historial</strong> se guardan solo en tu teléfono.</li>
+  <li><strong>Las contraseñas y claves</strong> de tus aparatos, tus cuentas de marcas y tu IA se guardan cifradas en el almacenamiento seguro de Android. Solo viajan hacia el aparato o el servicio al que pertenecen.</li>
+  <li><strong>No hay cuenta de DoSync.</strong> No hay un servidor nuestro con la lista de tus aparatos, y la app no recopila datos de uso.</li>
+</ul>
+
+<h2>Lo que siempre pide confirmación</h2>
+<p>Algunas acciones esperan que una persona diga que sí, venga la orden de donde venga: un botón, una orden escrita, una rutina o una IA.</p>
+<ul>
+  <li><strong>Abrir una cerradura,</strong> en cualquier aparato.</li>
+  <li><strong>Abrir un portón o un garaje.</strong></li>
+  <li><strong>Prender un horno o cambiarle la temperatura.</strong></li>
+  <li><strong>Otras acciones de riesgo,</strong> como detener una impresora 3D o mandar a volver a un dron.</li>
+</ul>
+<p>Puedes quitarle la confirmación a un aparato en particular, pero la IA no puede: aunque una IA "decida" abrir la puerta, la app igual te pregunta. Y puedes bloquear la app con la huella, el rostro o el PIN del teléfono, o con un PIN propio de DoSync.</p>
+
+<h2>El historial</h2>
+<p>Cada acción queda anotada, con quién la pidió y qué pasó. Cada registro guarda una huella (hash) del anterior: si alguien borra o cambia uno del medio, la app lo detecta. No resiste a alguien que reescriba el historial completo dentro de tu teléfono, y no pretende hacerlo.</p>
+
+<h2>El hub y el acceso desde afuera</h2>
+<ul>
+  <li><strong>Cifrado de punta a punta.</strong> Entre tu teléfono y el hub va todo cifrado con Noise, el mismo esquema que usa ESPHome. La primera vez se vinculan con un código de un solo uso (el QR que muestra el hub); después, cada teléfono recibe su propia clave, que queda en su almacenamiento seguro.</li>
+  <li><strong>El relevo para usarlo desde afuera solo ve bytes que no puede leer.</strong> No hace falta abrir puertos del router. El hub firma un desafío al conectarse, para que nadie más pueda hacerse pasar por él.</li>
+  <li><strong>Las actualizaciones del hub</strong> se bajan solo del repositorio público de DoSync y llevan firma digital (Ed25519). Un archivo sin firma, con otra firma o de otro lugar no se instala nunca. Si una versión nueva no arranca bien tres veces seguidas, el hub vuelve solo a la anterior.</li>
+  <li><strong>El catálogo de adaptadores</strong> que baja la app y <strong>el detector de personas</strong> del hub también van firmados. Aun con una firma válida, un adaptador solo puede hablar con la red de tu casa.</li>
+</ul>
+
+<h2>Las cámaras</h2>
+<ul>
+  <li><strong>El usuario y la contraseña de la cámara</strong> se guardan cifrados y solo se mandan a esa misma cámara.</li>
+  <li><strong>"Avisar solo si ve a una persona":</strong> la foto la revisa primero un detector que corre en el hub, sin internet. Si configuraste una IA, la foto también va a esa IA, con un tope diario.</li>
+  <li><strong>El hub guarda solo las fotos de los avisos,</strong> en una carpeta que solo él puede leer, y borra las viejas.</li>
+  <li><strong>DoSync no graba video y no reemplaza una alarma.</strong> Más en la <a href="../camara-ip-como-sensor-de-movimiento/">guía de cámaras</a>.</li>
+</ul>
+
+<h2>Los servidores de DoSync (los dos son opcionales)</h2>
+<ul>
+  <li><strong>La suscripción de IA de la app</strong> reenvía tu orden y una lista resumida de tus aparatos a la IA, y no guarda órdenes, respuestas ni fotos. Guarda un identificador de tu suscripción de Google Play y los créditos que te quedan. Para frenar abusos, cuenta los pedidos por conexión con una huella de tu dirección de internet (no la dirección), y la borra a las pocas horas.</li>
+  <li><strong>El relevo del hub</strong> solo pasa bytes cifrados.</li>
+</ul>
+
+<h2>Lo que DoSync no puede proteger</h2>
+<ul>
+  <li><strong>Un teléfono desbloqueado y sin el bloqueo de la app:</strong> quien lo tenga en la mano maneja la casa.</li>
+  <li><strong>Muchos aparatos de la red local hablan sin cifrar,</strong> porque así los hizo su fabricante. Cualquiera conectado a tu WiFi puede hablarles, con o sin DoSync. Protege tu WiFi con una buena contraseña y, si puedes, deja una red aparte para invitados.</li>
+  <li><strong>Las nubes de las marcas</strong> (Smart Life, LG, SmartThings y otras): cuando conectas una cuenta, la seguridad de esos aparatos depende también de esa marca.</li>
+  <li><strong>La IA en la nube que elijas</strong> recibe lo que le mandas. La rige la política de privacidad de ese proveedor.</li>
+</ul>
+
+<h2>Cómo reportar un problema de seguridad</h2>
+<p>Escríbeme a <a href="mailto:rgiuliani@dosync.dev?subject=Seguridad">rgiuliani@dosync.dev</a> con el asunto "Seguridad". Contesto en 7 días como máximo. Te pido que no lo publiques hasta que esté arreglado; te cuento cuándo sale el arreglo y, si quieres, te nombro en las notas de la versión.</p>
+''',
+    },
+  },
 ]
