@@ -2,7 +2,7 @@
 
 Each guide has its counterpart in the other language (same key). Each body is the page's HTML;
 build.py wraps it. Rule: only what the app does today, and say what is tested with real devices
-and what only against simulators (COBERTURA.md in dosync-adapters).
+and what is marked beta (COBERTURA.md in dosync-adapters).
 """
 
 COVERAGE = 'https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md'
@@ -171,7 +171,7 @@ GUIDES = [
 <p>True: that's why DoSync has an optional hub. An old Android phone left at home, plugged in, runs the routines and answers from outside through an encrypted relay. No server to install: <a href="../old-phone-smart-home-hub/">turn an old phone into your hub</a>. If you do have a Raspberry Pi, <a href="../dosync-hub-raspberry-pi/">the same hub installs there with one command</a>.</p>
 
 <h2>Honest note</h2>
-<p>DoSync is younger and smaller than Home Assistant. What's tested with real devices and what only against simulators is listed openly: <a href="{COVERAGE}">coverage by brand</a>. There's a demo home in the app if you want to try it without any device.</p>
+<p>DoSync is younger and smaller than Home Assistant. There's a demo home in the app if you want to try it without any device.</p>
 ''',
     },
     'es': {
@@ -219,7 +219,7 @@ GUIDES = [
 <p>Cierto: por eso DoSync tiene un hub opcional. Un Android viejo que queda en casa, enchufado, corre las rutinas y responde desde afuera por un relevo cifrado. Sin instalar un servidor: <a href="../telefono-viejo-hub-domotica/">convierte un teléfono viejo en tu hub</a>. Si tienes una Raspberry Pi, <a href="../hub-dosync-raspberry-pi/">el mismo hub se instala ahí con un comando</a>.</p>
 
 <h2>Nota honesta</h2>
-<p>DoSync es más nuevo y más chico que Home Assistant. Qué está probado con aparatos reales y qué solo contra simuladores está publicado: <a href="{COVERAGE}">cobertura por marca</a>. La app tiene una casa de demostración para probarla sin ningún aparato.</p>
+<p>DoSync es más nuevo y más chico que Home Assistant. La app tiene una casa de demostración para probarla sin ningún aparato.</p>
 ''',
     },
   },
@@ -349,7 +349,7 @@ GUIDES = [
 </ul>
 
 <h2>Honest note</h2>
-<p>WiZ is tested with real bulbs, and Smart Life / Tuya with testers' real devices. Shelly and Hue are tested against simulators of their official interfaces and marked "beta" in the app, so feedback from real owners is very welcome. The full list: <a href="{COVERAGE}">coverage by brand</a>.</p>
+<p>WiZ is tested with real bulbs, and Smart Life / Tuya with testers' real devices. Shelly and Hue are marked "beta" in the app, so feedback from people who have them is very welcome.</p>
 ''',
     },
     'es': {
@@ -391,7 +391,7 @@ GUIDES = [
 </ul>
 
 <h2>Nota honesta</h2>
-<p>WiZ está probado con lámparas reales, y Smart Life / Tuya con aparatos reales de testers. Shelly y Hue están probados contra simuladores de sus interfaces oficiales y figuran como "beta" en la app, así que los comentarios de quien los tenga son muy bienvenidos. La lista completa: <a href="{COVERAGE}">cobertura por marca</a>.</p>
+<p>WiZ está probado con lámparas reales, y Smart Life / Tuya con aparatos reales de testers. Shelly y Hue figuran como "beta" en la app, así que los comentarios de quien los tenga son muy bienvenidos.</p>
 ''',
     },
   },

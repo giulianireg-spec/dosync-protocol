@@ -50,7 +50,7 @@ GUIDES_IR = [
   <li><strong>A Broadlink</strong>, if your phone has no infrared: one small box covers every remote in the room. <a href="../broadlink-learn-any-remote/">Broadlink guide</a>.</li>
   <li><strong>Door, motion or temperature sensors</strong>, when you want routines that react: Zigbee through Zigbee2MQTT, Shelly BLU or SwitchBot. <a href="../door-motion-temperature-sensors/">Sensors guide</a>.</li>
 </ul>
-<p>Before buying, check the <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">coverage list</a>: it says which brands are tested with real devices and which only against simulators.</p>
+<p>Before buying, type the brand in the app, under "Which brand is it?" on the Devices screen: it tells you whether it works and how it connects.</p>
 
 <h2>When a hub makes sense</h2>
 <p>Your phone is the hub as long as it's home. If you want routines to run and alerts to reach you while you're out, leave an <a href="../old-phone-smart-home-hub/">old phone at home as a hub</a>: no server, no monthly fee. And if you already run Home Assistant, DoSync connects to it: <a href="../home-assistant-alternative-on-your-phone/">a Home Assistant alternative on your phone</a>.</p>
@@ -98,7 +98,7 @@ GUIDES_IR = [
   <li><strong>Un Broadlink</strong>, si tu celular no tiene infrarrojo: una cajita cubre todos los controles del cuarto. <a href="../broadlink-aprender-cualquier-control/">Guía de Broadlink</a>.</li>
   <li><strong>Sensores de puerta, movimiento o temperatura</strong>, cuando quieras rutinas que reaccionen: Zigbee con Zigbee2MQTT, Shelly BLU o SwitchBot. <a href="../sensores-puerta-movimiento-temperatura/">Guía de sensores</a>.</li>
 </ul>
-<p>Antes de comprar, mira la <a href="https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md">lista de cobertura</a>: dice qué marcas están probadas con aparatos reales y cuáles solo con simuladores.</p>
+<p>Antes de comprar, escribe la marca en la app, en "¿Qué marca es?" de la pantalla de aparatos: te dice si funciona y cómo se conecta.</p>
 
 <h2>Cuándo conviene un hub</h2>
 <p>Tu celular es el hub mientras está en casa. Si quieres que las rutinas corran y los avisos te lleguen cuando sales, deja un <a href="../telefono-viejo-hub-domotica/">teléfono viejo en casa como hub</a>: sin servidor y sin cuota mensual. Y si ya usas Home Assistant, DoSync se conecta: <a href="../alternativa-home-assistant-en-el-telefono/">alternativa a Home Assistant en el teléfono</a>.</p>
@@ -244,7 +244,7 @@ GUIDES_IR = [
   <li>A "night" routine that turns it off at 1 AM if someone fell asleep watching.</li>
 </ul>
 <p>An exact volume works over Wi-Fi, on TVs that report theirs. By infrared, say <span class="say">raise the TV volume</span></p>
-<p class="note">Tested with real Samsung and Philips TVs, and with infrared TVs. LG, Sony, Android TV and the rest are tested against simulators of their official interfaces and marked "beta" in the app.</p>
+<p class="note">Tested with real Samsung and Philips TVs, and with infrared TVs. LG, Sony, Android TV and the rest are marked "beta" in the app: if you have one, tell us how it went.</p>
 ''',
     },
     'es': {
@@ -278,7 +278,7 @@ GUIDES_IR = [
   <li>Una rutina "noche" que la apaga a la 1, por si alguien se durmió mirando.</li>
 </ul>
 <p>El volumen exacto funciona por WiFi, en las teles que informan el suyo. Por infrarrojo, di <span class="say">sube el volumen de la tele</span></p>
-<p class="note">Probado con teles Samsung y Philips reales, y con teles por infrarrojo. LG, Sony, Android TV y el resto están probadas contra simuladores de sus interfaces oficiales y figuran como "beta" en la app.</p>
+<p class="note">Probado con teles Samsung y Philips reales, y con teles por infrarrojo. LG, Sony, Android TV y el resto figuran como "beta" en la app: si tienes una, cuéntanos cómo te fue.</p>
 ''',
     },
   },
@@ -321,7 +321,7 @@ GUIDES_IR = [
   <li>One Broadlink per room is usually enough.</li>
   <li>Another option with no phone emitter: a Tasmota-IR board over Wi-Fi, also supported.</li>
 </ul>
-<p class="note">Sending and learning with a Broadlink are tested against simulators, not yet with a real box. If you have one, tell us how it went.</p>
+<p class="note">Broadlink is marked "beta" in the app. If you use one, tell us how it went: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 ''',
     },
     'es': {
@@ -359,7 +359,7 @@ GUIDES_IR = [
   <li>Con un Broadlink por cuarto suele alcanzar.</li>
   <li>Otra opción sin emisor en el celular: una placa con Tasmota-IR por WiFi, también compatible.</li>
 </ul>
-<p class="note">El envío y el aprendizaje con Broadlink están probados contra simuladores, todavía no con una cajita real. Si tienes una, cuéntanos cómo te fue.</p>
+<p class="note">Broadlink figura como "beta" en la app. Si usas una, cuéntanos cómo te fue: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 ''',
     },
   },

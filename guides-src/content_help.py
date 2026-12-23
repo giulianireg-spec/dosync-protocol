@@ -327,7 +327,7 @@ GUIDES_HELP = [
   <li>DoSync checks the sensors every half minute or so: it isn't instant. To turn on a light as you walk by, a sensor wired straight to the light responds faster.</li>
   <li>You can also ask: <span class="say">what's the temperature in the bedroom?</span></li>
   <li>To get the alerts while you're out, hand the sensor over to a <a href="../old-phone-smart-home-hub/">hub at home</a>. Shelly BLU sensors need an old phone as the hub: a Raspberry Pi can't hear them.</li>
-  <li>These sensors are tested against simulators of their official formats, not yet with every real model: <a href="{COVERAGE}">coverage by brand</a>.</li>
+  <li>If your sensor doesn't show up or reads wrong, tell us which model it is: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</li>
 </ul>
 ''',
     },
@@ -381,7 +381,7 @@ GUIDES_HELP = [
   <li>DoSync revisa los sensores cada medio minuto, más o menos: no es instantáneo. Para prender una luz al pasar, un sensor conectado directo a la luz responde más rápido.</li>
   <li>También puedes preguntar: <span class="say">¿qué temperatura hay en el cuarto?</span></li>
   <li>Para que los avisos te lleguen cuando no estás, pásale el sensor a un <a href="../telefono-viejo-hub-domotica/">hub en casa</a>. Los Shelly BLU necesitan un teléfono viejo como hub: una Raspberry Pi no los escucha.</li>
-  <li>Estos sensores están probados contra simuladores de sus formatos oficiales, todavía no con cada modelo real: <a href="{COVERAGE}">cobertura por marca</a>.</li>
+  <li>Si tu sensor no aparece o marca mal, dinos qué modelo es: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</li>
 </ul>
 ''',
     },
@@ -440,7 +440,7 @@ GUIDES_HELP = [
 <ul>
   <li>Want to be warned when a door opens? It's in <a href="../smart-home-alerts-while-away/">alerts while you're away</a>.</li>
   <li>Keep a physical key. No app works without power or internet everywhere.</li>
-  <li>Most locks are tested against simulators of their official interfaces: <a href="{COVERAGE}">coverage by brand</a>.</li>
+  <li>If your lock doesn't respond as expected, tell us which model it is: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</li>
 </ul>
 ''',
     },
@@ -494,7 +494,7 @@ GUIDES_HELP = [
 <ul>
   <li>¿Quieres que te avise cuando se abre una puerta? Está en <a href="../avisos-de-seguridad-cuando-no-estas/">avisos cuando no estás</a>.</li>
   <li>Guarda una llave de las de siempre. Sin luz o sin internet, ninguna app te garantiza abrir.</li>
-  <li>La mayoría de las cerraduras están probadas contra simuladores de sus interfaces oficiales: <a href="{COVERAGE}">cobertura por marca</a>.</li>
+  <li>Si tu cerradura no responde como esperas, dinos qué modelo es: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</li>
 </ul>
 ''',
     },
@@ -544,7 +544,7 @@ GUIDES_HELP = [
   <li>Away from home, without Nabu Casa, you need a <a href="../old-phone-smart-home-hub/">DoSync hub</a> with those devices handed over.</li>
   <li>Avoid the same routine in both places: it would run twice.</li>
 </ul>
-<p class="note">This connection is tested against a simulator of Home Assistant's official interface. If something of yours doesn't show up, write to us: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>. <a href="{COVERAGE}">Coverage by brand</a>.</p>
+<p class="note">If something of yours doesn't show up, write to us: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 ''',
     },
     'es': {
@@ -588,7 +588,7 @@ GUIDES_HELP = [
   <li>Fuera de casa, sin Nabu Casa, necesitas un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a> con esos aparatos pasados.</li>
   <li>No armes la misma rutina en los dos lados: correría dos veces.</li>
 </ul>
-<p class="note">Esta conexión está probada contra un simulador de la interfaz oficial de Home Assistant. Si algo tuyo no aparece, escríbenos: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>. <a href="{COVERAGE}">Cobertura por marca</a>.</p>
+<p class="note">Si algo tuyo no aparece, escríbenos: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 ''',
     },
   },
