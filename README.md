@@ -9,6 +9,7 @@
 [![CI](https://github.com/giulianireg-spec/dosync-protocol/actions/workflows/ci.yml/badge.svg)](https://github.com/giulianireg-spec/dosync-protocol/actions/workflows/ci.yml)
 [![Certification](https://img.shields.io/badge/certification-Conformance%2052%2F52-orange.svg)](dosync/certify.py)
 [![MCP](https://img.shields.io/badge/MCP-compatible-purple.svg)](dosync/mcp_server.py)
+[![DoSync MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/giulianireg-spec/dosync-protocol/badges/score.svg)](https://glama.ai/mcp/servers/giulianireg-spec/dosync-protocol)
 
 <!-- mcp-name: io.github.giulianireg-spec/dosync -->
 
@@ -790,6 +791,12 @@ the protocol does not pick your agent. When the agent runs on a different
 computer from the hub, install DoSync there too and add `--hub-url
 http://<hub address>:47200`. CI runs exactly this path (pipx → hub → dashboard →
 agent) on Linux and macOS on every change.
+
+The MCP server is also in the official
+[MCP Registry](https://registry.modelcontextprotocol.io) as
+`io.github.giulianireg-spec/dosync`, so a client that reads the registry can
+install it by that name, and it is listed on
+[Glama](https://glama.ai/mcp/servers/giulianireg-spec/dosync-protocol).
 
 Everything below explains what that command writes, for when you want to do it
 by hand.
