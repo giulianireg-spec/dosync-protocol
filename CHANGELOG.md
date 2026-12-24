@@ -10,6 +10,8 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.10.0] — 2026-12-24
+
 ### Security
 - **The hub refuses requests that don't name this machine** (DNS rebinding). Publishing on `127.0.0.1` stops other
   computers, not a web page open on this one: the page can point a name it controls at `127.0.0.1` and reach the
@@ -42,6 +44,12 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   tokens; `DOSYNC_EMERGENCY_CORROBORATION=off` keeps the old trust meanwhile. Certification check S22.
 
 ### Added
+- **In the MCP Registry.** The MCP server is listed as `io.github.giulianireg-spec/dosync`, so an agent that
+  installs servers from the registry finds it and starts it with `uvx --with "mcp>=1.27.0,<2.0" dosync mcp`.
+  `server.json` describes it; a release publishes it there after PyPI.
+- **A `dosync` command.** `dosync hub`, `dosync mcp`, `dosync manage` and `dosync certify` are the commands you
+  already had (`dosync-hub`, `dosync-mcp`, ...) under one name; `dosync` alone lists them. The registry runs a
+  PyPI server by the package's name, and there was no executable called `dosync`.
 - **Confirm part of a hold.** `POST /v1/intents/{id}/confirm` accepts `{"actions": [{device_id, action}, ...]}`:
   those run and the rest of that hold is denied (`confirmation_denied`, `partial: true`); an action the hold does
   not contain is 422 and nothing changes. The dashboard's hold cards have a tick per action. (Spec §7.3.2.)

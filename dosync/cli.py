@@ -77,5 +77,46 @@ def hub(argv=None) -> None:
                 reload=args.reload, log_level=args.log_level)
 
 
+# `dosync <command>`: one name in front of the commands this package installs.
+# The MCP Registry starts a server published on PyPI as `uvx <package> <args>`,
+# and uvx runs the executable named like the package. Until 0.10.0 there was no
+# `dosync` executable (only dosync-hub, dosync-mcp, ...), so an agent that found
+# DoSync in the registry had nothing to start. It starts `dosync mcp`.
+COMMANDS = {
+    "hub": ("dosync.cli", "hub", "run the hub (same as dosync-hub)"),
+    "mcp": ("dosync.mcp_cli", "main", "run the MCP server your agent starts (same as dosync-mcp)"),
+    "manage": ("dosync.manage", "main", "manage a hub: devices, keys, policies (same as dosync-manage)"),
+    "certify": ("dosync.certify", "main", "run the conformance suite against a hub (same as dosync-certify)"),
+}
+
+
+def _usage() -> str:
+    from dosync import __version__
+    lines = [f"DoSync {__version__}", "", "usage: dosync <command> [options]", "", "commands:"]
+    lines += [f"  {name:<9}{text}" for name, (_, _, text) in COMMANDS.items()]
+    lines += ["", "`dosync <command> --help` shows that command's options."]
+    return "\n".join(lines)
+
+
+def main(argv=None) -> None:
+    """Console script `dosync`: dispatch to the command named first."""
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv[0] in ("-h", "--help", "help"):
+        print(_usage())
+        return
+    if argv[0] in ("-V", "--version"):
+        from dosync import __version__
+        print(__version__)
+        return
+    name, rest = argv[0], argv[1:]
+    if name not in COMMANDS:
+        sys.exit(f"dosync: unknown command {name!r}\n\n{_usage()}")
+    import importlib
+    module, func, _ = COMMANDS[name]
+    # Each command parses sys.argv itself; give it its own, named as typed.
+    sys.argv = [f"dosync {name}", *rest]
+    getattr(importlib.import_module(module), func)()
+
+
 if __name__ == "__main__":  # pragma: no cover
     hub()

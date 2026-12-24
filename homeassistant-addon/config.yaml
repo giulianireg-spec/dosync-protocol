@@ -1,5 +1,5 @@
 name: DoSync
-version: "0.9.0"
+version: "0.10.0"
 slug: dosync
 description: >-
   Governance between AI agents and your devices: the agent asks, DoSync decides

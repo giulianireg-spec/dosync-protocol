@@ -122,6 +122,7 @@ Specification = "https://github.com/giulianireg-spec/dosync-protocol/blob/main/s
 Issues        = "https://github.com/giulianireg-spec/dosync-protocol/issues"
 
 [project.scripts]
+dosync         = "dosync.cli:main"
 dosync-hub     = "dosync.cli:hub"
 dosync-manage  = "dosync.manage:main"
 dosync-certify = "dosync.certify:main"

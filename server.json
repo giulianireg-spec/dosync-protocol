@@ -1,0 +1,56 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.giulianireg-spec/dosync",
+  "title": "DoSync",
+  "description": "Lets AI agents act on physical devices through a DoSync hub, with policies, holds and an audit log",
+  "version": "0.10.0",
+  "websiteUrl": "https://dosync.dev",
+  "repository": {
+    "url": "https://github.com/giulianireg-spec/dosync-protocol",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "dosync",
+      "version": "0.10.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeArguments": [
+        {
+          "type": "named",
+          "name": "--with",
+          "value": "mcp>=1.27.0,<2.0",
+          "description": "The MCP library, an optional extra of the dosync package"
+        }
+      ],
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "DOSYNC_HUB_URL",
+          "description": "Address of the DoSync hub (start one with dosync-hub)",
+          "default": "http://localhost:47200"
+        },
+        {
+          "name": "DOSYNC_TOKEN",
+          "description": "The hub's token; dosync-hub prints it when it starts",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "DOSYNC_CA_CERT",
+          "description": "CA certificate, only for a hub served over TLS",
+          "format": "filepath"
+        }
+      ]
+    }
+  ]
+}

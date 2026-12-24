@@ -10,6 +10,8 @@
 [![Certification](https://img.shields.io/badge/certification-Conformance%2052%2F52-orange.svg)](dosync/certify.py)
 [![MCP](https://img.shields.io/badge/MCP-compatible-purple.svg)](dosync/mcp_server.py)
 
+<!-- mcp-name: io.github.giulianireg-spec/dosync -->
+
 ---
 
 ## The problem
