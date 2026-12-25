@@ -9,4 +9,7 @@ figura en las actas.
   aceptación (6 páginas). Su PDF es el público:
   https://github.com/giulianireg-spec/dosync-app-beta/blob/main/paper/DoSync-IIWOT2027.pdf
 
+Preprint en Zenodo desde el 25 de diciembre de 2026: https://doi.org/10.5281/zenodo.25617779. Es la misma versión revisada,
+con una nota al pie que cuenta que fue aceptado y retirado, y el correo rgiuliani@dosync.dev.
+
 La carpeta `docs/paper/` de más arriba tiene la versión anterior, de junio de 2026.

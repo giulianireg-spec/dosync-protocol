@@ -1116,6 +1116,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development workflow, including the C
 - [spec/RESOLVER-SPEC-v0.3.md](spec/RESOLVER-SPEC-v0.3.md) — resolver interface + external resolver protocol
 - [DESIGN-PRINCIPLES.md](DESIGN-PRINCIPLES.md) — architectural decisions and rationale
 - [COMPATIBILITY.md](docs/COMPATIBILITY.md) — backward compatibility guarantees
+- Paper: "DoSync: Governing AI-Agent Intents over Heterogeneous IoT Devices" — accepted at the IIWOT workshop of IEEE CCNC 2027 and withdrawn before the conference, so it is not in the proceedings. Preprint on Zenodo: [doi.org/10.5281/zenodo.25617779](https://doi.org/10.5281/zenodo.25617779)
 
 ---
 
