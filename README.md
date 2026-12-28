@@ -131,7 +131,7 @@ DoSync earns its place in specific situations — and honestly gets in the way i
 - Keep hand-writing per-device command sequences and wish you could just say *"secure the space."*
 
 **It's probably not for you if you:**
-- Want home automation (schedules, motion → light). [Home Assistant](https://www.home-assistant.io/) and its automations — and its MCP server — already do that better; DoSync would be overhead.
+- Just want to control your home (lights, AC, TV, schedules, motion → light) from your phone, without writing code. That's the [DoSync app](https://dosync.dev/app/), built on this protocol and free on Android.
 - Have a single device or one brand's ecosystem — you don't need a coordination layer.
 - Don't need auditability or a policy layer.
 
@@ -1087,11 +1087,11 @@ needs multiple independent implementations to become a standard. See the
 
 ---
 
-## Works with Home Assistant — a layer on top, not a replacement
+## Works with Home Assistant — a layer on top
 
 Home Assistant already solved the hardest problem: talking to thousands of devices, and since 2025 it ships an MCP server so an AI can control them directly. DoSync doesn't reinvent that — it reads devices from HA through a bridge already in the repo and adds **one thing**: it turns a semantic goal (`ensure_safety`, `away_mode`) into a coordinated, **auditable** set of actions across *any* source (HA, WiZ, GPIO, MQTT, BLE).
 
-The honest version: for everyday automation ("porch light when I get home") you **don't need DoSync** — HA's automations and its MCP cover that completely. DoSync earns its place only when **coordination and traceability matter at once** — e.g. a fall-response that unlocks the door, lights the house, and messages family, with a tamper-evident record of exactly what fired and when. Full reasoning: [Home Assistant Already Talks to Your Devices. So What Would DoSync Add?](https://dev.to/giulianiregspec/home-assistant-already-talks-to-your-devices-so-what-would-dosync-add-1iei)
+For everyday control ("porch light when I get home") from a phone, there's the [DoSync app](https://dosync.dev/app/). The protocol layer earns its place when **coordination and traceability matter at once** — e.g. a fall-response that unlocks the door, lights the house, and messages family, with a tamper-evident record of exactly what fired and when. Full reasoning: [Home Assistant Already Talks to Your Devices. So What Would DoSync Add?](https://dev.to/giulianiregspec/home-assistant-already-talks-to-your-devices-so-what-would-dosync-add-1iei)
 
 ---
 

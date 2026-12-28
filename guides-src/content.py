@@ -130,7 +130,7 @@ GUIDES = [
       'slug': 'home-assistant-alternative-on-your-phone',
       'title': 'A Home Assistant alternative that runs on your phone',
       'short': 'A Home Assistant alternative, no server',
-      'desc': 'Home Assistant is great if you want a server. If you just want to control your lights, AC and plugs in plain words, your phone can be the hub.',
+      'desc': 'Control your lights, AC and plugs in plain words, with your phone as the hub.',
       'minutes': 2,
       'body': f'''
 <p class="lead">Home Assistant is one of the best things that happened to smart homes. It also asks for a server that's always on, updates, and an afternoon of YAML. If what you want is to control your lights, AC and plugs from one app, there's a simpler way: let your phone be the hub.</p>
@@ -159,13 +159,8 @@ GUIDES = [
   <li>You'd rather not run a server at home.</li>
 </ul>
 
-<h2>When Home Assistant is the better choice</h2>
-<ul>
-  <li>You use Zigbee or Z-Wave sticks, or rare devices with community integrations.</li>
-  <li>You want dashboards, energy graphs and complex automations with many conditions.</li>
-  <li>You enjoy tinkering: that's half the fun of Home Assistant.</li>
-</ul>
-<p>They're not enemies either: DoSync can connect to your Home Assistant and control what's in it in plain words. <a href="../connect-home-assistant-to-dosync/">How to connect Home Assistant, step by step</a>.</p>
+<h2>If you already use Home Assistant</h2>
+<p>You don't have to choose: DoSync connects to your Home Assistant and controls what's in it in plain words, next to the rest of your devices. <a href="../connect-home-assistant-to-dosync/">How to connect Home Assistant, step by step</a>.</p>
 
 <h2>"But a phone leaves the house"</h2>
 <p>True: that's why DoSync has an optional hub. An old Android phone left at home, plugged in, runs the routines and answers from outside through an encrypted relay. No server to install: <a href="../old-phone-smart-home-hub/">turn an old phone into your hub</a>. If you do have a Raspberry Pi, <a href="../dosync-hub-raspberry-pi/">the same hub installs there with one command</a>.</p>
@@ -178,7 +173,7 @@ GUIDES = [
       'slug': 'alternativa-home-assistant-en-el-telefono',
       'title': 'Una alternativa a Home Assistant que corre en tu teléfono',
       'short': 'Alternativa a Home Assistant, sin servidor',
-      'desc': 'Home Assistant es ideal si quieres un servidor. Si solo quieres manejar luces, aires y enchufes diciendo lo que quieres, tu teléfono puede ser el hub.',
+      'desc': 'Maneja luces, aires y enchufes diciendo lo que quieres, con tu teléfono como hub.',
       'minutes': 2,
       'body': f'''
 <p class="lead">Home Assistant es de lo mejor que le pasó a la casa inteligente. También pide un servidor siempre prendido, actualizaciones y una tarde de YAML. Si lo que quieres es manejar luces, aires y enchufes desde una sola app, hay un camino más simple: que tu teléfono sea el hub.</p>
@@ -207,13 +202,8 @@ GUIDES = [
   <li>Prefieres no tener un servidor en casa.</li>
 </ul>
 
-<h2>Cuándo te conviene Home Assistant</h2>
-<ul>
-  <li>Usas antenas Zigbee o Z-Wave, o aparatos raros con integraciones de la comunidad.</li>
-  <li>Quieres paneles, gráficos de consumo y automatizaciones complejas con muchas condiciones.</li>
-  <li>Te gusta trastear: es la mitad de la gracia de Home Assistant.</li>
-</ul>
-<p>Tampoco son enemigos: DoSync se puede conectar a tu Home Assistant y manejar lo que tienes ahí diciendo lo que quieres. <a href="../conectar-home-assistant-a-dosync/">Cómo conectar Home Assistant, paso a paso</a>.</p>
+<h2>Si ya usas Home Assistant</h2>
+<p>No tienes que elegir: DoSync se conecta a tu Home Assistant y maneja lo que tienes ahí diciendo lo que quieres, junto al resto de tus aparatos. <a href="../conectar-home-assistant-a-dosync/">Cómo conectar Home Assistant, paso a paso</a>.</p>
 
 <h2>"Pero el teléfono sale de casa"</h2>
 <p>Cierto: por eso DoSync tiene un hub opcional. Un Android viejo que queda en casa, enchufado, corre las rutinas y responde desde afuera por un relevo cifrado. Sin instalar un servidor: <a href="../telefono-viejo-hub-domotica/">convierte un teléfono viejo en tu hub</a>. Si tienes una Raspberry Pi, <a href="../hub-dosync-raspberry-pi/">el mismo hub se instala ahí con un comando</a>.</p>

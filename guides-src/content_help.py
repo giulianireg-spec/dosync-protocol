@@ -329,7 +329,7 @@ GUIDES_HELP = [
 <h3>Already have Home Assistant?</h3>
 <p>All the sensors you have there come along: <a href="../connect-home-assistant-to-dosync/">how to connect it</a>.</p>
 
-<p>Wi-Fi sensors that run on batteries (Tuya, Shelly Door/Window) sleep most of the time and don't answer the phone. They work through Home Assistant.</p>
+<p>Wi-Fi sensors that run on batteries (Tuya, Shelly Door/Window) sleep most of the time and don't answer the phone, so DoSync can't read them directly. If they're in your Home Assistant, they come along with the rest.</p>
 
 <h2>Four routines to start with</h2>
 <p>All of them in <em>+ New routine → When a device changes</em>:</p>
@@ -383,7 +383,7 @@ GUIDES_HELP = [
 <h3>¿Ya tienes Home Assistant?</h3>
 <p>Vienen todos los sensores que tengas ahí: <a href="../conectar-home-assistant-a-dosync/">cómo conectarlo</a>.</p>
 
-<p>Los sensores WiFi a pila (Tuya, Shelly Door/Window) duermen casi todo el tiempo y no le contestan al teléfono. Funcionan a través de Home Assistant.</p>
+<p>Los sensores WiFi a pila (Tuya, Shelly Door/Window) duermen casi todo el tiempo y no le contestan al teléfono, así que DoSync no puede leerlos directo. Si los tienes en tu Home Assistant, vienen con el resto.</p>
 
 <h2>Cuatro rutinas para empezar</h2>
 <p>Todas en <em>+ Nueva rutina → Cuando un aparato cambie</em>:</p>
