@@ -252,7 +252,8 @@ def nav_menu(lang, current):
             f'<a href="/app/"{main_cls}>DoSync App</a>'
             f'<button type="button" class="nav-caret" aria-expanded="false" aria-label="{"Menú de la app" if lang == "es" else "App menu"}">▾</button>'
             f'<div class="nav-drop"><a href="/app/{"?lang=es" if lang == "es" else ""}"{app_cls}>App</a>'
-            f'<a href="/guides/{"?lang=es" if lang == "es" else ""}"{gd_cls}>{t["guides"]}</a></div></div>')
+            f'<a href="/guides/{"?lang=es" if lang == "es" else ""}"{gd_cls}>{t["guides"]}</a>'
+            f'<a href="/app/demo/{"?lang=es" if lang == "es" else ""}">{"Pruébala" if lang == "es" else "Try it"}</a></div></div>')
 
 
 NAV_JS = ('<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){'
