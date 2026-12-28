@@ -253,7 +253,7 @@ def nav_menu(lang, current):
             f'<button type="button" class="nav-caret" aria-expanded="false" aria-label="{"Menú de la app" if lang == "es" else "App menu"}">▾</button>'
             f'<div class="nav-drop"><a href="/app/{"?lang=es" if lang == "es" else ""}"{app_cls}>App</a>'
             f'<a href="/guides/{"?lang=es" if lang == "es" else ""}"{gd_cls}>{t["guides"]}</a>'
-            f'<a href="/app/demo/{"?lang=es" if lang == "es" else ""}">{"Pruébala" if lang == "es" else "Try it"}</a></div></div>')
+            f'<a href="/app/demo/?lang={"es" if lang == "es" else "en"}">{"Pruébala" if lang == "es" else "Try it"}</a></div></div>')
 
 
 NAV_JS = ('<script>document.querySelectorAll(".nav-caret").forEach(function(b){b.addEventListener("click",function(){'
@@ -480,7 +480,7 @@ def index_page():
     document.title = l === 'es' ? %s : %s;
     document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === l)); });
     document.querySelectorAll('.nav-drop a, .footer-links a[href^="/app/"], .footer-links a[href^="/guides/"], .btn[href="/app/"]').forEach(function (a) {
-      var u = new URL(a.href); if (l === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang'); a.href = u.pathname + u.search; });
+      var u = new URL(a.href); if (l === 'es' || u.pathname === '/app/demo/') u.searchParams.set('lang', l); else u.searchParams.delete('lang'); a.href = u.pathname + u.search; });
     if (keep) { var u = new URL(location.href); if (l === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); }
   };
   pick(new URLSearchParams(location.search).get('lang') === 'es' ? 'es' : 'en');

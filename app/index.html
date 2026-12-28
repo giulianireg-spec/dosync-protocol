@@ -162,7 +162,7 @@ footer{padding:40px 0;background:var(--ink)}
   <div class="nav-links">
     <a href="/" class="hide-sm"><span lang="es">Protocolo</span><span lang="en">Protocol</span></a>
     <a href="/concepts" class="hide-sm"><span lang="es">Conceptos</span><span lang="en">Concepts</span></a>
-    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/" class="active">App</a><a href="/guides/"><span lang="es">Guías</span><span lang="en">Guides</span></a><a href="/app/demo/"><span lang="es">Pruébala</span><span lang="en">Try it</span></a></div></div>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/" class="active">App</a><a href="/guides/"><span lang="es">Guías</span><span lang="en">Guides</span></a><a href="/app/demo/?lang=en"><span lang="es">Pruébala</span><span lang="en">Try it</span></a></div></div>
     <a href="https://github.com/giulianireg-spec/dosync-app-beta" class="hide-sm">GitHub ↗</a>
     <span class="lang-switch" role="group" aria-label="Idioma / Language">
       <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
@@ -186,7 +186,7 @@ footer{padding:40px 0;background:var(--ink)}
         <a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dpagina-app">
           <span lang="es">Descárgala en Google Play</span><span lang="en">Get it on Google Play</span> <small>Android 8+</small>
         </a>
-        <a class="btn" href="/app/demo/">
+        <a class="btn" href="/app/demo/?lang=en">
           <span lang="es">Pruébala en el navegador</span><span lang="en">Try it in your browser</span> <small>demo</small>
         </a>
         <a class="btn" href="https://github.com/giulianireg-spec/dosync-app-beta/releases/latest">
@@ -394,7 +394,7 @@ footer{padding:40px 0;background:var(--ink)}
     document.title = l === 'es' ? 'DoSync App — tu casa, en tus palabras' : 'DoSync App — your home, in your own words';
     document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === l)); });
     document.querySelectorAll('a[href^="/guides/"]').forEach(function (a) { a.setAttribute('href', l === 'es' ? '/guides/?lang=es' : '/guides/'); });
-    document.querySelectorAll('a[href^="/app/demo/"]').forEach(function (a) { a.setAttribute('href', l === 'es' ? '/app/demo/?lang=es' : '/app/demo/'); });
+    document.querySelectorAll('a[href^="/app/demo/"]').forEach(function (a) { a.setAttribute('href', '/app/demo/?lang=' + l); });
     if (keep) {
       var u = new URL(location.href);
       if (l === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang');

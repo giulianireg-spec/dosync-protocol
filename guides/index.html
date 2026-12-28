@@ -32,7 +32,7 @@
   <div class="nav-links">
     <a href="/" class="hide-sm"><span lang="es">Protocolo</span><span lang="en">Protocol</span></a>
     <a href="/concepts" class="hide-sm"><span lang="es">Conceptos</span><span lang="en">Concepts</span></a>
-    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a><a href="/app/demo/">Try it</a></div></div>
+    <div class="nav-menu"><a href="/app/" class="active">DoSync App</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="App menu">▾</button><div class="nav-drop"><a href="/app/">App</a><a href="/guides/" class="active">Guides</a><a href="/app/demo/?lang=en">Try it</a></div></div>
     <span class="lang-switch" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="es" aria-pressed="false">ES</button><button type="button" data-set-lang="en" aria-pressed="true">EN</button></span>
   </div>
 </nav>
@@ -75,7 +75,7 @@
     document.title = l === 'es' ? "Gu\u00edas de DoSync: casa inteligente con tu tel\u00e9fono como hub" : "DoSync guides: smart home with your phone as the hub";
     document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === l)); });
     document.querySelectorAll('.nav-drop a, .footer-links a[href^="/app/"], .footer-links a[href^="/guides/"], .btn[href="/app/"]').forEach(function (a) {
-      var u = new URL(a.href); if (l === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang'); a.href = u.pathname + u.search; });
+      var u = new URL(a.href); if (l === 'es' || u.pathname === '/app/demo/') u.searchParams.set('lang', l); else u.searchParams.delete('lang'); a.href = u.pathname + u.search; });
     if (keep) { var u = new URL(location.href); if (l === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); }
   };
   pick(new URLSearchParams(location.search).get('lang') === 'es' ? 'es' : 'en');
