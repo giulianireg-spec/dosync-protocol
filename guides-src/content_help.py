@@ -202,11 +202,11 @@ GUIDES_HELP = [
 
 <h2>For later</h2>
 <p><span class="say">turn off the lights in 20 minutes</span> <span class="say">turn on the AC at 7am</span> <span class="say">turn off the TV in an hour</span> <span class="say">cancel the timer</span></p>
-<p>One wait or one time, without AI. For something that repeats every day, make it a <a href="../smart-home-scenes-and-routines-explained/">routine</a>.</p>
+<p>One wait or one time, without AI. If more than one is waiting, remove the one you want in Routines. For something that repeats every day, make it a <a href="../smart-home-scenes-and-routines-explained/">routine</a>.</p>
 
 <h2>Say something on a speaker</h2>
 <p><span class="say">say "dinner is ready" on the living room speaker</span> <span class="say">say "time to go" on the living room speaker at 8am</span></p>
-<p>It works with speakers and displays that have Chromecast built in (Cast), on the same Wi-Fi as the phone. The phone says it, so it has to be home. If the speaker is muted, DoSync tells you instead of saying "done". What's inside the quotes is said as it is: it's not taken as an order.</p>
+<p>It works with speakers and displays that have Chromecast built in (Cast), on the same Wi-Fi as the phone. The phone says it, so it has to be home. If you have only one speaker, you don't need to name it. If the speaker is muted, DoSync tells you instead of saying "done". What's inside the quotes is said as it is: it's never taken as an order, not even in a home without a speaker.</p>
 
 <h2>Questions</h2>
 <p><span class="say">is any light still on?</span> <span class="say">is the garage door closed?</span> <span class="say">is the front door locked?</span> <span class="say">what is on?</span></p>
@@ -265,11 +265,11 @@ GUIDES_HELP = [
 
 <h2>Para más tarde</h2>
 <p><span class="say">apaga las luces en 20 minutos</span> <span class="say">prende el aire a las 7</span> <span class="say">apaga la tele en una hora</span> <span class="say">cancela el temporizador</span></p>
-<p>Una espera o una hora, sin IA. Para algo que se repite todos los días, una <a href="../escenas-y-rutinas-explicado-facil/">rutina</a>.</p>
+<p>Una espera o una hora, sin IA. Si hay más de uno esperando, quita el que quieras en Rutinas. Para algo que se repite todos los días, una <a href="../escenas-y-rutinas-explicado-facil/">rutina</a>.</p>
 
 <h2>Decir algo en un parlante</h2>
 <p><span class="say">di "la comida está lista" en el parlante del living</span> <span class="say">di "hora de salir" en el parlante del living a las 8</span></p>
-<p>Funciona con los parlantes y pantallas que tienen Chromecast integrado (Cast), en el mismo WiFi que el teléfono. Lo dice el teléfono, así que tiene que estar en casa. Si el parlante está en silencio, DoSync te avisa en vez de decir "listo". Lo que va entre comillas se dice tal cual: no se toma como una orden.</p>
+<p>Funciona con los parlantes y pantallas que tienen Chromecast integrado (Cast), en el mismo WiFi que el teléfono. Lo dice el teléfono, así que tiene que estar en casa. Si tienes un solo parlante, no hace falta nombrarlo. Si el parlante está en silencio, DoSync te avisa en vez de decir "listo". Lo que va entre comillas se dice tal cual: nunca se toma como una orden, ni en una casa sin parlante.</p>
 
 <h2>Preguntas</h2>
 <p><span class="say">¿quedó alguna luz prendida?</span> <span class="say">¿está cerrado el portón?</span> <span class="say">¿está cerrada la cerradura?</span> <span class="say">¿a cuánto está el aire?</span> <span class="say">¿qué está prendido?</span></p>
