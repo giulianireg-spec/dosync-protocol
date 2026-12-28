@@ -75,6 +75,10 @@ ALLOWED: dict[str, str] = {
     "benchmarks/agent_eval/PROTOCOL-v1.es.md":
         "the first agent comparison's pre-registered protocol, fixed in Spanish before its run; "
         "translating it now would replace the record with text written afterwards",
+    "app/demo/_expo/":
+        "the DoSync App's own built code (npm run demo:web in dosync-app): its parser knows room "
+        "words in every language it understands, and its adapters call vendor API paths such as "
+        "PowerView's /home/shades",
 }
 
 
