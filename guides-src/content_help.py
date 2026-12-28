@@ -24,7 +24,7 @@ GUIDES_HELP = [
 <ul>
   <li><a href="#not-found">It doesn't find my devices</a></li>
   <li><a href="#stopped">A device stopped responding</a></li>
-  <li><a href="#routine">My routine didn't run</a></li>
+  <li><a href="#routine">My routine or a scheduled order didn't run</a></li>
   <li><a href="#arrive">Nothing happens when I get home</a></li>
   <li><a href="#infrared">The infrared doesn't respond</a></li>
   <li><a href="#understood">It didn't understand what I wrote</a></li>
@@ -49,10 +49,21 @@ GUIDES_HELP = [
   <li>If the list says <em>Rejects its login</em>, the device turned down its password, token or key. That happens when you changed it or the device was reset. Tap it in <em>Devices</em> and use <em>Pair again</em> or <em>Change login details</em>: DoSync tests them before saving and tells you whether the device accepted them. You don't need to remove it or reinstall anything. Brand accounts work the same way, with <em>Change details</em>, without disconnecting them.</li>
 </ul>
 
-<h2 id="routine">My routine didn't run</h2>
+<h2 id="routine">My routine or a scheduled order didn't run</h2>
+<p>If it ran only when you opened DoSync, Android didn't let it wake up on time. It happens most when you close all apps from the recent apps screen. Check the first two points.</p>
 <ul>
   <li><strong>Battery:</strong> Android may have put DoSync to sleep. In the Routines tab, tap <em>Open battery settings</em> and set it to <em>Unrestricted</em>.</li>
-  <li><strong>Exact alarms:</strong> without that permission, a routine may run a few minutes late. Tap <em>Allow exact alarms</em> in the same tab.</li>
+  <li><strong>What each phone brand asks for:</strong> some phones have one more setting besides the battery one. Without it, DoSync doesn't start again after you close all apps.
+    <ul>
+      <li>Xiaomi, Redmi and POCO: Settings → Apps → DoSync → <em>Autostart</em> on.</li>
+      <li>Samsung: Settings → Battery → Background usage limits → Never sleeping apps → add DoSync.</li>
+      <li>Huawei and Honor: Settings → Battery → App launch → DoSync → Manage manually, with everything on.</li>
+      <li>OPPO, realme and OnePlus: Settings → Battery → DoSync → Allow background activity.</li>
+      <li>vivo: Settings → Battery → Background power consumption → DoSync → Allow.</li>
+      <li>Motorola: Settings → Battery → App battery usage → DoSync → Unrestricted.</li>
+    </ul>
+  </li>
+  <li><strong>Exact alarms:</strong> without that permission, a routine may run a few minutes late. Tap <em>Allow exact alarms</em> in the same tab. If the button isn't there, you already have it.</li>
   <li><strong>"Only if…":</strong> if the condition wasn't met, the routine doesn't run. Look at it in the <em>History</em> tab.</li>
   <li><strong>The home's time:</strong> each home has its own clock. Check it in <em>Settings → Homes</em>.</li>
   <li><strong>The phone was off:</strong> a routine up to half an hour late still runs. An older one is skipped, so the lights don't turn on at the wrong time.</li>
@@ -98,7 +109,7 @@ GUIDES_HELP = [
 <ul>
   <li><a href="#no-aparece">No encuentra mis aparatos</a></li>
   <li><a href="#dejo">Un aparato dejó de responder</a></li>
-  <li><a href="#rutina">Mi rutina no corrió</a></li>
+  <li><a href="#rutina">Mi rutina o algo que programé no se hizo</a></li>
   <li><a href="#llegar">Al llegar a casa no pasa nada</a></li>
   <li><a href="#infrarrojo">El infrarrojo no responde</a></li>
   <li><a href="#entendio">No entendió lo que escribí</a></li>
@@ -123,10 +134,21 @@ GUIDES_HELP = [
   <li>Si en la lista dice <em>No acepta sus datos</em>, el aparato rechazó su contraseña, su token o su clave. Pasa si la cambiaste o si el aparato se reseteó. Tócalo en <em>Aparatos</em> y usa <em>Volver a emparejar</em> o <em>Cambiar los datos de acceso</em>: DoSync los prueba antes de guardarlos y te dice si el aparato los aceptó. No hace falta quitarlo ni reinstalar nada. Las cuentas de marcas se cambian igual, con <em>Cambiar datos</em>, sin desconectarlas.</li>
 </ul>
 
-<h2 id="rutina">Mi rutina no corrió</h2>
+<h2 id="rutina">Mi rutina o algo que programé no se hizo</h2>
+<p>Si se hizo al abrir DoSync y no a su hora, Android no la dejó despertar a tiempo. Pasa sobre todo cuando cierras todas las apps desde la pantalla de recientes. Revisa los dos primeros puntos.</p>
 <ul>
   <li><strong>La batería:</strong> Android puede haber dormido a DoSync. En la pestaña Rutinas, toca <em>Abrir ajustes de batería</em> y déjalo <em>Sin restricciones</em>.</li>
-  <li><strong>Las alarmas exactas:</strong> sin ese permiso, una rutina puede correr unos minutos tarde. Toca <em>Permitir alarmas exactas</em> en la misma pestaña.</li>
+  <li><strong>Lo que pide cada marca de teléfono:</strong> algunos teléfonos tienen un ajuste más, aparte del de batería. Sin él, DoSync no vuelve a arrancar después de que cierras todas las apps.
+    <ul>
+      <li>Xiaomi, Redmi y POCO: Ajustes → Apps → DoSync → <em>Autoinicio</em> activado.</li>
+      <li>Samsung: Ajustes → Batería → Límites de uso en segundo plano → Apps que nunca se suspenden → agrega DoSync.</li>
+      <li>Huawei y Honor: Ajustes → Batería → Inicio de aplicaciones → DoSync → Gestionar manualmente, con todo activado.</li>
+      <li>OPPO, realme y OnePlus: Ajustes → Batería → DoSync → Permitir actividad en segundo plano.</li>
+      <li>vivo: Ajustes → Batería → Consumo en segundo plano → DoSync → Permitir.</li>
+      <li>Motorola: Ajustes → Batería → Uso de batería de apps → DoSync → Sin restricciones.</li>
+    </ul>
+  </li>
+  <li><strong>Las alarmas exactas:</strong> sin ese permiso, una rutina puede correr unos minutos tarde. Toca <em>Permitir alarmas exactas</em> en la misma pestaña. Si el botón no aparece, ya lo tienes.</li>
   <li><strong>"Solo si…":</strong> si la condición no se cumplía, la rutina no corre. Míralo en la pestaña <em>Historial</em>.</li>
   <li><strong>La hora de la casa:</strong> cada hogar tiene su propia hora. Revísala en <em>Ajustes → Hogares</em>.</li>
   <li><strong>El teléfono estaba apagado:</strong> una rutina atrasada hasta media hora corre igual. Una más vieja se saltea, para que no se prendan las luces a cualquier hora.</li>

@@ -47,7 +47,7 @@
 <ul>
   <li><a href="#not-found">It doesn't find my devices</a></li>
   <li><a href="#stopped">A device stopped responding</a></li>
-  <li><a href="#routine">My routine didn't run</a></li>
+  <li><a href="#routine">My routine or a scheduled order didn't run</a></li>
   <li><a href="#arrive">Nothing happens when I get home</a></li>
   <li><a href="#infrared">The infrared doesn't respond</a></li>
   <li><a href="#understood">It didn't understand what I wrote</a></li>
@@ -72,10 +72,21 @@
   <li>If the list says <em>Rejects its login</em>, the device turned down its password, token or key. That happens when you changed it or the device was reset. Tap it in <em>Devices</em> and use <em>Pair again</em> or <em>Change login details</em>: DoSync tests them before saving and tells you whether the device accepted them. You don't need to remove it or reinstall anything. Brand accounts work the same way, with <em>Change details</em>, without disconnecting them.</li>
 </ul>
 
-<h2 id="routine">My routine didn't run</h2>
+<h2 id="routine">My routine or a scheduled order didn't run</h2>
+<p>If it ran only when you opened DoSync, Android didn't let it wake up on time. It happens most when you close all apps from the recent apps screen. Check the first two points.</p>
 <ul>
   <li><strong>Battery:</strong> Android may have put DoSync to sleep. In the Routines tab, tap <em>Open battery settings</em> and set it to <em>Unrestricted</em>.</li>
-  <li><strong>Exact alarms:</strong> without that permission, a routine may run a few minutes late. Tap <em>Allow exact alarms</em> in the same tab.</li>
+  <li><strong>What each phone brand asks for:</strong> some phones have one more setting besides the battery one. Without it, DoSync doesn't start again after you close all apps.
+    <ul>
+      <li>Xiaomi, Redmi and POCO: Settings → Apps → DoSync → <em>Autostart</em> on.</li>
+      <li>Samsung: Settings → Battery → Background usage limits → Never sleeping apps → add DoSync.</li>
+      <li>Huawei and Honor: Settings → Battery → App launch → DoSync → Manage manually, with everything on.</li>
+      <li>OPPO, realme and OnePlus: Settings → Battery → DoSync → Allow background activity.</li>
+      <li>vivo: Settings → Battery → Background power consumption → DoSync → Allow.</li>
+      <li>Motorola: Settings → Battery → App battery usage → DoSync → Unrestricted.</li>
+    </ul>
+  </li>
+  <li><strong>Exact alarms:</strong> without that permission, a routine may run a few minutes late. Tap <em>Allow exact alarms</em> in the same tab. If the button isn't there, you already have it.</li>
   <li><strong>"Only if…":</strong> if the condition wasn't met, the routine doesn't run. Look at it in the <em>History</em> tab.</li>
   <li><strong>The home's time:</strong> each home has its own clock. Check it in <em>Settings → Homes</em>.</li>
   <li><strong>The phone was off:</strong> a routine up to half an hour late still runs. An older one is skipped, so the lights don't turn on at the wrong time.</li>

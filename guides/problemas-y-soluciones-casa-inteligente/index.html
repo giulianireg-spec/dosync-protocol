@@ -47,7 +47,7 @@
 <ul>
   <li><a href="#no-aparece">No encuentra mis aparatos</a></li>
   <li><a href="#dejo">Un aparato dejó de responder</a></li>
-  <li><a href="#rutina">Mi rutina no corrió</a></li>
+  <li><a href="#rutina">Mi rutina o algo que programé no se hizo</a></li>
   <li><a href="#llegar">Al llegar a casa no pasa nada</a></li>
   <li><a href="#infrarrojo">El infrarrojo no responde</a></li>
   <li><a href="#entendio">No entendió lo que escribí</a></li>
@@ -72,10 +72,21 @@
   <li>Si en la lista dice <em>No acepta sus datos</em>, el aparato rechazó su contraseña, su token o su clave. Pasa si la cambiaste o si el aparato se reseteó. Tócalo en <em>Aparatos</em> y usa <em>Volver a emparejar</em> o <em>Cambiar los datos de acceso</em>: DoSync los prueba antes de guardarlos y te dice si el aparato los aceptó. No hace falta quitarlo ni reinstalar nada. Las cuentas de marcas se cambian igual, con <em>Cambiar datos</em>, sin desconectarlas.</li>
 </ul>
 
-<h2 id="rutina">Mi rutina no corrió</h2>
+<h2 id="rutina">Mi rutina o algo que programé no se hizo</h2>
+<p>Si se hizo al abrir DoSync y no a su hora, Android no la dejó despertar a tiempo. Pasa sobre todo cuando cierras todas las apps desde la pantalla de recientes. Revisa los dos primeros puntos.</p>
 <ul>
   <li><strong>La batería:</strong> Android puede haber dormido a DoSync. En la pestaña Rutinas, toca <em>Abrir ajustes de batería</em> y déjalo <em>Sin restricciones</em>.</li>
-  <li><strong>Las alarmas exactas:</strong> sin ese permiso, una rutina puede correr unos minutos tarde. Toca <em>Permitir alarmas exactas</em> en la misma pestaña.</li>
+  <li><strong>Lo que pide cada marca de teléfono:</strong> algunos teléfonos tienen un ajuste más, aparte del de batería. Sin él, DoSync no vuelve a arrancar después de que cierras todas las apps.
+    <ul>
+      <li>Xiaomi, Redmi y POCO: Ajustes → Apps → DoSync → <em>Autoinicio</em> activado.</li>
+      <li>Samsung: Ajustes → Batería → Límites de uso en segundo plano → Apps que nunca se suspenden → agrega DoSync.</li>
+      <li>Huawei y Honor: Ajustes → Batería → Inicio de aplicaciones → DoSync → Gestionar manualmente, con todo activado.</li>
+      <li>OPPO, realme y OnePlus: Ajustes → Batería → DoSync → Permitir actividad en segundo plano.</li>
+      <li>vivo: Ajustes → Batería → Consumo en segundo plano → DoSync → Permitir.</li>
+      <li>Motorola: Ajustes → Batería → Uso de batería de apps → DoSync → Sin restricciones.</li>
+    </ul>
+  </li>
+  <li><strong>Las alarmas exactas:</strong> sin ese permiso, una rutina puede correr unos minutos tarde. Toca <em>Permitir alarmas exactas</em> en la misma pestaña. Si el botón no aparece, ya lo tienes.</li>
   <li><strong>"Solo si…":</strong> si la condición no se cumplía, la rutina no corre. Míralo en la pestaña <em>Historial</em>.</li>
   <li><strong>La hora de la casa:</strong> cada hogar tiene su propia hora. Revísala en <em>Ajustes → Hogares</em>.</li>
   <li><strong>El teléfono estaba apagado:</strong> una rutina atrasada hasta media hora corre igual. Una más vieja se saltea, para que no se prendan las luces a cualquier hora.</li>
