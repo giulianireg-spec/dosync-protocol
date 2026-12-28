@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Broadlink: maneja todos los controles del cuarto por WiFi, sin su app", "description": "¿Tu celular no tiene infrarrojo? Un Broadlink RM cubre la tele, el aire y el ventilador desde cualquier parte de la casa, aprende botones del control original y funciona con DoSync sin su app.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-23", "mainEntityOfPage": "https://dosync.dev/guides/broadlink-aprender-cualquier-control/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Broadlink: maneja todos los controles del cuarto por WiFi, sin su app", "description": "¿Tu celular no tiene infrarrojo? Un Broadlink RM cubre la tele, el aire y el ventilador desde cualquier parte de la casa, aprende botones del control original y funciona con DoSync sin su app.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-27", "mainEntityOfPage": "https://dosync.dev/guides/broadlink-aprender-cualquier-control/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -42,7 +42,7 @@
 <article>
 <p class="eyebrow">Guía · 2 min de lectura</p>
 <h1>Broadlink: maneja todos los controles del cuarto por WiFi, sin su app</h1>
-<p class="lead">Un Broadlink RM (RM4 mini, RM4 pro y similares) es una cajita que manda infrarrojo por WiFi. Es la respuesta cuando tu celular no tiene emisor, cuando quieres manejar un aparato desde otro cuarto, o cuando quieres enseñarle botones de un control que no está en ninguna biblioteca.</p>
+<p class="lead">Un Broadlink RM (RM4 mini, RM4 pro y similares) es una cajita que manda infrarrojo por WiFi (y los Pro, también radio para portones y persianas). Es la respuesta cuando tu celular no tiene emisor, cuando quieres manejar un aparato desde otro cuarto, o cuando quieres enseñarle botones de un control que no está en ninguna biblioteca.</p>
 
 <h2>Por qué un Broadlink</h2>
 <ul>
@@ -62,7 +62,19 @@
 
 <h2>Aprender un control</h2>
 <p>Crea el control y abre su tarjeta en <em>Mis aparatos</em>. Cada botón tiene <strong>Aprender</strong>: lo tocas, apuntas el control original al Broadlink y aprietas ese botón. Se pueden enseñar: prender, apagar, volumen, silencio y canales en las teles; prender, apagar, volumen y silencio en el audio; prender, apagar y cada temperatura en los aires; prender y apagar en todo lo demás. Si ya tienes los códigos (en formato Pronto o Broadlink), usa <strong>Pegar</strong>.</p>
-<p class="note">Si dice "No es un código infrarrojo (¿radiofrecuencia?)", ese control usa radio, no luz: pasa con algunas persianas, portones y ventiladores. DoSync solo usa códigos infrarrojos.</p>
+<h2>Controles de radio: portones y persianas</h2>
+<p>Muchos portones, garajes, persianas y toldos usan un control de radio (433 o 315 MHz), no infrarrojo. Un Broadlink con radio (RM Pro, RM4 Pro) también los aprende:</p>
+<ol class="steps">
+  <li>En <em>Agregar control infrarrojo</em>, elige <em>Portón</em> o <em>Persiana</em> y, en <em>La señal sale por</em>, el Broadlink.</li>
+  <li>En su tarjeta, toca <strong>Aprender</strong> al lado de <em>Abrir</em> y <strong>mantén apretado</strong> el botón del control cerca del Broadlink hasta que diga que lo encontró. Después suéltalo y apriétalo una vez más. Lo mismo con <em>Cerrar</em>.</li>
+  <li>Toca <strong>Probar</strong>.</li>
+</ol>
+<ul>
+  <li>El mismo botón <strong>Aprender</strong> sirve para infrarrojo y para radio: no hace falta elegir.</li>
+  <li>Si tu control tiene un solo botón que abre y cierra, la app se da cuenta: "abrir" y "cerrar" alternan, y un portón muestra un solo botón, <em>Accionar</em>.</li>
+  <li>Abrir un portón siempre pide confirmación, como cualquier portón.</li>
+  <li>Algunos controles cambian el código en cada apretada (código variable o rolling code), algo común en portones modernos y autos. Esos no se pueden copiar: la app te avisa cuando parece uno así.</li>
+</ul>
 
 <h2>Bueno saber</h2>
 <ul>

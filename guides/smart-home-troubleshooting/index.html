@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home not working? Common problems and how to fix them", "description": "Your lights don't show up, a routine didn't run, the infrared doesn't respond, the app didn't understand you. What to check first for each one in DoSync.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-23", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-troubleshooting/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Problems and fixes", "description": "Your lights don't show up, a routine didn't run, the infrared doesn't respond, the app didn't understand you. What to check first for each one in DoSync.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/help-en.jpg", "contentUrl": "https://dosync.dev/guides/video/help-en.mp4", "uploadDate": "2026-12-23"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home not working? Common problems and how to fix them", "description": "Your lights don't show up, a routine didn't run, the infrared doesn't respond, the app didn't understand you. What to check first for each one in DoSync.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-27", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-troubleshooting/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Problems and fixes", "description": "Your lights don't show up, a routine didn't run, the infrared doesn't respond, the app didn't understand you. What to check first for each one in DoSync.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/help-en.jpg", "contentUrl": "https://dosync.dev/guides/video/help-en.mp4", "uploadDate": "2026-12-27"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -67,6 +67,7 @@
 <ul>
   <li>Check that it responds in its own app. If it doesn't there either, it's the device or the Wi-Fi.</li>
   <li>The router may have given it another address. Tap <em>Search everything on my WiFi</em>: DoSync finds it at the new one. If it isn't sure, it asks <em>Is it the same device?</em>, and if you say yes it keeps its name, room, scenes and routines.</li>
+  <li>A Smart Life / Tuya device or a Broadlink that changed address or restarted is found again by itself: you don't need to do anything.</li>
   <li>If you're away from home, devices on your network only answer through a <a href="../old-phone-smart-home-hub/">hub</a>.</li>
   <li>If the list says <em>Rejects its login</em>, the device turned down its password, token or key. That happens when you changed it or the device was reset. Tap it in <em>Devices</em> and use <em>Pair again</em> or <em>Change login details</em>: DoSync tests them before saving and tells you whether the device accepted them. You don't need to remove it or reinstall anything. Brand accounts work the same way, with <em>Change details</em>, without disconnecting them.</li>
 </ul>
@@ -95,13 +96,14 @@
 </ul>
 
 <h2 id="understood">It didn't understand what I wrote</h2>
-<p>Name the device or the room the way they appear in the app: <span class="say">turn off the bedroom light</span> Free-form phrases ("I'm cold") and requests for later ("in 10 minutes") need an AI, which you turn on in <em>Settings → Artificial intelligence</em>. See <a href="../what-to-say-without-ai/">what you can say without AI</a>.</p>
+<p>Name the device or the room the way they appear in the app: <span class="say">turn off the bedroom light</span> Free-form phrases ("I'm cold") and what repeats ("every day at 7") need an AI, which you turn on in <em>Settings → Artificial intelligence</em>. See <a href="../what-to-say-without-ai/">what you can say without AI</a>.</p>
 
 <h2 id="hub">It can't find the hub, or the hub stops answering</h2>
 <ul>
   <li><strong>When linking:</strong> both have to be on the same Wi-Fi. The code works once, for 10 minutes; if it expired, ask the hub for a new one.</li>
   <li><strong>It works for a while and then stops:</strong> Android is putting the old phone to sleep. Set DoSync to <em>Unrestricted</em> there and check that the "DoSync hub on" notification is still showing.</li>
   <li><strong>It restarted:</strong> if the old phone has a PIN, unlock it once. Until then Android doesn't let any app start.</li>
+  <li><strong>A hub on a Raspberry Pi or a computer that doesn't start:</strong> run the installer again. If you installed it on or after 15 December 2026 and before version 0.4.0, you need to: <a href="../dosync-hub-raspberry-pi/">hub on a Raspberry Pi</a>.</li>
 </ul>
 <p>Every brand's battery setting is in the <a href="https://github.com/giulianireg-spec/dosync-app-beta/blob/main/hub/README.md">hub guide on GitHub</a>.</p>
 

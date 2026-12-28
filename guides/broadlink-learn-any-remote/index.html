@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Broadlink: control every remote in the room over Wi-Fi, without its app", "description": "No infrared on your phone? A Broadlink RM covers the TV, the AC and the fan from anywhere in the house, learns buttons from the original remote, and works with DoSync without its app.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-23", "mainEntityOfPage": "https://dosync.dev/guides/broadlink-learn-any-remote/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Broadlink: control every remote in the room over Wi-Fi, without its app", "description": "No infrared on your phone? A Broadlink RM covers the TV, the AC and the fan from anywhere in the house, learns buttons from the original remote, and works with DoSync without its app.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-27", "mainEntityOfPage": "https://dosync.dev/guides/broadlink-learn-any-remote/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -42,7 +42,7 @@
 <article>
 <p class="eyebrow">Guide · 2 min read</p>
 <h1>Broadlink: control every remote in the room over Wi-Fi, without its app</h1>
-<p class="lead">A Broadlink RM (RM4 mini, RM4 pro and similar) is a small box that sends infrared over Wi-Fi. It's the answer when your phone has no emitter, when you want to control a device from another room, or when you want to teach it buttons from a remote that isn't in any library.</p>
+<p class="lead">A Broadlink RM (RM4 mini, RM4 pro and similar) is a small box that sends infrared over Wi-Fi (and, the Pro models, radio for gates and blinds). It's the answer when your phone has no emitter, when you want to control a device from another room, or when you want to teach it buttons from a remote that isn't in any library.</p>
 
 <h2>Why a Broadlink</h2>
 <ul>
@@ -62,7 +62,19 @@
 
 <h2>Learning a remote</h2>
 <p>Create the remote and open its card under <em>My devices</em>. Each button has <strong>Learn</strong>: tap it, point the original remote at the Broadlink and press that button. You can teach: on, off, volume, mute and channels for TVs; on, off, volume and mute for audio; on, off and each temperature for ACs; on and off for anything else. If you already have codes (Pronto or Broadlink format), use <strong>Paste</strong> instead.</p>
-<p class="note">If it says "Not an infrared code (radio frequency?)", that remote uses radio, not light: some blinds, gates and fans do. DoSync only uses infrared codes.</p>
+<h2>Radio remotes: gates and blinds</h2>
+<p>Many gates, garage doors, blinds and awnings use a radio remote (433 or 315 MHz), not infrared. A Broadlink with radio (RM Pro, RM4 Pro) learns those too:</p>
+<ol class="steps">
+  <li>In <em>Add infrared remote</em>, choose <em>Gate</em> or <em>Blind</em> and, under <em>The signal goes out through</em>, the Broadlink.</li>
+  <li>On its card, tap <strong>Learn</strong> next to <em>Open</em>, and <strong>hold</strong> the remote's button close to the Broadlink until it says it found it. Then let go and press it once more. Do the same with <em>Close</em>.</li>
+  <li>Tap <strong>Test</strong>.</li>
+</ol>
+<ul>
+  <li>The same <strong>Learn</strong> button works for infrared and radio: you don't have to choose.</li>
+  <li>If your remote has a single button that opens and closes, the app notices: "open" and "close" toggle, and a gate shows one button, <em>Operate</em>.</li>
+  <li>Opening a gate always asks to confirm, as with any gate.</li>
+  <li>Some remotes change their code on every press (rolling code), common in modern gates and cars. Those can't be copied: the app tells you when it looks like one.</li>
+</ul>
 
 <h2>Good to know</h2>
 <ul>

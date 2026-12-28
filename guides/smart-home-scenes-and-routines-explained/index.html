@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home scenes and routines, explained simply", "description": "A scene is several things at once (\"night\"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-23", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-scenes-and-routines-explained/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Scenes and routines, explained", "description": "A scene is several things at once (\"night\"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/routines-en.jpg", "contentUrl": "https://dosync.dev/guides/video/routines-en.mp4", "uploadDate": "2026-12-23"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home scenes and routines, explained simply", "description": "A scene is several things at once (\"night\"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-27", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-scenes-and-routines-explained/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Scenes and routines, explained", "description": "A scene is several things at once (\"night\"); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/routines-en.jpg", "contentUrl": "https://dosync.dev/guides/video/routines-en.mp4", "uploadDate": "2026-12-27"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -62,6 +62,10 @@
   <li><strong>When a device changes:</strong> a door opens, a light turns on, a sensor detects movement or water, the temperature goes above or below a number, the power of a plug that reports it drops, a camera stops responding.</li>
 </ul>
 <p>A routine that reacts to a device can watch several at once: <strong>+ Or when another device…</strong> ("when the back door <em>or</em> the garage door opens"). And under <em>For how long</em>, the change has to last a few minutes ("motion for 3 minutes in a row", "the freezer above −15° for 10 minutes").</p>
+<p>With <strong>Only if it wasn't DoSync</strong>, the routine reacts when the change came from outside the app (the wall switch, the remote, the brand's app) and not when DoSync made it: "if someone turns on the patio light by hand, alert me". DoSync can't tell who it was, only that it wasn't one of its orders.</p>
+
+<h2>Ask for it in your own words</h2>
+<p>With an AI set up, you can also write a routine the way you'd say it: "every day at 7 raise the bedroom blind". The AI builds it and leaves it <strong>paused</strong>, so you look at it first: turn it on in Routines. It also asks <em>Shall I try it now?</em>: reply "yes" and it runs once right away, so you can check it without waiting for the time.</p>
 <h2>"Only if…": combine conditions</h2>
 <p>Any routine can add <strong>"only if…"</strong>, and add up several; all of them have to hold:</p>
 <ul>
@@ -75,6 +79,7 @@
 
 <h2>Alerts instead of (or as well as) a scene</h2>
 <p>Turn on <strong>Alert me with a sound</strong> and the routine sends you a notification with a message of your own, for example "The fridge is warming up". The <em>alarm</em> and <em>siren</em> sounds play even with the phone on silent. For routines that react to a device, the alert can repeat every 5, 15, 30 or 60 minutes while the problem lasts.</p>
+<p>An alert can also be said out loud on a Cast speaker. Ask the AI for the routine ("when the front door opens, say «the door opened» on the living room speaker"), or, for a single time and without AI: "say «time to go» on the living room speaker at 8am". The phone says it, so it has to be on the home Wi-Fi: those routines stay on the phone, even with a hub.</p>
 
 <h2>So routines don't fall asleep</h2>
 <p>Android pauses apps to save battery, and a routine could run late. Once you have an active routine, the Routines tab shows <em>Keep routines from sleeping</em>: tap <strong>Open battery settings</strong> and set DoSync to <em>Unrestricted</em>, and allow exact alarms. It uses little battery: with timed routines, DoSync only wakes up when one is due. If a routine watches a device, it checks it every half minute and uses a bit more.</p>

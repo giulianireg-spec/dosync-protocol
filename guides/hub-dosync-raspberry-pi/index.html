@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hub DoSync en una Raspberry Pi: instálalo con un comando", "description": "Una computadora chica que queda en casa, corre tus rutinas y te responde desde donde estés. Qué necesitas, el comando y cómo vincular tus teléfonos.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-23", "mainEntityOfPage": "https://dosync.dev/guides/hub-dosync-raspberry-pi/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hub DoSync en una Raspberry Pi: instálalo con un comando", "description": "Una computadora chica que queda en casa, corre tus rutinas y te responde desde donde estés. Qué necesitas, el comando y cómo vincular tus teléfonos.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-27", "mainEntityOfPage": "https://dosync.dev/guides/hub-dosync-raspberry-pi/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -48,7 +48,7 @@
 <div class="compare">
   <div class="card"><h3>Raspberry Pi o computadora</h3><ul>
     <li>Siempre prendida, con cable de red si quieres</li>
-    <li>Maneja directo los aparatos <strong>Matter</strong> por WiFi</li>
+    <li>Maneja directo los aparatos <strong>Matter</strong> por WiFi, y <strong>Zigbee</strong> con un adaptador USB</li>
     <li>Se instala con un comando en la terminal</li>
     <li>Para el infrarrojo, necesita un Broadlink</li>
   </ul></div>
@@ -77,15 +77,26 @@
 
 <h2>Quién hace qué</h2>
 <p>El primer teléfono que vinculas es el <strong>dueño</strong>: elige qué aparatos maneja el hub y le pasa las rutinas. Los que siguen son <strong>miembros</strong>: usan los aparatos, y necesitan tu permiso para abrir una cerradura o un portón. Puedes cambiarlo en <em>Ajustes → Hub DoSync</em>.</p>
+<p>Para vincular otro teléfono no hace falta la terminal: en un teléfono dueño, <em>Ajustes → Hub DoSync → <strong>Vincular otro teléfono</strong></em>, elige dueño o miembro, y el otro teléfono escanea el QR. El código sirve una sola vez.</p>
 
 <h2>Aparatos Matter</h2>
 <p>En <em>Ajustes → Hub DoSync</em>, toca <strong>Agregar un aparato Matter</strong> y escribe su código de 11 dígitos. Funciona con Matter por WiFi; Matter por Thread, todavía no.</p>
+
+<h2>Aparatos Zigbee</h2>
+<p>Con un adaptador Zigbee USB (dongle) enchufado al hub, el hub arma su propia red Zigbee, sin Home Assistant ni otra app. Reconoce miles de modelos, también los Zigbee de Tuya.</p>
+<ol class="steps">
+  <li>En <em>Ajustes → Hub DoSync</em>, toca <strong>Usar el dongle Zigbee</strong>. Si el dongle ya tenía una red (de Home Assistant, por ejemplo), esa se borra y sus aparatos hay que volver a sumarlos.</li>
+  <li>Toca <strong>Sumar aparatos Zigbee</strong> y pon el aparato en modo de emparejamiento (casi siempre, manteniendo apretado su botón unos segundos). La red queda abierta 2 minutos.</li>
+</ol>
+<p>Los sensores Zigbee avisan al instante y disparan las rutinas sin esperar. Si lo pruebas, cuéntanos cómo te fue: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 
 <h2>Bueno saber</h2>
 <ul>
   <li>Se actualiza solo, siempre con versiones firmadas por DoSync. Si una nueva no arranca, vuelve a la anterior.</li>
   <li>Para ver si está funcionando: <code>sudo dosync-hub estado</code></li>
   <li>Quien tenga la Raspberry Pi en la mano podría leer su tarjeta de memoria. Déjala adentro de la casa.</li>
+  <li>Si no arranca, vuelve a correr el instalador. Si lo instalaste desde el 15 de diciembre de 2026 y antes de la versión 0.4.0, hace falta: esas versiones se caían al arrancar y no podían actualizarse solas. Tus datos quedan como estaban.</li>
+  <li>Un agente de IA que entiende MCP (como Claude Desktop) puede usar los aparatos del hub por SSH, con <code>sudo dosync-hub mcp</code>. Lo delicado, como abrir un portón, espera que lo confirmes en la app. Cómo configurarlo está en la guía completa.</li>
   <li>Todos los comandos, y cómo desinstalarlo, están en la <a href="https://github.com/giulianireg-spec/dosync-app-beta/blob/main/hub/LEEME.md">guía completa en GitHub</a>.</li>
 </ul>
 </article>

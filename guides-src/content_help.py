@@ -44,6 +44,7 @@ GUIDES_HELP = [
 <ul>
   <li>Check that it responds in its own app. If it doesn't there either, it's the device or the Wi-Fi.</li>
   <li>The router may have given it another address. Tap <em>Search everything on my WiFi</em>: DoSync finds it at the new one. If it isn't sure, it asks <em>Is it the same device?</em>, and if you say yes it keeps its name, room, scenes and routines.</li>
+  <li>A Smart Life / Tuya device or a Broadlink that changed address or restarted is found again by itself: you don't need to do anything.</li>
   <li>If you're away from home, devices on your network only answer through a <a href="../old-phone-smart-home-hub/">hub</a>.</li>
   <li>If the list says <em>Rejects its login</em>, the device turned down its password, token or key. That happens when you changed it or the device was reset. Tap it in <em>Devices</em> and use <em>Pair again</em> or <em>Change login details</em>: DoSync tests them before saving and tells you whether the device accepted them. You don't need to remove it or reinstall anything. Brand accounts work the same way, with <em>Change details</em>, without disconnecting them.</li>
 </ul>
@@ -72,13 +73,14 @@ GUIDES_HELP = [
 </ul>
 
 <h2 id="understood">It didn't understand what I wrote</h2>
-<p>Name the device or the room the way they appear in the app: <span class="say">turn off the bedroom light</span> Free-form phrases ("I'm cold") and requests for later ("in 10 minutes") need an AI, which you turn on in <em>Settings → Artificial intelligence</em>. See <a href="../what-to-say-without-ai/">what you can say without AI</a>.</p>
+<p>Name the device or the room the way they appear in the app: <span class="say">turn off the bedroom light</span> Free-form phrases ("I'm cold") and what repeats ("every day at 7") need an AI, which you turn on in <em>Settings → Artificial intelligence</em>. See <a href="../what-to-say-without-ai/">what you can say without AI</a>.</p>
 
 <h2 id="hub">It can't find the hub, or the hub stops answering</h2>
 <ul>
   <li><strong>When linking:</strong> both have to be on the same Wi-Fi. The code works once, for 10 minutes; if it expired, ask the hub for a new one.</li>
   <li><strong>It works for a while and then stops:</strong> Android is putting the old phone to sleep. Set DoSync to <em>Unrestricted</em> there and check that the "DoSync hub on" notification is still showing.</li>
   <li><strong>It restarted:</strong> if the old phone has a PIN, unlock it once. Until then Android doesn't let any app start.</li>
+  <li><strong>A hub on a Raspberry Pi or a computer that doesn't start:</strong> run the installer again. If you installed it on or after 15 December 2026 and before version 0.4.0, you need to: <a href="../dosync-hub-raspberry-pi/">hub on a Raspberry Pi</a>.</li>
 </ul>
 <p>Every brand's battery setting is in the <a href="{HUB_GUIDE_EN}">hub guide on GitHub</a>.</p>
 
@@ -116,6 +118,7 @@ GUIDES_HELP = [
 <ul>
   <li>Prueba si responde en su propia app. Si ahí tampoco, es el aparato o el WiFi.</li>
   <li>Puede que el router le haya cambiado la dirección. Toca <em>Buscar todo en mi WiFi</em>: DoSync lo encuentra en la nueva. Si no está seguro, pregunta <em>¿Es el mismo aparato?</em>; si dices que sí, conserva su nombre, su lugar, sus escenas y sus rutinas.</li>
+  <li>Un Smart Life / Tuya o un Broadlink que cambió de dirección o se reinició se vuelve a encontrar solo: no hace falta tocar nada.</li>
   <li>Si estás fuera de casa, los aparatos de tu red solo responden con un <a href="../telefono-viejo-hub-domotica/">hub</a>.</li>
   <li>Si en la lista dice <em>No acepta sus datos</em>, el aparato rechazó su contraseña, su token o su clave. Pasa si la cambiaste o si el aparato se reseteó. Tócalo en <em>Aparatos</em> y usa <em>Volver a emparejar</em> o <em>Cambiar los datos de acceso</em>: DoSync los prueba antes de guardarlos y te dice si el aparato los aceptó. No hace falta quitarlo ni reinstalar nada. Las cuentas de marcas se cambian igual, con <em>Cambiar datos</em>, sin desconectarlas.</li>
 </ul>
@@ -144,13 +147,14 @@ GUIDES_HELP = [
 </ul>
 
 <h2 id="entendio">No entendió lo que escribí</h2>
-<p>Nombra el aparato o el lugar como aparecen en la app: <span class="say">apaga la luz del cuarto</span> Las frases libres ("tengo frío") y los pedidos para más tarde ("en 10 minutos") necesitan una IA, que activas en <em>Ajustes → Inteligencia artificial</em>. Mira <a href="../que-decirle-sin-ia/">qué le puedes decir sin IA</a>.</p>
+<p>Nombra el aparato o el lugar como aparecen en la app: <span class="say">apaga la luz del cuarto</span> Las frases libres ("tengo frío") y lo que se repite ("todos los días a las 7") necesitan una IA, que activas en <em>Ajustes → Inteligencia artificial</em>. Mira <a href="../que-decirle-sin-ia/">qué le puedes decir sin IA</a>.</p>
 
 <h2 id="hub">No encuentra el hub, o el hub deja de responder</h2>
 <ul>
   <li><strong>Al vincular:</strong> los dos tienen que estar en el mismo WiFi. El código sirve una vez, por 10 minutos; si venció, pide otro en el hub.</li>
   <li><strong>Anda un rato y después no:</strong> Android está durmiendo al teléfono viejo. Déjalo ahí <em>Sin restricciones</em> y fíjate que siga la notificación "Hub DoSync activo".</li>
   <li><strong>Se reinició:</strong> si el teléfono viejo tiene PIN, desbloquéalo una vez. Hasta entonces, Android no deja arrancar ninguna app.</li>
+  <li><strong>Un hub en una Raspberry Pi o una computadora que no arranca:</strong> vuelve a correr el instalador. Si lo instalaste desde el 15 de diciembre de 2026 y antes de la versión 0.4.0, hace falta: <a href="../hub-dosync-raspberry-pi/">hub en una Raspberry Pi</a>.</li>
 </ul>
 <p>El ajuste de batería de cada marca está en la <a href="{HUB_GUIDE_ES}">guía del hub en GitHub</a>.</p>
 
@@ -172,7 +176,7 @@ GUIDES_HELP = [
 <p class="lead">DoSync understands everyday commands on the phone itself: free, without an account, and without sending anything anywhere. Type them or tap the microphone. Below, the phrases that work, by device, and the ones that need an AI.</p>
 
 <h2>How to say it</h2>
-<p>An action plus a device or a room, by the names you gave them in the app. If you say only the room, it's for everything in it. Small typos are fine. Good names help most: <a href="../how-to-name-your-smart-devices/">how to name your devices</a>.</p>
+<p>An action plus a device or a room, by the names you gave them in the app. If you say only the room, it's for everything in it. If you say "the light" and there are lights in more than one room, DoSync asks which one. Small typos are fine. Good names help most: <a href="../how-to-name-your-smart-devices/">how to name your devices</a>.</p>
 
 <h2>Lights</h2>
 <p><span class="say">turn on the bedroom light</span> <span class="say">turn off all the lights</span> <span class="say">living room light to 30%</span> <span class="say">set the lamp to blue</span> <span class="say">bedroom light in warm white</span> <span class="say">dim the lights</span></p>
@@ -186,7 +190,7 @@ GUIDES_HELP = [
 <p>An exact volume and opening apps work on TVs connected over Wi-Fi.</p>
 
 <h2>Blinds, doors and gates</h2>
-<p><span class="say">close the blind</span> <span class="say">open the blind halfway</span> <span class="say">blind to 50%</span> <span class="say">close the garage door</span> <span class="say">lock the front door</span></p>
+<p><span class="say">close the blind</span> <span class="say">open the blind halfway</span> <span class="say">blind to 50%</span> <span class="say">stop the blind</span> <span class="say">close the garage door</span> <span class="say">lock the front door</span></p>
 <p>Opening a door, a gate or a lock always asks you to confirm. Closing doesn't. More in <a href="../smart-locks-gates-garage-doors/">locks, gates and doors</a>.</p>
 
 <h2>Vacuum and fan</h2>
@@ -196,6 +200,14 @@ GUIDES_HELP = [
 <p><span class="say">turn off the lights and close the blinds</span> <span class="say">turn off everything in the living room</span></p>
 <p>A scene's name works too: if you have one called "night", say <span class="say">night</span></p>
 
+<h2>For later</h2>
+<p><span class="say">turn off the lights in 20 minutes</span> <span class="say">turn on the AC at 7am</span> <span class="say">turn off the TV in an hour</span> <span class="say">cancel the timer</span></p>
+<p>One wait or one time, without AI. For something that repeats every day, make it a <a href="../smart-home-scenes-and-routines-explained/">routine</a>.</p>
+
+<h2>Say something on a speaker</h2>
+<p><span class="say">say "dinner is ready" on the living room speaker</span> <span class="say">say "time to go" on the living room speaker at 8am</span></p>
+<p>It works with speakers and displays that have Chromecast built in (Cast), on the same Wi-Fi as the phone. The phone says it, so it has to be home. If the speaker is muted, DoSync tells you instead of saying "done". What's inside the quotes is said as it is: it's not taken as an order.</p>
+
 <h2>Questions</h2>
 <p><span class="say">is any light still on?</span> <span class="say">is the garage door closed?</span> <span class="say">is the front door locked?</span> <span class="say">what is on?</span></p>
 <p>DoSync asks the devices and answers. Infrared devices don't report their state, so it can't answer for those.</p>
@@ -204,7 +216,7 @@ GUIDES_HELP = [
 <ul>
   <li>Free-form phrases: "I'm going to bed", "it's too hot in here".</li>
   <li>Exceptions: "turn off everything except the living room".</li>
-  <li>For later: "turn off the TV in 10 minutes", "at 11". For a fixed time, a <a href="../smart-home-scenes-and-routines-explained/">routine</a> doesn't need AI.</li>
+  <li>What repeats or depends on something else: "every day at 7", "tomorrow", "after dinner". For a fixed time every day, a <a href="../smart-home-scenes-and-routines-explained/">routine</a> doesn't need AI.</li>
   <li>Questions about the world: the weather, the news.</li>
 </ul>
 <p>You choose which AI in <em>Settings → Artificial intelligence</em>. It can be one running <a href="../smart-home-local-ai-ollama/">on your own computer</a>.</p>
@@ -227,7 +239,7 @@ GUIDES_HELP = [
 <p class="lead">DoSync entiende las órdenes de todos los días en el mismo teléfono: gratis, sin cuenta y sin mandar nada a ningún lado. Escríbelas o toca el micrófono. Aquí están las frases que funcionan, por aparato, y las que necesitan una IA.</p>
 
 <h2>Cómo decirlo</h2>
-<p>Una acción y un aparato o un lugar, con los nombres que les pusiste en la app. Si dices solo el lugar, es para todo lo que hay ahí. Los errores chicos de tipeo no importan. Lo que más ayuda son los buenos nombres: <a href="../como-nombrar-tus-aparatos/">cómo nombrar tus aparatos</a>.</p>
+<p>Una acción y un aparato o un lugar, con los nombres que les pusiste en la app. Si dices solo el lugar, es para todo lo que hay ahí. Si dices "la luz" y hay luces en más de un lugar, DoSync te pregunta cuál. Los errores chicos de tipeo no importan. Lo que más ayuda son los buenos nombres: <a href="../como-nombrar-tus-aparatos/">cómo nombrar tus aparatos</a>.</p>
 
 <h2>Luces</h2>
 <p><span class="say">prende la luz del cuarto</span> <span class="say">apaga todas las luces</span> <span class="say">luz del living al 30 %</span> <span class="say">pon la lámpara en azul</span> <span class="say">luz del cuarto en blanco cálido</span> <span class="say">baja las luces</span></p>
@@ -241,7 +253,7 @@ GUIDES_HELP = [
 <p>El volumen exacto y abrir apps funcionan en las teles conectadas por WiFi.</p>
 
 <h2>Persianas, puertas y portones</h2>
-<p><span class="say">cierra la persiana</span> <span class="say">abre la persiana a la mitad</span> <span class="say">persiana al 50 %</span> <span class="say">cierra el portón</span> <span class="say">cierra la cerradura</span></p>
+<p><span class="say">cierra la persiana</span> <span class="say">abre la persiana a la mitad</span> <span class="say">persiana al 50 %</span> <span class="say">para la persiana</span> <span class="say">cierra el portón</span> <span class="say">cierra la cerradura</span></p>
 <p>Abrir una puerta, un portón o una cerradura siempre te pide confirmar. Cerrar, no. Más en <a href="../cerraduras-portones-y-puertas/">cerraduras, portones y puertas</a>.</p>
 
 <h2>Aspiradora y ventilador</h2>
@@ -251,6 +263,14 @@ GUIDES_HELP = [
 <p><span class="say">apaga las luces y cierra las persianas</span> <span class="say">apaga todo en el living</span></p>
 <p>El nombre de una escena también sirve: si tienes una que se llama "noche", di <span class="say">noche</span></p>
 
+<h2>Para más tarde</h2>
+<p><span class="say">apaga las luces en 20 minutos</span> <span class="say">prende el aire a las 7</span> <span class="say">apaga la tele en una hora</span> <span class="say">cancela el temporizador</span></p>
+<p>Una espera o una hora, sin IA. Para algo que se repite todos los días, una <a href="../escenas-y-rutinas-explicado-facil/">rutina</a>.</p>
+
+<h2>Decir algo en un parlante</h2>
+<p><span class="say">di "la comida está lista" en el parlante del living</span> <span class="say">di "hora de salir" en el parlante del living a las 8</span></p>
+<p>Funciona con los parlantes y pantallas que tienen Chromecast integrado (Cast), en el mismo WiFi que el teléfono. Lo dice el teléfono, así que tiene que estar en casa. Si el parlante está en silencio, DoSync te avisa en vez de decir "listo". Lo que va entre comillas se dice tal cual: no se toma como una orden.</p>
+
 <h2>Preguntas</h2>
 <p><span class="say">¿quedó alguna luz prendida?</span> <span class="say">¿está cerrado el portón?</span> <span class="say">¿está cerrada la cerradura?</span> <span class="say">¿a cuánto está el aire?</span> <span class="say">¿qué está prendido?</span></p>
 <p>DoSync les pregunta a los aparatos y te contesta. Los que van por infrarrojo no informan su estado, así que de esos no sabe.</p>
@@ -259,7 +279,7 @@ GUIDES_HELP = [
 <ul>
   <li>Las frases libres: "me voy a dormir", "hace mucho calor aquí".</li>
   <li>Las excepciones: "apaga todo menos el living".</li>
-  <li>Lo que es para más tarde: "apaga la tele en 10 minutos", "a las 11". Para una hora fija, una <a href="../escenas-y-rutinas-explicado-facil/">rutina</a> no necesita IA.</li>
+  <li>Lo que se repite o depende de otra cosa: "todos los días a las 7", "mañana", "después de cenar". Para una hora fija de todos los días, una <a href="../escenas-y-rutinas-explicado-facil/">rutina</a> no necesita IA.</li>
   <li>Las preguntas sobre el mundo: el clima, las noticias.</li>
 </ul>
 <p>Qué IA usar lo eliges en <em>Ajustes → Inteligencia artificial</em>. Puede ser una que corre <a href="../domotica-ia-local-ollama/">en tu propia computadora</a>.</p>
@@ -304,7 +324,7 @@ GUIDES_HELP = [
 <p>Thermometers, contact, motion and water sensors, through your SwitchBot account. In the SwitchBot app: Profile → Preferences → tap the version 10 times → Developer options, and copy the token and the secret into <em>Settings → Accounts → SwitchBot</em>. For this, the sensors need a SwitchBot Hub.</p>
 
 <h3>Zigbee: the most variety and the best battery life</h3>
-<p>Aqara, Sonoff, IKEA, Tuya Zigbee and many more. You need a USB Zigbee adapter and Zigbee2MQTT on a computer or a Raspberry Pi. Then, in DoSync, <em>Settings → Accounts → Zigbee2MQTT</em>, with the IP of your MQTT broker.</p>
+<p>Aqara, Sonoff, IKEA, Tuya Zigbee and many more. You need a USB Zigbee adapter plugged into a <a href="../dosync-hub-raspberry-pi/">DoSync hub on a Raspberry Pi or a computer</a>: in <em>Settings → DoSync hub</em>, tap <em>Use the Zigbee dongle</em> and then <em>Add Zigbee devices</em>. If you already use Zigbee2MQTT, that works too: <em>Settings → Accounts → Zigbee2MQTT</em>, with the IP of your MQTT broker.</p>
 
 <h3>Already have Home Assistant?</h3>
 <p>All the sensors you have there come along: <a href="../connect-home-assistant-to-dosync/">how to connect it</a>.</p>
@@ -358,7 +378,7 @@ GUIDES_HELP = [
 <p>Termómetros y sensores de puerta, movimiento y agua, con tu cuenta SwitchBot. En la app SwitchBot: Perfil → Preferencias → toca 10 veces la versión → Opciones de desarrollador, y copia el token y el secreto en <em>Ajustes → Cuentas → SwitchBot</em>. Para esto, los sensores necesitan un Hub SwitchBot.</p>
 
 <h3>Zigbee: más variedad y la pila dura más</h3>
-<p>Aqara, Sonoff, IKEA, Tuya Zigbee y muchos más. Necesitas un adaptador Zigbee USB y Zigbee2MQTT en una computadora o una Raspberry Pi. Después, en DoSync, <em>Ajustes → Cuentas → Zigbee2MQTT</em>, con la IP de tu broker MQTT.</p>
+<p>Aqara, Sonoff, IKEA, Tuya Zigbee y muchos más. Necesitas un adaptador Zigbee USB enchufado a un <a href="../hub-dosync-raspberry-pi/">hub DoSync en una Raspberry Pi o una computadora</a>: en <em>Ajustes → Hub DoSync</em>, toca <em>Usar el dongle Zigbee</em> y después <em>Sumar aparatos Zigbee</em>. Si ya usas Zigbee2MQTT, también sirve: <em>Ajustes → Cuentas → Zigbee2MQTT</em>, con la IP de tu broker MQTT.</p>
 
 <h3>¿Ya tienes Home Assistant?</h3>
 <p>Vienen todos los sensores que tengas ahí: <a href="../conectar-home-assistant-a-dosync/">cómo conectarlo</a>.</p>
@@ -410,7 +430,7 @@ GUIDES_HELP = [
 <h2>Which ones you can connect</h2>
 <ul>
   <li><strong>Locks:</strong> Nuki, tedee, SwitchBot, and the ones you have in Home Assistant, SmartThings or Zigbee2MQTT.</li>
-  <li><strong>Garage doors and gates:</strong> Tailwind, Somfy TaHoma, and any motor you control with a relay (Shelly, Sonoff, Tasmota, Smart Life).</li>
+  <li><strong>Garage doors and gates:</strong> Tailwind, Somfy TaHoma, any motor you control with a relay (Shelly, Sonoff, Tasmota, Smart Life), and the ones with a radio remote, through a Broadlink with radio: <a href="../broadlink-learn-any-remote/">how to teach it the remote</a>.</li>
 </ul>
 <p>Look up the brand (Nuki, Shelly, Sonoff…) in <em>Devices → Add a device</em>.</p>
 
@@ -464,7 +484,7 @@ GUIDES_HELP = [
 <h2>Cuáles puedes conectar</h2>
 <ul>
   <li><strong>Cerraduras:</strong> Nuki, tedee, SwitchBot, y las que tengas en Home Assistant, SmartThings o Zigbee2MQTT.</li>
-  <li><strong>Portones y garages:</strong> Tailwind, Somfy TaHoma, y cualquier motor que manejes con un relé (Shelly, Sonoff, Tasmota, Smart Life).</li>
+  <li><strong>Portones y garages:</strong> Tailwind, Somfy TaHoma, cualquier motor que manejes con un relé (Shelly, Sonoff, Tasmota, Smart Life), y los de control remoto de radio, con un Broadlink con radio: <a href="../broadlink-aprender-cualquier-control/">cómo enseñarle el control</a>.</li>
 </ul>
 <p>Busca la marca (Nuki, Shelly, Sonoff…) en <em>Aparatos → Agregar un aparato</em>.</p>
 
@@ -609,7 +629,7 @@ GUIDES_HELP = [
 <div class="compare">
   <div class="card"><h3>Raspberry Pi or computer</h3><ul>
     <li>Always on, connected by cable if you want</li>
-    <li>Controls <strong>Matter</strong> devices over Wi-Fi directly</li>
+    <li>Controls <strong>Matter</strong> devices over Wi-Fi directly, and <strong>Zigbee</strong> with a USB adapter</li>
     <li>Installed with one command in the terminal</li>
     <li>For infrared, it needs a Broadlink</li>
   </ul></div>
@@ -638,15 +658,26 @@ GUIDES_HELP = [
 
 <h2>Who does what</h2>
 <p>The first phone you link is the <strong>owner</strong>: it chooses which devices the hub controls and hands it the routines. The next ones are <strong>members</strong>: they use the devices, and need your permission to open a lock or a gate. You can change it in <em>Settings → DoSync hub</em>.</p>
+<p>To link another phone, you don't need the terminal: on an owner phone, <em>Settings → DoSync hub → <strong>Link another phone</strong></em>, choose owner or member, and the other phone scans the QR. The code works once.</p>
 
 <h2>Matter devices</h2>
 <p>In <em>Settings → DoSync hub</em>, tap <strong>Add a Matter device</strong> and type its 11-digit code. It works for Matter over Wi-Fi; Matter over Thread isn't supported yet.</p>
+
+<h2>Zigbee devices</h2>
+<p>With a Zigbee USB adapter (dongle) plugged into the hub, the hub runs its own Zigbee network, without Home Assistant or any other app. It knows thousands of models, Tuya's Zigbee devices included.</p>
+<ol class="steps">
+  <li>In <em>Settings → DoSync hub</em>, tap <strong>Use the Zigbee dongle</strong>. If the dongle already had a network (from Home Assistant, for example), it's erased and those devices have to be added again.</li>
+  <li>Tap <strong>Add Zigbee devices</strong> and put the device in pairing mode (usually by holding its button for a few seconds). The network stays open for 2 minutes.</li>
+</ol>
+<p>Zigbee sensors report at once and set off routines without waiting. If you try it, tell us how it went: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 
 <h2>Good to know</h2>
 <ul>
   <li>It updates itself, only with versions signed by DoSync. If a new one doesn't start, it goes back to the previous one.</li>
   <li>To check that it's working: <code>sudo dosync-hub estado</code></li>
   <li>If someone has physical access to the Raspberry Pi, they could read its memory card. Keep it inside the house.</li>
+  <li>If it doesn't start, run the installer again. If you installed it on or after 15 December 2026 and before version 0.4.0, you need to: those versions crashed at start and couldn't update themselves. Your data stays as it was.</li>
+  <li>An AI agent that speaks MCP (like Claude Desktop) can use the hub's devices over SSH, with <code>sudo dosync-hub mcp</code>. What's sensitive, like opening a gate, waits for you to confirm it in the app. How to set it up is in the full guide.</li>
   <li>All the commands, and how to uninstall it, are in the <a href="{HUB_GUIDE_EN}">full guide on GitHub</a>.</li>
 </ul>
 ''',
@@ -664,7 +695,7 @@ GUIDES_HELP = [
 <div class="compare">
   <div class="card"><h3>Raspberry Pi o computadora</h3><ul>
     <li>Siempre prendida, con cable de red si quieres</li>
-    <li>Maneja directo los aparatos <strong>Matter</strong> por WiFi</li>
+    <li>Maneja directo los aparatos <strong>Matter</strong> por WiFi, y <strong>Zigbee</strong> con un adaptador USB</li>
     <li>Se instala con un comando en la terminal</li>
     <li>Para el infrarrojo, necesita un Broadlink</li>
   </ul></div>
@@ -693,15 +724,26 @@ GUIDES_HELP = [
 
 <h2>Quién hace qué</h2>
 <p>El primer teléfono que vinculas es el <strong>dueño</strong>: elige qué aparatos maneja el hub y le pasa las rutinas. Los que siguen son <strong>miembros</strong>: usan los aparatos, y necesitan tu permiso para abrir una cerradura o un portón. Puedes cambiarlo en <em>Ajustes → Hub DoSync</em>.</p>
+<p>Para vincular otro teléfono no hace falta la terminal: en un teléfono dueño, <em>Ajustes → Hub DoSync → <strong>Vincular otro teléfono</strong></em>, elige dueño o miembro, y el otro teléfono escanea el QR. El código sirve una sola vez.</p>
 
 <h2>Aparatos Matter</h2>
 <p>En <em>Ajustes → Hub DoSync</em>, toca <strong>Agregar un aparato Matter</strong> y escribe su código de 11 dígitos. Funciona con Matter por WiFi; Matter por Thread, todavía no.</p>
+
+<h2>Aparatos Zigbee</h2>
+<p>Con un adaptador Zigbee USB (dongle) enchufado al hub, el hub arma su propia red Zigbee, sin Home Assistant ni otra app. Reconoce miles de modelos, también los Zigbee de Tuya.</p>
+<ol class="steps">
+  <li>En <em>Ajustes → Hub DoSync</em>, toca <strong>Usar el dongle Zigbee</strong>. Si el dongle ya tenía una red (de Home Assistant, por ejemplo), esa se borra y sus aparatos hay que volver a sumarlos.</li>
+  <li>Toca <strong>Sumar aparatos Zigbee</strong> y pon el aparato en modo de emparejamiento (casi siempre, manteniendo apretado su botón unos segundos). La red queda abierta 2 minutos.</li>
+</ol>
+<p>Los sensores Zigbee avisan al instante y disparan las rutinas sin esperar. Si lo pruebas, cuéntanos cómo te fue: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 
 <h2>Bueno saber</h2>
 <ul>
   <li>Se actualiza solo, siempre con versiones firmadas por DoSync. Si una nueva no arranca, vuelve a la anterior.</li>
   <li>Para ver si está funcionando: <code>sudo dosync-hub estado</code></li>
   <li>Quien tenga la Raspberry Pi en la mano podría leer su tarjeta de memoria. Déjala adentro de la casa.</li>
+  <li>Si no arranca, vuelve a correr el instalador. Si lo instalaste desde el 15 de diciembre de 2026 y antes de la versión 0.4.0, hace falta: esas versiones se caían al arrancar y no podían actualizarse solas. Tus datos quedan como estaban.</li>
+  <li>Un agente de IA que entiende MCP (como Claude Desktop) puede usar los aparatos del hub por SSH, con <code>sudo dosync-hub mcp</code>. Lo delicado, como abrir un portón, espera que lo confirmes en la app. Cómo configurarlo está en la guía completa.</li>
   <li>Todos los comandos, y cómo desinstalarlo, están en la <a href="{HUB_GUIDE_ES}">guía completa en GitHub</a>.</li>
 </ul>
 ''',
@@ -827,7 +869,7 @@ GUIDES_HELP = [
   <li><strong>Turning on an oven or changing its temperature.</strong></li>
   <li><strong>Other risky actions,</strong> like stopping a 3D printer or sending a drone home.</li>
 </ul>
-<p>You can remove the confirmation for a specific device, but an AI can't. Even if an AI "decides" to open the door, the app still asks you. And you can lock the app with your phone's fingerprint, face or PIN, or with a DoSync PIN.</p>
+<p>You can remove the confirmation for a specific device, but an AI can't. Even if an AI "decides" to open the door, the app still asks you. The same goes for an AI agent connected to the hub over MCP: what it does shows up in the history as "Agent (MCP)", and what's sensitive waits for you. And you can lock the app with your phone's fingerprint, face or PIN, or with a DoSync PIN.</p>
 
 <h2>The history</h2>
 <p>Every action is logged, with who asked for it and what happened. Each entry keeps a fingerprint (hash) of the one before it: if someone deletes or edits an entry in the middle, the app notices. It can't stop someone who rewrites the whole history on your phone, and it doesn't claim to.</p>
@@ -890,7 +932,7 @@ GUIDES_HELP = [
   <li><strong>Prender un horno o cambiarle la temperatura.</strong></li>
   <li><strong>Otras acciones de riesgo,</strong> como detener una impresora 3D o mandar a volver a un dron.</li>
 </ul>
-<p>Puedes quitarle la confirmación a un aparato en particular, pero la IA no puede: aunque una IA "decida" abrir la puerta, la app igual te pregunta. Y puedes bloquear la app con la huella, el rostro o el PIN del teléfono, o con un PIN propio de DoSync.</p>
+<p>Puedes quitarle la confirmación a un aparato en particular, pero la IA no puede: aunque una IA "decida" abrir la puerta, la app igual te pregunta. Lo mismo un agente de IA conectado al hub por MCP: lo que hace queda en el historial como "Agente (MCP)", y lo delicado te espera. Y puedes bloquear la app con la huella, el rostro o el PIN del teléfono, o con un PIN propio de DoSync.</p>
 
 <h2>El historial</h2>
 <p>Cada acción queda anotada, con quién la pidió y qué pasó. Cada registro guarda una huella (hash) del anterior: si alguien borra o cambia uno del medio, la app lo detecta. No resiste a alguien que reescriba el historial completo dentro de tu teléfono, y no pretende hacerlo.</p>

@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "¿Tu casa inteligente no responde? Problemas comunes y cómo resolverlos", "description": "No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-23", "mainEntityOfPage": "https://dosync.dev/guides/problemas-y-soluciones-casa-inteligente/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Problemas y soluciones", "description": "No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.", "inLanguage": "es", "thumbnailUrl": "https://dosync.dev/guides/video/help-es.jpg", "contentUrl": "https://dosync.dev/guides/video/help-es.mp4", "uploadDate": "2026-12-23"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "¿Tu casa inteligente no responde? Problemas comunes y cómo resolverlos", "description": "No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-27", "mainEntityOfPage": "https://dosync.dev/guides/problemas-y-soluciones-casa-inteligente/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Problemas y soluciones", "description": "No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.", "inLanguage": "es", "thumbnailUrl": "https://dosync.dev/guides/video/help-es.jpg", "contentUrl": "https://dosync.dev/guides/video/help-es.mp4", "uploadDate": "2026-12-27"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -67,6 +67,7 @@
 <ul>
   <li>Prueba si responde en su propia app. Si ahí tampoco, es el aparato o el WiFi.</li>
   <li>Puede que el router le haya cambiado la dirección. Toca <em>Buscar todo en mi WiFi</em>: DoSync lo encuentra en la nueva. Si no está seguro, pregunta <em>¿Es el mismo aparato?</em>; si dices que sí, conserva su nombre, su lugar, sus escenas y sus rutinas.</li>
+  <li>Un Smart Life / Tuya o un Broadlink que cambió de dirección o se reinició se vuelve a encontrar solo: no hace falta tocar nada.</li>
   <li>Si estás fuera de casa, los aparatos de tu red solo responden con un <a href="../telefono-viejo-hub-domotica/">hub</a>.</li>
   <li>Si en la lista dice <em>No acepta sus datos</em>, el aparato rechazó su contraseña, su token o su clave. Pasa si la cambiaste o si el aparato se reseteó. Tócalo en <em>Aparatos</em> y usa <em>Volver a emparejar</em> o <em>Cambiar los datos de acceso</em>: DoSync los prueba antes de guardarlos y te dice si el aparato los aceptó. No hace falta quitarlo ni reinstalar nada. Las cuentas de marcas se cambian igual, con <em>Cambiar datos</em>, sin desconectarlas.</li>
 </ul>
@@ -95,13 +96,14 @@
 </ul>
 
 <h2 id="entendio">No entendió lo que escribí</h2>
-<p>Nombra el aparato o el lugar como aparecen en la app: <span class="say">apaga la luz del cuarto</span> Las frases libres ("tengo frío") y los pedidos para más tarde ("en 10 minutos") necesitan una IA, que activas en <em>Ajustes → Inteligencia artificial</em>. Mira <a href="../que-decirle-sin-ia/">qué le puedes decir sin IA</a>.</p>
+<p>Nombra el aparato o el lugar como aparecen en la app: <span class="say">apaga la luz del cuarto</span> Las frases libres ("tengo frío") y lo que se repite ("todos los días a las 7") necesitan una IA, que activas en <em>Ajustes → Inteligencia artificial</em>. Mira <a href="../que-decirle-sin-ia/">qué le puedes decir sin IA</a>.</p>
 
 <h2 id="hub">No encuentra el hub, o el hub deja de responder</h2>
 <ul>
   <li><strong>Al vincular:</strong> los dos tienen que estar en el mismo WiFi. El código sirve una vez, por 10 minutos; si venció, pide otro en el hub.</li>
   <li><strong>Anda un rato y después no:</strong> Android está durmiendo al teléfono viejo. Déjalo ahí <em>Sin restricciones</em> y fíjate que siga la notificación "Hub DoSync activo".</li>
   <li><strong>Se reinició:</strong> si el teléfono viejo tiene PIN, desbloquéalo una vez. Hasta entonces, Android no deja arrancar ninguna app.</li>
+  <li><strong>Un hub en una Raspberry Pi o una computadora que no arranca:</strong> vuelve a correr el instalador. Si lo instalaste desde el 15 de diciembre de 2026 y antes de la versión 0.4.0, hace falta: <a href="../hub-dosync-raspberry-pi/">hub en una Raspberry Pi</a>.</li>
 </ul>
 <p>El ajuste de batería de cada marca está en la <a href="https://github.com/giulianireg-spec/dosync-app-beta/blob/main/hub/LEEME.md">guía del hub en GitHub</a>.</p>
 

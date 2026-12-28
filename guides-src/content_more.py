@@ -49,6 +49,10 @@ GUIDES_MORE = [
   <li><strong>When a device changes:</strong> a door opens, a light turns on, a sensor detects movement or water, the temperature goes above or below a number, the power of a plug that reports it drops, a camera stops responding.</li>
 </ul>
 <p>A routine that reacts to a device can watch several at once: <strong>+ Or when another device…</strong> ("when the back door <em>or</em> the garage door opens"). And under <em>For how long</em>, the change has to last a few minutes ("motion for 3 minutes in a row", "the freezer above −15° for 10 minutes").</p>
+<p>With <strong>Only if it wasn't DoSync</strong>, the routine reacts when the change came from outside the app (the wall switch, the remote, the brand's app) and not when DoSync made it: "if someone turns on the patio light by hand, alert me". DoSync can't tell who it was, only that it wasn't one of its orders.</p>
+
+<h2>Ask for it in your own words</h2>
+<p>With an AI set up, you can also write a routine the way you'd say it: "every day at 7 raise the bedroom blind". The AI builds it and leaves it <strong>paused</strong>, so you look at it first: turn it on in Routines. It also asks <em>Shall I try it now?</em>: reply "yes" and it runs once right away, so you can check it without waiting for the time.</p>
 <h2>"Only if…": combine conditions</h2>
 <p>Any routine can add <strong>"only if…"</strong>, and add up several; all of them have to hold:</p>
 <ul>
@@ -62,6 +66,7 @@ GUIDES_MORE = [
 
 <h2>Alerts instead of (or as well as) a scene</h2>
 <p>Turn on <strong>Alert me with a sound</strong> and the routine sends you a notification with a message of your own, for example "The fridge is warming up". The <em>alarm</em> and <em>siren</em> sounds play even with the phone on silent. For routines that react to a device, the alert can repeat every 5, 15, 30 or 60 minutes while the problem lasts.</p>
+<p>An alert can also be said out loud on a Cast speaker. Ask the AI for the routine ("when the front door opens, say «the door opened» on the living room speaker"), or, for a single time and without AI: "say «time to go» on the living room speaker at 8am". The phone says it, so it has to be on the home Wi-Fi: those routines stay on the phone, even with a hub.</p>
 
 <h2>So routines don't fall asleep</h2>
 <p>Android pauses apps to save battery, and a routine could run late. Once you have an active routine, the Routines tab shows <em>Keep routines from sleeping</em>: tap <strong>Open battery settings</strong> and set DoSync to <em>Unrestricted</em>, and allow exact alarms. It uses little battery: with timed routines, DoSync only wakes up when one is due. If a routine watches a device, it checks it every half minute and uses a bit more.</p>
@@ -105,6 +110,10 @@ GUIDES_MORE = [
   <li><strong>Cuando un aparato cambie:</strong> se abre una puerta, se prende una luz, un sensor detecta movimiento o agua, la temperatura pasa o baja de un número, baja la potencia de un enchufe que informa su consumo, una cámara deja de responder.</li>
 </ul>
 <p>Una rutina que reacciona a un aparato puede vigilar varios a la vez: <strong>+ O cuando otro aparato…</strong> ("cuando se abra la puerta de atrás <em>o</em> la del garaje"). Y en <em>Que siga así</em>, el cambio tiene que durar un rato, de 1 minuto a una hora ("movimiento 3 minutos seguidos", "el freezer arriba de −15° por 10 minutos", "la bomba prendida 30 minutos seguidos").</p>
+<p>Con <strong>Solo si no fue DoSync</strong>, la rutina reacciona cuando el cambio vino de afuera de la app (la llave de la pared, el control, la app de la marca) y no cuando lo hizo DoSync: "si alguien prende a mano la luz del patio, avísame". DoSync no sabe quién fue, solo que no fue una orden suya.</p>
+
+<h2>Pedírsela con tus palabras</h2>
+<p>Con una IA configurada, también puedes escribir una rutina como la dirías: "todos los días a las 7 sube la persiana del cuarto". La IA la arma y la deja <strong>en pausa</strong>, para que la mires antes: actívala en Rutinas. Además te pregunta <em>¿La pruebo ahora?</em>: si respondes «sí», la hace una vez en el momento, para que veas que quedó bien sin esperar a la hora.</p>
 <h2>"Solo si…": combinar condiciones</h2>
 <p>Cualquier rutina puede llevar <strong>"solo si…"</strong>, y sumar varios; tienen que cumplirse todos:</p>
 <ul>
@@ -118,6 +127,7 @@ GUIDES_MORE = [
 
 <h2>Avisos en vez de (o además de) una escena</h2>
 <p>Activa <strong>Avisarme con un sonido</strong> y la rutina te manda una notificación con tu propio mensaje, por ejemplo "Se está calentando el refrigerador". Los sonidos <em>alarma</em> y <em>sirena</em> suenan aunque el teléfono esté en silencio. En las rutinas que reaccionan a un aparato, el aviso puede repetirse cada 5, 15, 30 o 60 minutos mientras siga pasando.</p>
+<p>Un aviso también se puede decir en voz alta en un parlante Cast. Pídele la rutina a la IA ("cuando se abra la puerta, di «se abrió la puerta» en el parlante del living") o, para una sola vez y sin IA: "di «hora de salir» en el parlante del living a las 8". Lo dice el teléfono, así que tiene que estar en el WiFi de la casa: esas rutinas quedan en el teléfono, aunque tengas un hub.</p>
 
 <h2>Que las rutinas no se duerman</h2>
 <p>Android pausa las apps para ahorrar batería, y una rutina podría correr tarde. Cuando tienes una rutina activa, en la pestaña Rutinas aparece <em>Que las rutinas no se duerman</em>: toca <strong>Abrir ajustes de batería</strong> y deja a DoSync <em>Sin restricciones</em>, y permite las alarmas exactas. Gasta poco: con rutinas por hora, DoSync solo se despierta cuando toca. Si una rutina vigila un aparato, lo revisa cada medio minuto y gasta algo más.</p>
@@ -167,10 +177,10 @@ GUIDES_MORE = [
 <p><strong>Scene "movie":</strong> with <strong>By typing</strong>: "living room light to 10%, turn off the bedroom light and turn on the TV". Name the lights you want off: without AI, DoSync doesn't understand "the rest". No routine: you just say <span class="say">movie</span> One of the handiest scenes to have.</p>
 
 <h2>7. Window open, AC off</h2>
-<p><strong>Scene "AC off":</strong> turn off the AC. <strong>Routine:</strong> When a device changes → the window sensor <em>opens</em>. You need a door/window sensor (Zigbee2MQTT, Shelly BLU, SwitchBot or Home Assistant).</p>
+<p><strong>Scene "AC off":</strong> turn off the AC. <strong>Routine:</strong> When a device changes → the window sensor <em>opens</em>. You need a door/window sensor (Zigbee, Shelly BLU, SwitchBot or Home Assistant).</p>
 
 <h2>8. The washing machine is done</h2>
-<p><strong>Routine with no scene:</strong> When a device changes → the washing machine's plug, <em>power goes below</em> 5 W. Turn on <em>Alert me with a sound</em>, message "The washing machine is done". You need a plug that measures power and reports it to DoSync through Zigbee2MQTT, Home Assistant, Hubitat or Homey; Shelly and Tapo Wi-Fi plugs don't report it yet. If the machine pauses mid-cycle, the alert may come early: lower the number.</p>
+<p><strong>Routine with no scene:</strong> When a device changes → the washing machine's plug, <em>power goes below</em> 5 W. Turn on <em>Alert me with a sound</em>, message "The washing machine is done". You need a plug that measures power and reports it to DoSync: Zigbee (on the DoSync hub or through Zigbee2MQTT), Home Assistant, Hubitat or Homey; Shelly and Tapo Wi-Fi plugs don't report it yet. If the machine pauses mid-cycle, the alert may come early: lower the number.</p>
 
 <h2>9. The fridge is warming up</h2>
 <p><strong>Routine with no scene:</strong> When a device changes → a temperature sensor inside the fridge <em>goes outside</em> 1–7° (tap that option first: the two numbers to change appear then). Alert with the <em>alarm</em> sound, repeating every 15 minutes while it lasts. It works the same for a wine cellar or a baby's room.</p>
@@ -220,10 +230,10 @@ GUIDES_MORE = [
 <p><strong>Escena "cine":</strong> con <strong>Escribiendo</strong>: "luz del living al 10 %, apaga las luces del cuarto y prende la tele". Nombra las luces que quieres apagar: sin IA, DoSync no entiende "el resto". Sin rutina: dices <span class="say">cine</span> y listo. Es de las escenas más prácticas.</p>
 
 <h2>7. Ventana abierta, aire apagado</h2>
-<p><strong>Escena "aire apagado":</strong> apaga el aire. <strong>Rutina:</strong> Cuando un aparato cambie → el sensor de la ventana <em>se abra</em>. Necesitas un sensor de puerta o ventana (Zigbee2MQTT, Shelly BLU, SwitchBot o Home Assistant).</p>
+<p><strong>Escena "aire apagado":</strong> apaga el aire. <strong>Rutina:</strong> Cuando un aparato cambie → el sensor de la ventana <em>se abra</em>. Necesitas un sensor de puerta o ventana (Zigbee, Shelly BLU, SwitchBot o Home Assistant).</p>
 
 <h2>8. Terminó la lavadora</h2>
-<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → el enchufe de la lavadora, <em>potencia baje de</em> 5 W. Activa <em>Avisarme con un sonido</em>, con el mensaje "Terminó la lavadora". Necesitas un enchufe que mida consumo y le pase el dato a DoSync por Zigbee2MQTT, Home Assistant, Hubitat o Homey; los enchufes WiFi Shelly y Tapo todavía no se lo pasan. Si la lavadora hace pausas, el aviso puede sonar antes del final: baja el número.</p>
+<p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → el enchufe de la lavadora, <em>potencia baje de</em> 5 W. Activa <em>Avisarme con un sonido</em>, con el mensaje "Terminó la lavadora". Necesitas un enchufe que mida consumo y le pase el dato a DoSync: Zigbee (en el hub DoSync o por Zigbee2MQTT), Home Assistant, Hubitat o Homey; los enchufes WiFi Shelly y Tapo todavía no se lo pasan. Si la lavadora hace pausas, el aviso puede sonar antes del final: baja el número.</p>
 
 <h2>9. Se está calentando el refrigerador</h2>
 <p><strong>Rutina sin escena:</strong> Cuando un aparato cambie → un sensor de temperatura dentro del refrigerador <em>salga de</em> 1–7° (toca primero esa opción: ahí aparecen los dos números para cambiar). Aviso con el sonido <em>alarma</em>, repetido cada 15 minutos mientras siga pasando. Sirve igual para una cava de vinos o el cuarto de un bebé.</p>
@@ -279,7 +289,7 @@ GUIDES_MORE = [
   <li>Under <em>Only if…</em> → <strong>+ A device</strong> → the lock → <strong>is closed</strong>.</li>
   <li>Turn on <em>Alert me with a sound</em> → <em>siren</em>, message "The front door opened while locked".</li>
 </ol>
-<p>You need a door/window sensor on that door (Zigbee2MQTT, Shelly BLU, SwitchBot or Home Assistant) and a lock that reports its state. A simpler version, without the door sensor: alert when the lock <strong>opens</strong>, and you'll hear about every unlock while you're out.</p>
+<p>You need a door/window sensor on that door (Zigbee, Shelly BLU, SwitchBot or Home Assistant) and a lock that reports its state. A simpler version, without the door sensor: alert when the lock <strong>opens</strong>, and you'll hear about every unlock while you're out.</p>
 
 <h2>Good to know</h2>
 <ul>
@@ -319,7 +329,7 @@ GUIDES_MORE = [
   <li>En <em>Solo si…</em> → <strong>+ Un aparato</strong> → la cerradura → <strong>esté cerrado</strong>.</li>
   <li>Activa <em>Avisarme con un sonido</em> → <em>sirena</em>, con el mensaje "Se abrió la puerta del frente con llave".</li>
 </ol>
-<p>Necesitas un sensor de puerta en esa puerta (Zigbee2MQTT, Shelly BLU, SwitchBot o Home Assistant) y una cerradura que informe su estado. Una versión más simple, sin sensor de puerta: que te avise cuando la cerradura <strong>se abra</strong>, y te enteras de cada vez que la abren mientras no estás.</p>
+<p>Necesitas un sensor de puerta en esa puerta (Zigbee, Shelly BLU, SwitchBot o Home Assistant) y una cerradura que informe su estado. Una versión más simple, sin sensor de puerta: que te avise cuando la cerradura <strong>se abra</strong>, y te enteras de cada vez que la abren mientras no estás.</p>
 
 <h2>Bueno saber</h2>
 <ul>
@@ -607,7 +617,8 @@ GUIDES_MORE = [
 <ul>
   <li><strong>Only invite people you trust:</strong> you can't take the access back from the app. To cut it off, you have to change the passwords of the devices and accounts.</li>
   <li>If you have connected accounts, the app asks whether to include them: <em>With my accounts</em> or <em>Without my accounts</em>.</li>
-  <li>Routines arrive turned off, so they don't run twice. Each person turns on the ones they want on their phone.</li>
+  <li>Routines arrive turned off, so they don't run twice. Each person turns on the ones they want on their phone. Without a hub, each phone runs its own routines: if both of you turn on the same one, it runs twice. To have it run once, in one place, use a hub (below).</li>
+  <li>Learned remotes travel too, radio ones included: whoever gets the invitation can open the gate from their phone (it still asks to confirm).</li>
   <li>The invitation travels encrypted: DoSync's server can't read it, and deletes it as soon as it's used, or after 7 days.</li>
   <li>Each invitation works for <strong>one person</strong>. For someone else, create another.</li>
   <li>It's a copy: if you later add a device, send a new invitation, or use a hub (below).</li>
@@ -624,6 +635,15 @@ GUIDES_MORE = [
 
 <h2>Which one?</h2>
 <p>For a partner or flatmate who just wants to turn things on and off: the invitation is enough. For a family that wants to control the house from outside, or routines that never miss: the hub.</p>
+
+<h2>Handing the home over to someone</h2>
+<p>If you're moving out, selling or renting the place, and someone else takes over:</p>
+<ol class="steps">
+  <li>Send them an invitation (Option 1). When you create it, the app reminds you that the routines reach them turned off.</li>
+  <li>Turn your routines off, and tell them to turn theirs on in <em>Routines</em>.</li>
+  <li>With a hub: from your phone, <em>Settings → DoSync hub → <strong>Link another phone</strong></em>, choose <em>Owner</em> and show them the QR. Once their phone is linked, on yours tap <strong>Unlink the hub</strong>: your routines stop running on the hub.</li>
+  <li>Then you can delete that home from your phone. Change the passwords of the accounts you included in the invitation, if they were yours.</li>
+</ol>
 ''',
     },
     'es': {
@@ -644,7 +664,8 @@ GUIDES_MORE = [
 <ul>
   <li><strong>Invita solo a gente de confianza:</strong> después no se le puede quitar el acceso desde la app. Para cortarlo hay que cambiar las contraseñas de los aparatos y de las cuentas.</li>
   <li>Si tienes cuentas conectadas, la app pregunta si las incluyes: <em>Con mis cuentas</em> o <em>Sin mis cuentas</em>.</li>
-  <li>Las rutinas llegan apagadas, para que no corran dos veces. Cada uno prende las que quiera en su teléfono.</li>
+  <li>Las rutinas llegan apagadas, para que no corran dos veces. Cada uno prende las que quiera en su teléfono. Sin hub, cada teléfono corre sus rutinas: si los dos prenden la misma, corre dos veces. Para que corra una sola vez, en un solo lugar, el hub (abajo).</li>
+  <li>También viajan los controles remotos aprendidos, los de radio incluidos: quien reciba la invitación puede abrir el portón desde su teléfono (igual le pide confirmar).</li>
   <li>La invitación viaja cifrada: el servidor de DoSync no puede leerla y la borra apenas se usa, o a los 7 días.</li>
   <li>Cada invitación sirve para <strong>una sola persona</strong>. Para otra, crea otra.</li>
   <li>Es una copia: si después agregas un aparato, manda una invitación nueva, o usa un hub (abajo).</li>
@@ -661,6 +682,15 @@ GUIDES_MORE = [
 
 <h2>¿Cuál conviene?</h2>
 <p>Para tu pareja o alguien con quien vives, que solo quiere prender y apagar cosas: alcanza con la invitación. Para una familia que quiere manejar la casa desde afuera, o rutinas que no fallen nunca: el hub.</p>
+
+<h2>Dejarle la casa a otra persona</h2>
+<p>Si te mudas, vendes o alquilas el lugar, y otra persona se queda con la casa:</p>
+<ol class="steps">
+  <li>Mándale una invitación (opción 1). Al crearla, la app te recuerda que las rutinas le llegan apagadas.</li>
+  <li>Apaga tus rutinas y dile que prenda las suyas en <em>Rutinas</em>.</li>
+  <li>Con un hub: desde tu teléfono, <em>Ajustes → Hub DoSync → <strong>Vincular otro teléfono</strong></em>, elige <em>Dueño</em> y muéstrale el QR. Cuando su teléfono quede vinculado, en el tuyo toca <strong>Desvincular el hub</strong>: tus rutinas dejan de correr en el hub.</li>
+  <li>Después puedes borrar ese hogar de tu teléfono. Si en la invitación iban cuentas tuyas, cámbiales la contraseña.</li>
+</ol>
 ''',
     },
   },
@@ -694,6 +724,12 @@ GUIDES_MORE = [
   <li>Choose a password (8 characters or more) and tap <em>Create and share</em>. You get a text that starts with DOSYNC, encrypted with that password: save it in a document or email it to yourself. It's a long text: check that it isn't cut off.</li>
   <li><strong>Keep the password.</strong> Without it the backup can't be opened, not even by us.</li>
 </ol>
+
+<h2>Automatic copies: go back to how it was</h2>
+<p>Besides that, the phone keeps copies on its own: before each app update, before a change, and one a day. The last 5 are kept. If something went wrong, open <em>Settings → Homes → <strong>Go back to how it was</strong></em>, pick one and tap <strong>Go back</strong>: that home's devices, scenes and routines go back to how they were. What you have now is saved too, in case you change your mind.</p>
+<p>Those copies are encrypted with a key that never leaves the phone, so they're for going back on that phone. To move your home to another phone, use the backup with a password.</p>
+<p>A DoSync hub keeps its own copies, with the same rules. To see them and go back to one, on the hub: <code>sudo dosync-hub volver</code></p>
+<!--voice-video:backups-->
 
 <h2>Move to a new phone</h2>
 <p>On the new phone, install DoSync and go to <em>Settings → Homes → Move this home to another phone → <strong>Restore</strong></em>, paste the text and type the password. It replaces that phone's devices, scenes and routines with the backup's, accounts included.</p>
@@ -729,6 +765,12 @@ GUIDES_MORE = [
   <li>Elige una contraseña (8 caracteres o más) y toca <em>Crear y compartir</em>. Te queda un texto que empieza con DOSYNC, cifrado con esa contraseña: guárdalo en un documento o mándatelo por correo. Es un texto largo: revisa que no se corte.</li>
   <li><strong>Guarda la contraseña.</strong> Sin ella el respaldo no se puede abrir, ni siquiera nosotros.</li>
 </ol>
+
+<h2>Copias automáticas: volver a como estaba</h2>
+<p>Además, el teléfono guarda copias solo: antes de cada actualización de la app, antes de un cambio y una por día. Quedan las últimas 5. Si algo salió mal, abre <em>Ajustes → Hogares → <strong>Volver a como estaba</strong></em>, elige una y toca <strong>Volver atrás</strong>: los aparatos, escenas y rutinas de ese hogar vuelven a como estaban. Lo de ahora también queda guardado, por si te arrepientes.</p>
+<p>Esas copias van cifradas con una clave que no sale del teléfono, así que sirven para volver atrás en él. Para llevar tu casa a otro teléfono, usa el respaldo con contraseña.</p>
+<p>Un hub DoSync guarda sus propias copias, con las mismas reglas. Para verlas y volver a una, en el hub: <code>sudo dosync-hub volver</code></p>
+<!--voice-video:backups-->
 
 <h2>Pasar todo a un teléfono nuevo</h2>
 <p>En el teléfono nuevo, instala DoSync y ve a <em>Ajustes → Hogares → Llevar este hogar a otro teléfono → <strong>Restaurar</strong></em>, pega el texto y escribe la contraseña. Reemplaza los aparatos, escenas y rutinas de ese teléfono por los del respaldo, cuentas incluidas.</p>

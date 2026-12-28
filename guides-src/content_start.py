@@ -255,7 +255,7 @@ GUIDES_START = [
 
 <h2>Before anything happens: two minutes</h2>
 <ul>
-  <li><strong>A backup:</strong> <em>Settings → Homes → Move this home to another phone → Create backup</em>. Save the text and the password somewhere other than the phone. One per home. <a href="../several-homes-and-backup/">Step by step</a>.</li>
+  <li><strong>A backup:</strong> <em>Settings → Homes → Move this home to another phone → Create backup</em>. Save the text and the password somewhere other than the phone. One per home. The copies the phone saves on its own aren't enough: they stay on it. <a href="../several-homes-and-backup/">Step by step</a>.</li>
   <li><strong>The app lock:</strong> <em>Settings → Security</em>. With your fingerprint or a PIN, whoever finds your phone unlocked can't control your home. <a href="../widget-quick-settings-app-lock/">How it works</a>.</li>
 </ul>
 
@@ -302,7 +302,7 @@ GUIDES_START = [
 
 <h2>Antes de que pase algo: dos minutos</h2>
 <ul>
-  <li><strong>Un respaldo:</strong> <em>Ajustes → Hogares → Llevar este hogar a otro teléfono → Crear respaldo</em>. Guarda el texto y la contraseña en otro lado que no sea el teléfono. Uno por hogar. <a href="../varias-casas-y-respaldo/">Paso a paso</a>.</li>
+  <li><strong>Un respaldo:</strong> <em>Ajustes → Hogares → Llevar este hogar a otro teléfono → Crear respaldo</em>. Guarda el texto y la contraseña en otro lado que no sea el teléfono. Uno por hogar. Las copias que el teléfono guarda solo no alcanzan: se quedan en él. <a href="../varias-casas-y-respaldo/">Paso a paso</a>.</li>
   <li><strong>El bloqueo de la app:</strong> <em>Ajustes → Seguridad</em>. Con tu huella o un PIN, quien encuentre tu teléfono desbloqueado no puede manejar tu casa. <a href="../widget-ajustes-rapidos-y-bloqueo/">Cómo funciona</a>.</li>
 </ul>
 

@@ -48,7 +48,7 @@ GUIDES_IR = [
   <li><strong>Wi-Fi bulbs</strong> (WiZ, Tuya/Smart Life): the cheapest way to start, no hub needed.</li>
   <li><strong>A Wi-Fi plug</strong> (Shelly, Tapo): turns a "dumb" device smart, like a floor lamp or a fan.</li>
   <li><strong>A Broadlink</strong>, if your phone has no infrared: one small box covers every remote in the room. <a href="../broadlink-learn-any-remote/">Broadlink guide</a>.</li>
-  <li><strong>Door, motion or temperature sensors</strong>, when you want routines that react: Zigbee through Zigbee2MQTT, Shelly BLU or SwitchBot. <a href="../door-motion-temperature-sensors/">Sensors guide</a>.</li>
+  <li><strong>Door, motion or temperature sensors</strong>, when you want routines that react: Zigbee (with a USB adapter on the DoSync hub, or Zigbee2MQTT), Shelly BLU or SwitchBot. <a href="../door-motion-temperature-sensors/">Sensors guide</a>.</li>
 </ul>
 <p>Before buying, type the brand in the app, under "Which brand is it?" on the Devices screen: it tells you whether it works and how it connects.</p>
 
@@ -96,7 +96,7 @@ GUIDES_IR = [
   <li><strong>Lámparas WiFi</strong> (WiZ, Tuya/Smart Life): la forma más barata de empezar, sin hub.</li>
   <li><strong>Un enchufe WiFi</strong> (Shelly, Tapo): vuelve inteligente un aparato "tonto", como una lámpara de pie o un ventilador.</li>
   <li><strong>Un Broadlink</strong>, si tu celular no tiene infrarrojo: una cajita cubre todos los controles del cuarto. <a href="../broadlink-aprender-cualquier-control/">Guía de Broadlink</a>.</li>
-  <li><strong>Sensores de puerta, movimiento o temperatura</strong>, cuando quieras rutinas que reaccionen: Zigbee con Zigbee2MQTT, Shelly BLU o SwitchBot. <a href="../sensores-puerta-movimiento-temperatura/">Guía de sensores</a>.</li>
+  <li><strong>Sensores de puerta, movimiento o temperatura</strong>, cuando quieras rutinas que reaccionen: Zigbee (con un adaptador USB en el hub DoSync, o Zigbee2MQTT), Shelly BLU o SwitchBot. <a href="../sensores-puerta-movimiento-temperatura/">Guía de sensores</a>.</li>
 </ul>
 <p>Antes de comprar, escribe la marca en la app, en "¿Qué marca es?" de la pantalla de aparatos: te dice si funciona y cómo se conecta.</p>
 
@@ -293,7 +293,7 @@ GUIDES_IR = [
       'desc': "No infrared on your phone? A Broadlink RM covers the TV, the AC and the fan from anywhere in the house, learns buttons from the original remote, and works with DoSync without its app.",
       'minutes': 2,
       'body': '''
-<p class="lead">A Broadlink RM (RM4 mini, RM4 pro and similar) is a small box that sends infrared over Wi-Fi. It's the answer when your phone has no emitter, when you want to control a device from another room, or when you want to teach it buttons from a remote that isn't in any library.</p>
+<p class="lead">A Broadlink RM (RM4 mini, RM4 pro and similar) is a small box that sends infrared over Wi-Fi (and, the Pro models, radio for gates and blinds). It's the answer when your phone has no emitter, when you want to control a device from another room, or when you want to teach it buttons from a remote that isn't in any library.</p>
 
 <h2>Why a Broadlink</h2>
 <ul>
@@ -313,7 +313,19 @@ GUIDES_IR = [
 
 <h2>Learning a remote</h2>
 <p>Create the remote and open its card under <em>My devices</em>. Each button has <strong>Learn</strong>: tap it, point the original remote at the Broadlink and press that button. You can teach: on, off, volume, mute and channels for TVs; on, off, volume and mute for audio; on, off and each temperature for ACs; on and off for anything else. If you already have codes (Pronto or Broadlink format), use <strong>Paste</strong> instead.</p>
-<p class="note">If it says "Not an infrared code (radio frequency?)", that remote uses radio, not light: some blinds, gates and fans do. DoSync only uses infrared codes.</p>
+<h2>Radio remotes: gates and blinds</h2>
+<p>Many gates, garage doors, blinds and awnings use a radio remote (433 or 315 MHz), not infrared. A Broadlink with radio (RM Pro, RM4 Pro) learns those too:</p>
+<ol class="steps">
+  <li>In <em>Add infrared remote</em>, choose <em>Gate</em> or <em>Blind</em> and, under <em>The signal goes out through</em>, the Broadlink.</li>
+  <li>On its card, tap <strong>Learn</strong> next to <em>Open</em>, and <strong>hold</strong> the remote's button close to the Broadlink until it says it found it. Then let go and press it once more. Do the same with <em>Close</em>.</li>
+  <li>Tap <strong>Test</strong>.</li>
+</ol>
+<ul>
+  <li>The same <strong>Learn</strong> button works for infrared and radio: you don't have to choose.</li>
+  <li>If your remote has a single button that opens and closes, the app notices: "open" and "close" toggle, and a gate shows one button, <em>Operate</em>.</li>
+  <li>Opening a gate always asks to confirm, as with any gate.</li>
+  <li>Some remotes change their code on every press (rolling code), common in modern gates and cars. Those can't be copied: the app tells you when it looks like one.</li>
+</ul>
 
 <h2>Good to know</h2>
 <ul>
@@ -331,7 +343,7 @@ GUIDES_IR = [
       'desc': '¿Tu celular no tiene infrarrojo? Un Broadlink RM cubre la tele, el aire y el ventilador desde cualquier parte de la casa, aprende botones del control original y funciona con DoSync sin su app.',
       'minutes': 2,
       'body': '''
-<p class="lead">Un Broadlink RM (RM4 mini, RM4 pro y similares) es una cajita que manda infrarrojo por WiFi. Es la respuesta cuando tu celular no tiene emisor, cuando quieres manejar un aparato desde otro cuarto, o cuando quieres enseñarle botones de un control que no está en ninguna biblioteca.</p>
+<p class="lead">Un Broadlink RM (RM4 mini, RM4 pro y similares) es una cajita que manda infrarrojo por WiFi (y los Pro, también radio para portones y persianas). Es la respuesta cuando tu celular no tiene emisor, cuando quieres manejar un aparato desde otro cuarto, o cuando quieres enseñarle botones de un control que no está en ninguna biblioteca.</p>
 
 <h2>Por qué un Broadlink</h2>
 <ul>
@@ -351,7 +363,19 @@ GUIDES_IR = [
 
 <h2>Aprender un control</h2>
 <p>Crea el control y abre su tarjeta en <em>Mis aparatos</em>. Cada botón tiene <strong>Aprender</strong>: lo tocas, apuntas el control original al Broadlink y aprietas ese botón. Se pueden enseñar: prender, apagar, volumen, silencio y canales en las teles; prender, apagar, volumen y silencio en el audio; prender, apagar y cada temperatura en los aires; prender y apagar en todo lo demás. Si ya tienes los códigos (en formato Pronto o Broadlink), usa <strong>Pegar</strong>.</p>
-<p class="note">Si dice "No es un código infrarrojo (¿radiofrecuencia?)", ese control usa radio, no luz: pasa con algunas persianas, portones y ventiladores. DoSync solo usa códigos infrarrojos.</p>
+<h2>Controles de radio: portones y persianas</h2>
+<p>Muchos portones, garajes, persianas y toldos usan un control de radio (433 o 315 MHz), no infrarrojo. Un Broadlink con radio (RM Pro, RM4 Pro) también los aprende:</p>
+<ol class="steps">
+  <li>En <em>Agregar control infrarrojo</em>, elige <em>Portón</em> o <em>Persiana</em> y, en <em>La señal sale por</em>, el Broadlink.</li>
+  <li>En su tarjeta, toca <strong>Aprender</strong> al lado de <em>Abrir</em> y <strong>mantén apretado</strong> el botón del control cerca del Broadlink hasta que diga que lo encontró. Después suéltalo y apriétalo una vez más. Lo mismo con <em>Cerrar</em>.</li>
+  <li>Toca <strong>Probar</strong>.</li>
+</ol>
+<ul>
+  <li>El mismo botón <strong>Aprender</strong> sirve para infrarrojo y para radio: no hace falta elegir.</li>
+  <li>Si tu control tiene un solo botón que abre y cierra, la app se da cuenta: "abrir" y "cerrar" alternan, y un portón muestra un solo botón, <em>Accionar</em>.</li>
+  <li>Abrir un portón siempre pide confirmación, como cualquier portón.</li>
+  <li>Algunos controles cambian el código en cada apretada (código variable o rolling code), algo común en portones modernos y autos. Esos no se pueden copiar: la app te avisa cuando parece uno así.</li>
+</ul>
 
 <h2>Bueno saber</h2>
 <ul>

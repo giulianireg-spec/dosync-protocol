@@ -112,7 +112,7 @@ T = {
          'path_total': 'min in all', 'step': 'Step {n} of {total}', 'next': 'Next step', 'then': 'What next',
          'help_h': 'Something not working?', 'help_p': 'What to check first when a device does not show up, a routine did not run or the app did not understand you.',
          'help_btn': 'Problems and fixes', 'topics': 'Topics', 'start_sec': 'Start here', 'related': 'You may also need',
-         'see_all': 'See all the guides', 'video': 'How it looks in the app (no sound)',
+         'see_all': 'See all the guides', 'video': 'How it looks in the app (no sound)', 'voice_video': 'How it works (with voice)',
          'video_alt': 'Video: {title}. Your browser can\'t play it here: <a href="{src}">download it</a>.', 'lead': 'How to run your home with DoSync, step by step. Start with the first five; the rest you read when you need them.'},
   'es': {'protocol': 'Protocolo', 'concepts': 'Conceptos', 'guides': 'Guías', 'guide': 'Guía', 'min': 'min de lectura',
          'all': 'Todas las guías', 'more': 'Más guías', 'skip': 'Ir al contenido',
@@ -125,7 +125,7 @@ T = {
          'path_total': 'min en total', 'step': 'Paso {n} de {total}', 'next': 'Siguiente paso', 'then': 'Y después',
          'help_h': '¿Algo no funciona?', 'help_p': 'Qué revisar primero cuando un aparato no aparece, una rutina no corrió o la app no te entendió.',
          'help_btn': 'Problemas y soluciones', 'topics': 'Temas', 'start_sec': 'Empieza aquí', 'related': 'Te puede servir',
-         'see_all': 'Ver todas las guías', 'video': 'Así se ve en la app (sin sonido)',
+         'see_all': 'Ver todas las guías', 'video': 'Así se ve en la app (sin sonido)', 'voice_video': 'Cómo funciona (con voz)',
          'video_alt': 'Video: {title}. Tu navegador no puede mostrarlo aquí: <a href="{src}">descárgalo</a>.', 'lead': 'Cómo manejar tu casa con DoSync, paso a paso. Empieza por las cinco primeras; las demás, cuando las necesites.'},
 }
 
@@ -383,6 +383,17 @@ def guide_page(g, lang):
         # Right after the lead paragraph: what the guide is about, then what it looks like.
         cut = body.index('</p>') + len('</p>') if body.startswith('<p class="lead">') else 0
         body = body[:cut] + '\n' + demo + body[cut:].lstrip('\n')
+    # A video with voice where the text asks for one, <!--voice-video:name-->: guides/video/<key>-<name>-<lang>.mp4
+    # (the backups one, 27/12/2026). Not muted, unlike the demos. Without the file, nothing.
+    def voice(m):
+        name = f'{key}-{m.group(1)}-{lang}'
+        if not os.path.exists(os.path.join(VIDEO, name + '.mp4')):
+            return ''
+        src, poster = f'/guides/video/{name}.mp4', f'/guides/video/{name}.jpg'
+        return (f'<figure class="demo"><video controls playsinline preload="none" width="720" height="1280" poster="{poster}">'
+                f'<source src="{src}" type="video/mp4">{t["video_alt"].format(title=html.escape(d["short"]), src=src)}</video>'
+                f'<figcaption>{t["voice_video"]}</figcaption></figure>')
+    body = re.sub(r'<!--voice-video:([a-z0-9-]+)-->', voice, body)
     return (head(lang, f'{d["title"]} · DoSync', d['desc'], url, [('en', en_url), ('es', es_url)], extra)
             + nav(lang, switch) + f'''<main id="main" class="wrap">
 <p class="crumbs">{crumb}</p>

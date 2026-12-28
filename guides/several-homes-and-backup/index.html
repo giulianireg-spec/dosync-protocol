@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Several homes in one app, and how to back up your smart home", "description": "Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-23", "mainEntityOfPage": "https://dosync.dev/guides/several-homes-and-backup/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Several homes and backups", "description": "Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/homes-en.jpg", "contentUrl": "https://dosync.dev/guides/video/homes-en.mp4", "uploadDate": "2026-12-23"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Several homes in one app, and how to back up your smart home", "description": "Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-27", "mainEntityOfPage": "https://dosync.dev/guides/several-homes-and-backup/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Several homes and backups", "description": "Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/homes-en.jpg", "contentUrl": "https://dosync.dev/guides/video/homes-en.mp4", "uploadDate": "2026-12-27"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -61,6 +61,12 @@
   <li>Choose a password (8 characters or more) and tap <em>Create and share</em>. You get a text that starts with DOSYNC, encrypted with that password: save it in a document or email it to yourself. It's a long text: check that it isn't cut off.</li>
   <li><strong>Keep the password.</strong> Without it the backup can't be opened, not even by us.</li>
 </ol>
+
+<h2>Automatic copies: go back to how it was</h2>
+<p>Besides that, the phone keeps copies on its own: before each app update, before a change, and one a day. The last 5 are kept. If something went wrong, open <em>Settings → Homes → <strong>Go back to how it was</strong></em>, pick one and tap <strong>Go back</strong>: that home's devices, scenes and routines go back to how they were. What you have now is saved too, in case you change your mind.</p>
+<p>Those copies are encrypted with a key that never leaves the phone, so they're for going back on that phone. To move your home to another phone, use the backup with a password.</p>
+<p>A DoSync hub keeps its own copies, with the same rules. To see them and go back to one, on the hub: <code>sudo dosync-hub volver</code></p>
+<figure class="demo"><video controls playsinline preload="none" width="720" height="1280" poster="/guides/video/homes-backups-en.jpg"><source src="/guides/video/homes-backups-en.mp4" type="video/mp4">Video: Several homes and backups. Your browser can't play it here: <a href="/guides/video/homes-backups-en.mp4">download it</a>.</video><figcaption>How it works (with voice)</figcaption></figure>
 
 <h2>Move to a new phone</h2>
 <p>On the new phone, install DoSync and go to <em>Settings → Homes → Move this home to another phone → <strong>Restore</strong></em>, paste the text and type the password. It replaces that phone's devices, scenes and routines with the backup's, accounts included.</p>
