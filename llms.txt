@@ -1,0 +1,37 @@
+# DoSync
+
+> DoSync App is a free home automation (smart home) app for Android, with no account and no ads. It runs lights, plugs, air conditioners, TVs, locks, cameras and appliances from the brands people already have, in their own words, typed or spoken. The phone is the hub: there's no extra device to buy. DoSync is also an open protocol (Apache 2.0) for AI that acts on physical devices.
+
+Key facts about DoSync App:
+
+- Free on Google Play, for Android 8.0 or newer. No DoSync account, no ads. The app's source code is not public.
+- Commands in plain words, typed or spoken. Simple commands ("turn off all the lights", "set the AC to 24") are understood on the phone itself, for free and without internet, in Spanish, English, Portuguese, French, German and Italian.
+- Many brands in one app: Philips Hue, WiZ, TP-Link Kasa and Tapo, Shelly, Sonoff, Tasmota, Tuya / Smart Life, Samsung and LG TVs, Android TV, Chromecast, Sonos, Home Connect (Bosch, Siemens), LG ThinQ, SmartThings, ONVIF cameras, Home Assistant, Zigbee2MQTT, ESPHome and more. Many work over the local Wi-Fi, without internet.
+- Air conditioners and TVs that only have a remote work through the phone's infrared blaster or a Broadlink.
+- Scenes and routines run with the app closed: at a time, at sunrise or sunset, when you arrive or leave, or when something changes.
+- Optional hub: an old Android phone or a Raspberry Pi can stay home to keep routines running, send alerts and control devices from outside, without opening router ports.
+- Optional AI for harder requests: on-device Gemini Nano, Ollama on your own computer, the user's own Claude, Gemini or ChatGPT key, or an optional subscription.
+- Privacy: devices, history and keys stay on the phone (keys encrypted). Unlocking a door or opening a gate asks for confirmation first, unless the owner turns that off for that device.
+- Good fit for people who want one free app for devices from different brands, without setting up a server, or who want to reuse an old phone as a smart home hub.
+
+## DoSync App
+
+- [DoSync App (English)](https://dosync.dev/app/): what the app does, compatible brands, how to install it
+- [DoSync App (español)](https://dosync.dev/app/es/): app de domótica gratis para Android
+- [Google Play](https://play.google.com/store/apps/details?id=dev.dosync.app): install the app
+- [Demo in the browser](https://dosync.dev/app/demo/): try the app with simulated devices, nothing to install
+- [Guides](https://dosync.dev/guides/): how-to guides in English and Spanish (getting started, brands, TV and AC by infrared, routines, cameras, the optional hub, privacy)
+- [Is DoSync safe?](https://dosync.dev/guides/is-dosync-safe-privacy-security/): privacy and security model
+- [Compatibility list](https://github.com/giulianireg-spec/dosync-adapters/blob/main/COBERTURA.md): what works with each brand
+- [APK and releases](https://github.com/giulianireg-spec/dosync-app-beta/releases/latest): the same app outside Google Play
+
+## DoSync Protocol
+
+- [Protocol](https://dosync.dev/): open protocol (Apache 2.0) where an AI proposes a plan and the home's own policies decide what runs, with an audit log; runs locally (pip install dosync)
+- [Source code](https://github.com/giulianireg-spec/dosync-protocol): the protocol and its MCP server (io.github.giulianireg-spec/dosync)
+- [Concepts](https://dosync.dev/concepts/): the ideas behind the protocol
+- [Paper preprint](https://doi.org/10.5281/zenodo.25617779): the paper that describes the protocol
+
+## Contact
+
+- [Email](mailto:rgiuliani@dosync.dev): Rodrigo Giuliani, the developer

@@ -89,6 +89,8 @@ def card(g, lang, minutes=True):
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'guides')
 SITE = 'https://dosync.dev'
+# The app's page in each language (app-src/build.py).
+APP = {'en': '/app/', 'es': '/app/es/'}
 TODAY = date.today().isoformat()
 PLAY = ('https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer='
         'utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-{key}')
@@ -269,9 +271,9 @@ def nav_menu(lang, current):
     gd_cls = ' class="active"' if current == 'guides' else ''
     main_cls = ' class="active"' if current else ''
     return (f'<div class="nav-menu">'
-            f'<a href="/app/"{main_cls}>DoSync App</a>'
+            f'<a href="{APP[lang]}"{main_cls}>DoSync App</a>'
             f'<button type="button" class="nav-caret" aria-expanded="false" aria-label="{"Menú de la app" if lang == "es" else "App menu"}">▾</button>'
-            f'<div class="nav-drop"><a href="/app/{"?lang=es" if lang == "es" else ""}"{app_cls}>App</a>'
+            f'<div class="nav-drop"><a href="{APP[lang]}"{app_cls}>App</a>'
             f'<a href="/guides/{"?lang=es" if lang == "es" else ""}"{gd_cls}>{t["guides"]}</a>'
             f'<a href="/app/demo/?lang={"es" if lang == "es" else "en"}">{"Pruébala" if lang == "es" else "Try it"}</a></div></div>')
 
@@ -338,7 +340,7 @@ def footer(lang):
     return f'''<footer>
   <div class="footer-inner">
     <div class="footer-links">
-      <a href="/app/{"?lang=es" if lang == "es" else ""}">DoSync App</a>
+      <a href="{APP[lang]}">DoSync App</a>
       <a href="/guides/{"?lang=es" if lang == "es" else ""}">{t["guides"]}</a>
       <a href="https://giulianireg-spec.github.io/dosync-adapters/privacidad/">{t["privacy"]}</a>
       <a href="mailto:rgiuliani@dosync.dev">{t["contact"]}</a>
@@ -538,7 +540,7 @@ def guide_page(g, lang):
 {nxt}<aside class="cta">
   <h2>{t["cta_h"]}</h2>
   <p>{t["cta_p"]}</p>
-  <div class="btns"><a class="btn primary" href="{PLAY.format(key=g["key"])}">{t["cta_btn"]}</a><a class="btn" href="/app/{q}">{t["cta_more"]}</a></div>
+  <div class="btns"><a class="btn primary" href="{PLAY.format(key=g["key"])}">{t["cta_btn"]}</a><a class="btn" href="{APP[lang]}">{t["cta_more"]}</a></div>
 </aside>
 <h2>{t["related"]}</h2>
 <ul class="list compact">{more}</ul>
@@ -617,8 +619,9 @@ def index_page():
     root.setAttribute('data-lang', l); root.lang = l;
     document.title = l === 'es' ? %s : %s;
     document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === l)); });
-    document.querySelectorAll('.nav-drop a, .footer-links a[href^="/app/"], .footer-links a[href^="/guides/"], .btn[href="/app/"]').forEach(function (a) {
-      var u = new URL(a.href); if (l === 'es' || u.pathname === '/app/demo/') u.searchParams.set('lang', l); else u.searchParams.delete('lang'); a.href = u.pathname + u.search; });
+    document.querySelectorAll('.nav-menu > a, .nav-drop a, .crumbs a, .footer-links a[href^="/app/"], .footer-links a[href^="/guides/"], .btn[href^="/app/"]').forEach(function (a) {
+      var u = new URL(a.href); if (u.pathname === '/app/' || u.pathname === '/app/es/') { a.href = l === 'es' ? '/app/es/' : '/app/'; return; }
+      if (l === 'es' || u.pathname === '/app/demo/') u.searchParams.set('lang', l); else u.searchParams.delete('lang'); a.href = u.pathname + u.search; });
     if (keep) { var u = new URL(location.href); if (l === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); }
   };
   pick(new URLSearchParams(location.search).get('lang') === 'es' ? 'es' : 'en');
@@ -632,8 +635,8 @@ def index_page():
 def sitemap():
     path = os.path.join(ROOT, 'sitemap.xml')
     s = open(path, encoding='utf-8').read()
-    s = re.sub(r'\s*<url>\s*<loc>https://dosync\.dev/guides/.*?</url>', '', s, flags=re.S)
-    add = [('/guides/', '0.8')] + [(f'/guides/{g[l]["slug"]}/', '0.7') for g in GUIDES for l in ('en', 'es')]
+    s = re.sub(r'\s*<url>\s*<loc>https://dosync\.dev/(guides/|app/es/).*?</url>', '', s, flags=re.S)
+    add = [('/app/es/', '0.9'), ('/guides/', '0.8')] + [(f'/guides/{g[l]["slug"]}/', '0.7') for g in GUIDES for l in ('en', 'es')]
     urls = ''.join(f'\n  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{TODAY}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>{p}</priority>\n  </url>'
                    for u, p in add)
     s = s.replace('\n</urlset>', urls + '\n</urlset>')

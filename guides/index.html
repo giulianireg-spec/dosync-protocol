@@ -82,8 +82,9 @@
     root.setAttribute('data-lang', l); root.lang = l;
     document.title = l === 'es' ? "Gu\u00edas de DoSync: casa inteligente con tu tel\u00e9fono como hub" : "DoSync guides: smart home with your phone as the hub";
     document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === l)); });
-    document.querySelectorAll('.nav-drop a, .footer-links a[href^="/app/"], .footer-links a[href^="/guides/"], .btn[href="/app/"]').forEach(function (a) {
-      var u = new URL(a.href); if (l === 'es' || u.pathname === '/app/demo/') u.searchParams.set('lang', l); else u.searchParams.delete('lang'); a.href = u.pathname + u.search; });
+    document.querySelectorAll('.nav-menu > a, .nav-drop a, .crumbs a, .footer-links a[href^="/app/"], .footer-links a[href^="/guides/"], .btn[href^="/app/"]').forEach(function (a) {
+      var u = new URL(a.href); if (u.pathname === '/app/' || u.pathname === '/app/es/') { a.href = l === 'es' ? '/app/es/' : '/app/'; return; }
+      if (l === 'es' || u.pathname === '/app/demo/') u.searchParams.set('lang', l); else u.searchParams.delete('lang'); a.href = u.pathname + u.search; });
     if (keep) { var u = new URL(location.href); if (l === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); }
   };
   pick(new URLSearchParams(location.search).get('lang') === 'es' ? 'es' : 'en');
