@@ -348,6 +348,9 @@ GUIDES_HELP = [
 <h3>Zigbee: the most variety and the best battery life</h3>
 <p>Aqara, Sonoff, IKEA, Tuya Zigbee and many more. You need a USB Zigbee adapter plugged into a <a href="../dosync-hub-raspberry-pi/">DoSync hub on a Raspberry Pi or a computer</a>: in <em>Settings → DoSync hub</em>, tap <em>Use the Zigbee dongle</em> and then <em>Add Zigbee devices</em>. If you already use Zigbee2MQTT, that works too: <em>Settings → Accounts → Zigbee2MQTT</em>, with the IP of your MQTT broker.</p>
 
+<h3>Z-Wave</h3>
+<p>Door, motion, water, temperature and humidity sensors with Z-Wave work with a USB Z-Wave stick plugged into a <a href="../dosync-hub-raspberry-pi/">DoSync hub on a Raspberry Pi or a computer</a>: in <em>Settings → DoSync hub</em>, tap <em>Use the Z-Wave stick</em> and then <em>Add Z-Wave devices</em>.</p>
+
 <h3>Already have Home Assistant?</h3>
 <p>All the sensors you have there come along: <a href="../connect-home-assistant-to-dosync/">how to connect it</a>.</p>
 
@@ -402,6 +405,9 @@ GUIDES_HELP = [
 <h3>Zigbee: más variedad y la pila dura más</h3>
 <p>Aqara, Sonoff, IKEA, Tuya Zigbee y muchos más. Necesitas un adaptador Zigbee USB enchufado a un <a href="../hub-dosync-raspberry-pi/">hub DoSync en una Raspberry Pi o una computadora</a>: en <em>Ajustes → Hub DoSync</em>, toca <em>Usar el dongle Zigbee</em> y después <em>Sumar aparatos Zigbee</em>. Si ya usas Zigbee2MQTT, también sirve: <em>Ajustes → Cuentas → Zigbee2MQTT</em>, con la IP de tu broker MQTT.</p>
 
+<h3>Z-Wave</h3>
+<p>Los sensores de puerta, movimiento, agua, temperatura y humedad con Z-Wave funcionan con un stick Z-Wave USB enchufado a un <a href="../hub-dosync-raspberry-pi/">hub DoSync en una Raspberry Pi o una computadora</a>: en <em>Ajustes → Hub DoSync</em>, toca <em>Usar el stick Z-Wave</em> y después <em>Sumar aparatos Z-Wave</em>.</p>
+
 <h3>¿Ya tienes Home Assistant?</h3>
 <p>Vienen todos los sensores que tengas ahí: <a href="../conectar-home-assistant-a-dosync/">cómo conectarlo</a>.</p>
 
@@ -451,7 +457,7 @@ GUIDES_HELP = [
 
 <h2>Which ones you can connect</h2>
 <ul>
-  <li><strong>Locks:</strong> Nuki, tedee, SwitchBot, and the ones you have in Home Assistant, SmartThings or Zigbee2MQTT.</li>
+  <li><strong>Locks:</strong> Nuki, tedee, SwitchBot, the Z-Wave ones with a stick on the <a href="../dosync-hub-raspberry-pi/">DoSync hub</a>, and the ones you have in Home Assistant, SmartThings or Zigbee2MQTT.</li>
   <li><strong>Garage doors and gates:</strong> Tailwind, Somfy TaHoma, any motor you control with a relay (Shelly, Sonoff, Tasmota, Smart Life), and the ones with a radio remote, through a Broadlink with radio: <a href="../broadlink-learn-any-remote/">how to teach it the remote</a>.</li>
 </ul>
 <p>Look up the brand (Nuki, Shelly, Sonoff…) in <em>Devices → Add a device</em>.</p>
@@ -505,7 +511,7 @@ GUIDES_HELP = [
 
 <h2>Cuáles puedes conectar</h2>
 <ul>
-  <li><strong>Cerraduras:</strong> Nuki, tedee, SwitchBot, y las que tengas en Home Assistant, SmartThings o Zigbee2MQTT.</li>
+  <li><strong>Cerraduras:</strong> Nuki, tedee, SwitchBot, las Z-Wave con un stick en el <a href="../hub-dosync-raspberry-pi/">hub DoSync</a>, y las que tengas en Home Assistant, SmartThings o Zigbee2MQTT.</li>
   <li><strong>Portones y garages:</strong> Tailwind, Somfy TaHoma, cualquier motor que manejes con un relé (Shelly, Sonoff, Tasmota, Smart Life), y los de control remoto de radio, con un Broadlink con radio: <a href="../broadlink-aprender-cualquier-control/">cómo enseñarle el control</a>.</li>
 </ul>
 <p>Busca la marca (Nuki, Shelly, Sonoff…) en <em>Aparatos → Agregar un aparato</em>.</p>
@@ -651,7 +657,7 @@ GUIDES_HELP = [
 <div class="compare">
   <div class="card"><h3>Raspberry Pi or computer</h3><ul>
     <li>Always on, connected by cable if you want</li>
-    <li>Controls <strong>Matter</strong> devices over Wi-Fi directly, and <strong>Zigbee</strong> with a USB adapter</li>
+    <li>Controls <strong>Matter</strong> devices over Wi-Fi directly, and <strong>Zigbee</strong> or <strong>Z-Wave</strong> with a USB adapter</li>
     <li>Installed with one command in the terminal</li>
     <li>For infrared, it needs a Broadlink</li>
   </ul></div>
@@ -693,6 +699,15 @@ GUIDES_HELP = [
 </ol>
 <p>Zigbee sensors report at once and set off routines without waiting. If you try it, tell us how it went: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 
+<h2>Z-Wave devices</h2>
+<p>With a Z-Wave USB stick plugged into the hub, the hub is the controller of its own Z-Wave network, without Home Assistant or any other app: switches, dimmers, plugs, shades, locks, garage doors, thermostats and sensors. The stick and the devices have to be from the same region: the frequency differs between the Americas and Europe.</p>
+<ol class="steps">
+  <li>In <em>Settings → DoSync hub</em>, tap <strong>Use the Z-Wave stick</strong>. Nothing gets erased: if the stick already had devices, they show up on their own.</li>
+  <li>Tap <strong>Add Z-Wave devices</strong> and put the device in pairing mode (usually by pressing its button once, or three times in a row). The network stays open for 2 minutes. If the device asks for its PIN, type the first 5 digits of the code on its label.</li>
+  <li>If none shows up, the device is probably still in another Z-Wave network: tap <strong>Remove it from its old network</strong>, press its button as if to pair it, and add it again.</li>
+</ol>
+<p>Z-Wave sensors report at once and set off routines without waiting. If you try it, tell us how it went: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
+
 <h2>Good to know</h2>
 <ul>
   <li>It updates itself, only with versions signed by DoSync. If a new one doesn't start, it goes back to the previous one.</li>
@@ -727,7 +742,7 @@ GUIDES_HELP = [
 <div class="compare">
   <div class="card"><h3>Raspberry Pi o computadora</h3><ul>
     <li>Siempre prendida, con cable de red si quieres</li>
-    <li>Maneja directo los aparatos <strong>Matter</strong> por WiFi, y <strong>Zigbee</strong> con un adaptador USB</li>
+    <li>Maneja directo los aparatos <strong>Matter</strong> por WiFi, y <strong>Zigbee</strong> o <strong>Z-Wave</strong> con un adaptador USB</li>
     <li>Se instala con un comando en la terminal</li>
     <li>Para el infrarrojo, necesita un Broadlink</li>
   </ul></div>
@@ -768,6 +783,15 @@ GUIDES_HELP = [
   <li>Toca <strong>Sumar aparatos Zigbee</strong> y pon el aparato en modo de emparejamiento (casi siempre, manteniendo apretado su botón unos segundos). La red queda abierta 2 minutos.</li>
 </ol>
 <p>Los sensores Zigbee avisan al instante y disparan las rutinas sin esperar. Si lo pruebas, cuéntanos cómo te fue: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
+
+<h2>Aparatos Z-Wave</h2>
+<p>Con un stick Z-Wave USB enchufado al hub, el hub es el controlador de su propia red Z-Wave, sin Home Assistant ni otra app: llaves, dimmers, enchufes, persianas, cerraduras, portones, termostatos y sensores. El stick y los aparatos tienen que ser de la misma región: la frecuencia cambia entre América y Europa.</p>
+<ol class="steps">
+  <li>En <em>Ajustes → Hub DoSync</em>, toca <strong>Usar el stick Z-Wave</strong>. No se borra nada: si el stick ya tenía aparatos, aparecen solos.</li>
+  <li>Toca <strong>Sumar aparatos Z-Wave</strong> y pon el aparato en modo de emparejamiento (casi siempre, apretando su botón una vez, o tres veces seguidas). La red queda abierta 2 minutos. Si el aparato pide su PIN, escribe los 5 primeros números del código de su etiqueta.</li>
+  <li>Si no aparece ninguno, seguramente el aparato todavía está en otra red Z-Wave: toca <strong>Sacarlo de su red anterior</strong>, aprieta su botón como para emparejarlo y vuelve a sumarlo.</li>
+</ol>
+<p>Los sensores Z-Wave avisan al instante y disparan las rutinas sin esperar. Si lo pruebas, cuéntanos cómo te fue: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 
 <h2>Bueno saber</h2>
 <ul>

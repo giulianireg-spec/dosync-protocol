@@ -48,7 +48,7 @@
 <div class="compare">
   <div class="card"><h3>Raspberry Pi or computer</h3><ul>
     <li>Always on, connected by cable if you want</li>
-    <li>Controls <strong>Matter</strong> devices over Wi-Fi directly, and <strong>Zigbee</strong> with a USB adapter</li>
+    <li>Controls <strong>Matter</strong> devices over Wi-Fi directly, and <strong>Zigbee</strong> or <strong>Z-Wave</strong> with a USB adapter</li>
     <li>Installed with one command in the terminal</li>
     <li>For infrared, it needs a Broadlink</li>
   </ul></div>
@@ -89,6 +89,15 @@
   <li>Tap <strong>Add Zigbee devices</strong> and put the device in pairing mode (usually by holding its button for a few seconds). The network stays open for 2 minutes.</li>
 </ol>
 <p>Zigbee sensors report at once and set off routines without waiting. If you try it, tell us how it went: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
+
+<h2 id="z-wave-devices">Z-Wave devices</h2>
+<p>With a Z-Wave USB stick plugged into the hub, the hub is the controller of its own Z-Wave network, without Home Assistant or any other app: switches, dimmers, plugs, shades, locks, garage doors, thermostats and sensors. The stick and the devices have to be from the same region: the frequency differs between the Americas and Europe.</p>
+<ol class="steps">
+  <li>In <em>Settings → DoSync hub</em>, tap <strong>Use the Z-Wave stick</strong>. Nothing gets erased: if the stick already had devices, they show up on their own.</li>
+  <li>Tap <strong>Add Z-Wave devices</strong> and put the device in pairing mode (usually by pressing its button once, or three times in a row). The network stays open for 2 minutes. If the device asks for its PIN, type the first 5 digits of the code on its label.</li>
+  <li>If none shows up, the device is probably still in another Z-Wave network: tap <strong>Remove it from its old network</strong>, press its button as if to pair it, and add it again.</li>
+</ol>
+<p>Z-Wave sensors report at once and set off routines without waiting. If you try it, tell us how it went: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 
 <h2 id="good-to-know">Good to know</h2>
 <ul>

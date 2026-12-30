@@ -48,7 +48,7 @@
 <div class="compare">
   <div class="card"><h3>Raspberry Pi o computadora</h3><ul>
     <li>Siempre prendida, con cable de red si quieres</li>
-    <li>Maneja directo los aparatos <strong>Matter</strong> por WiFi, y <strong>Zigbee</strong> con un adaptador USB</li>
+    <li>Maneja directo los aparatos <strong>Matter</strong> por WiFi, y <strong>Zigbee</strong> o <strong>Z-Wave</strong> con un adaptador USB</li>
     <li>Se instala con un comando en la terminal</li>
     <li>Para el infrarrojo, necesita un Broadlink</li>
   </ul></div>
@@ -89,6 +89,15 @@
   <li>Toca <strong>Sumar aparatos Zigbee</strong> y pon el aparato en modo de emparejamiento (casi siempre, manteniendo apretado su botón unos segundos). La red queda abierta 2 minutos.</li>
 </ol>
 <p>Los sensores Zigbee avisan al instante y disparan las rutinas sin esperar. Si lo pruebas, cuéntanos cómo te fue: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
+
+<h2 id="aparatos-z-wave">Aparatos Z-Wave</h2>
+<p>Con un stick Z-Wave USB enchufado al hub, el hub es el controlador de su propia red Z-Wave, sin Home Assistant ni otra app: llaves, dimmers, enchufes, persianas, cerraduras, portones, termostatos y sensores. El stick y los aparatos tienen que ser de la misma región: la frecuencia cambia entre América y Europa.</p>
+<ol class="steps">
+  <li>En <em>Ajustes → Hub DoSync</em>, toca <strong>Usar el stick Z-Wave</strong>. No se borra nada: si el stick ya tenía aparatos, aparecen solos.</li>
+  <li>Toca <strong>Sumar aparatos Z-Wave</strong> y pon el aparato en modo de emparejamiento (casi siempre, apretando su botón una vez, o tres veces seguidas). La red queda abierta 2 minutos. Si el aparato pide su PIN, escribe los 5 primeros números del código de su etiqueta.</li>
+  <li>Si no aparece ninguno, seguramente el aparato todavía está en otra red Z-Wave: toca <strong>Sacarlo de su red anterior</strong>, aprieta su botón como para emparejarlo y vuelve a sumarlo.</li>
+</ol>
+<p>Los sensores Z-Wave avisan al instante y disparan las rutinas sin esperar. Si lo pruebas, cuéntanos cómo te fue: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 
 <h2 id="bueno-saber">Bueno saber</h2>
 <ul>
