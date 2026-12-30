@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Maneja tu casa diciendo lo que quieres, con una IA local (Ollama)", "description": "\"Me voy a dormir\", \"tengo calor\": frases libres que entiende un modelo en tu propia computadora. Tus órdenes no salen de tu casa.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/domotica-ia-local-ollama/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Maneja tu casa diciendo lo que quieres, con una IA local (Ollama)", "description": "\"Me voy a dormir\", \"tengo calor\": frases libres que entiende un modelo en tu propia computadora. Tus órdenes no salen de tu casa.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/domotica-ia-local-ollama/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -44,17 +44,17 @@
 <h1>Maneja tu casa diciendo lo que quieres, con una IA local (Ollama)</h1>
 <p class="lead">"Apaga la luz del living" es fácil. "Me voy a dormir" o "hace mucho calor aquí" necesita un modelo de lenguaje. DoSync puede usar uno que corre en tu propia computadora con Ollama: gratis, y tus órdenes no salen de tu casa.</p>
 
-<h2>Primero: quizás no necesites IA</h2>
+<h2 id="primero-quizas-no-necesites-ia">Primero: quizás no necesites IA</h2>
 <p>DoSync entiende las órdenes simples en el mismo teléfono, sin internet y gratis, en seis idiomas: <span class="say">apaga todo en el living</span> <span class="say">pon el aire del cuarto en 22</span> <span class="say">¿quedó alguna luz prendida?</span> Con errores de tipeo también. La IA es para las frases libres y para pedidos como "apaga todo menos el living". <a href="../que-decirle-sin-ia/">Qué le puedes decir sin IA</a>.</p>
 
-<h2>Tus opciones de IA</h2>
+<h2 id="tus-opciones-de-ia">Tus opciones de IA</h2>
 <ul>
   <li><strong>Gemini Nano,</strong> en el mismo teléfono, en los teléfonos que lo tienen.</li>
   <li><strong>Tu propia clave</strong> de un proveedor de IA: la consulta va directo de tu teléfono al proveedor.</li>
   <li><strong>Ollama (o LM Studio) en tu computadora:</strong> gratis, privado, y el tema de esta guía.</li>
 </ul>
 
-<h2>Paso a paso</h2>
+<h2 id="paso-a-paso">Paso a paso</h2>
 <ol class="steps">
   <li>Instala <strong>Ollama</strong> en una computadora de tu casa (Windows, Mac o Linux) y baja un modelo. Recomendados: <code>qwen3:8b</code> o <code>llama3.1:8b</code>.</li>
   <li>En <em>Settings</em> de Ollama, activa <strong>Expose Ollama to the network</strong>, para que el teléfono la vea.</li>
@@ -62,7 +62,7 @@
   <li>Prueba: <span class="say">me voy a dormir</span> <span class="say">hace mucho calor en el cuarto</span></li>
 </ol>
 
-<h2>Bueno saber</h2>
+<h2 id="bueno-saber">Bueno saber</h2>
 <ul>
   <li>La computadora tiene que estar prendida y en el mismo WiFi. Cuando no lo está, las órdenes simples siguen funcionando en el teléfono.</li>
   <li>Un modelo de 8B funciona bien en una computadora reciente con 16 GB de RAM; con placa de video, más rápido.</li>
@@ -78,6 +78,7 @@
 <h2>Te puede servir</h2>
 <ul class="list compact"><li><a href="/guides/alternativa-home-assistant-en-el-telefono/"><b>Alternativa a Home Assistant, sin servidor</b><span>Maneja luces, aires y enchufes diciendo lo que quieres, con tu teléfono como hub.</span></a></li><li><a href="/guides/conectar-home-assistant-a-dosync/"><b>Conectar Home Assistant</b><span>Maneja lo que tienes en Home Assistant diciendo lo que quieres, junto al resto de tus aparatos. El token, qué viene y qué se queda allá.</span></a></li><li><a href="/guides/hub-dosync-raspberry-pi/"><b>El hub en una Raspberry Pi</b><span>Una computadora chica que queda en casa, corre tus rutinas y te responde desde donde estés. Qué necesitas, el comando y cómo vincular tus teléfonos.</span></a></li></ul>
 <a class="all-link" href="/guides/?lang=es">Ver todas las guías →</a>
+<aside class="contact"><h2>¿No encontraste lo que buscabas?</h2><p>Escríbeme y te respondo yo, que hago DoSync. Cuéntame qué teléfono tienes y qué aparato quieres usar.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escribir a rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

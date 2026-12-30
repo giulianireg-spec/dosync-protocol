@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Control your smart home in plain words, with a local AI (Ollama)", "description": "\"I'm going to bed\", \"I'm hot\": free-form phrases understood by a model running on your own computer. Your commands never leave home.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-local-ai-ollama/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Control your smart home in plain words, with a local AI (Ollama)", "description": "\"I'm going to bed\", \"I'm hot\": free-form phrases understood by a model running on your own computer. Your commands never leave home.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-local-ai-ollama/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,17 +44,17 @@
 <h1>Control your smart home in plain words, with a local AI (Ollama)</h1>
 <p class="lead">"Turn off the living room light" is easy. "I'm going to bed" or "it's too hot in here" needs a language model. DoSync can use one running on your own computer with Ollama: free, and your commands never leave your home.</p>
 
-<h2>First: you may not need AI at all</h2>
+<h2 id="first-you-may-not-need-ai-at-all">First: you may not need AI at all</h2>
 <p>DoSync understands simple commands on the phone itself, offline and free, in six languages: <span class="say">turn off everything in the living room</span> <span class="say">set the bedroom AC to 22</span> <span class="say">is any light still on?</span> Typos too. AI is for free-form phrases and for requests like "turn off everything except the living room". <a href="../what-to-say-without-ai/">What you can say without AI</a>.</p>
 
-<h2>Your AI options</h2>
+<h2 id="your-ai-options">Your AI options</h2>
 <ul>
   <li><strong>Gemini Nano,</strong> on the phone itself, on phones that support it.</li>
   <li><strong>Your own key</strong> from an AI provider: the request goes straight from your phone to the provider.</li>
   <li><strong>Ollama (or LM Studio) on your computer:</strong> free, private, and the subject of this guide.</li>
 </ul>
 
-<h2>Step by step</h2>
+<h2 id="step-by-step">Step by step</h2>
 <ol class="steps">
   <li>Install <strong>Ollama</strong> on a computer at home (Windows, Mac or Linux) and download a model. Recommended: <code>qwen3:8b</code> or <code>llama3.1:8b</code>.</li>
   <li>In Ollama's <em>Settings</em>, turn on <strong>Expose Ollama to the network</strong>, so the phone can reach it.</li>
@@ -62,7 +62,7 @@
   <li>Try it: <span class="say">I'm going to bed</span> <span class="say">it's too hot in the bedroom</span></li>
 </ol>
 
-<h2>Good to know</h2>
+<h2 id="good-to-know">Good to know</h2>
 <ul>
   <li>The computer has to be on and on the same Wi-Fi. When it isn't, simple commands keep working on the phone.</li>
   <li>An 8B model runs well on a recent computer with 16 GB of RAM; a graphics card makes it faster.</li>
@@ -78,6 +78,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/home-assistant-alternative-on-your-phone/"><b>A Home Assistant alternative, no server</b><span>Control your lights, AC and plugs in plain words, with your phone as the hub.</span></a></li><li><a href="/guides/connect-home-assistant-to-dosync/"><b>Connect Home Assistant</b><span>Control what you have in Home Assistant by saying what you want, next to the rest of your devices. The token, what comes along and what stays there.</span></a></li><li><a href="/guides/dosync-hub-raspberry-pi/"><b>The hub on a Raspberry Pi</b><span>A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

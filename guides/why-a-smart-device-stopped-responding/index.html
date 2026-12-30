@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why a smart device stopped responding: the device, a power cut, the Wi-Fi or the internet", "description": "When a camera, a sensor or a lock stops responding, DoSync tells you why if it can: only that device, a whole area, the Wi-Fi, the internet or the power. And alerts for power and internet cuts.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/why-a-smart-device-stopped-responding/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Why a smart device stopped responding: the device, a power cut, the Wi-Fi or the internet", "description": "When a camera, a sensor or a lock stops responding, DoSync tells you why if it can: only that device, a whole area, the Wi-Fi, the internet or the power. And alerts for power and internet cuts.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/why-a-smart-device-stopped-responding/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,7 +44,7 @@
 <h1>Why a smart device stopped responding: the device, a power cut, the Wi-Fi or the internet</h1>
 <p class="lead">"The camera stopped responding" is worrying. "The camera stopped responding: the rest of the place responds, it was probably unplugged" is something you can act on. DoSync works out which one it is by asking everything else.</p>
 
-<h2>How it finds out</h2>
+<h2 id="how-it-finds-out">How it finds out</h2>
 <p>When a routine alerts you that a device stopped responding, the hub (or your phone, when it's on the place's Wi-Fi) checks right away:</p>
 <ul>
   <li>whether the <strong>router</strong> answers;</li>
@@ -54,7 +54,7 @@
   <li>and, on a phone acting as hub, whether it's still <strong>plugged in</strong>.</li>
 </ul>
 
-<h2>What the alert says</h2>
+<h2 id="what-the-alert-says">What the alert says</h2>
 <ul>
   <li><strong>"Everything else at the place responds: it was unplugged, ran out of battery, or is out of WiFi range."</strong> Only that device went down.</li>
   <li><strong>"Everything else responds and its battery was low: it probably ran out."</strong></li>
@@ -65,16 +65,16 @@
   <li><strong>"The power went out at the place."</strong> Only a phone acting as hub, plugged into the wall, can tell.</li>
 </ul>
 
-<h2>Alerts for power, internet and Wi-Fi</h2>
+<h2 id="alerts-for-power-internet-and-wi-fi">Alerts for power, internet and Wi-Fi</h2>
 <p>These aren't devices, but routines can watch them. <em>+ New routine → When a device changes</em>, and at the end of the list: <strong>Internet</strong>, <strong>The WiFi</strong> and, if the hub is a phone, <strong>The power</strong>. For example, <em>when the power goes out</em> → alert with the <em>alarm</em> sound; or <em>when the internet comes back</em> → a normal alert.</p>
 <p class="note">The internet and Wi-Fi alerts take a minute or two: DoSync checks twice before telling you, so a few seconds without signal doesn't wake you up at night.</p>
 <p>They also work as <em>only if…</em>: "when the freezer goes above −15°, <em>only if there is power</em>", so you aren't alerted twice for the same power cut.</p>
 <p class="note">Knowing about the power needs a phone acting as hub, plugged in: a Raspberry Pi or a PC can't tell whether they're running on the mains or on a UPS. And if the router has no battery, a power cut also takes the internet down: the alert reaches you when the hub can reach the internet again.</p>
 
-<h2>If the hub itself went off</h2>
+<h2 id="if-the-hub-itself-went-off">If the hub itself went off</h2>
 <p>When the hub comes back after being off for more than 10 minutes, it tells you: <strong>"The hub was off. From 03:10 to 04:25: probably a power cut, or it was unplugged."</strong> To be alerted <em>while</em> it's off, turn on <em>Alert me if contact with home is lost</em> in <em>Settings → DoSync hub</em>: see <a href="../smart-home-alerts-while-away/">alerts while you are away</a>.</p>
 
-<h2>Good to know</h2>
+<h2 id="good-to-know">Good to know</h2>
 <ul>
   <li>Alerts with the <em>alarm</em> or <em>siren</em> sound reach your phone in about half a minute; the others, in about two.</li>
   <li>The explanation is a best guess, not a certainty: a camera that rebooted for an update looks like one that was unplugged.</li>
@@ -88,6 +88,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/old-phone-smart-home-hub/"><b>An old phone as your hub</b><span>Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.</span></a></li><li><a href="/guides/smart-home-alerts-while-away/"><b>Alerts while you are away</b><span>Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it&#x27;s locked. What each alert covers, and what it doesn&#x27;t.</span></a></li><li><a href="/guides/smart-home-troubleshooting/"><b>Problems and fixes</b><span>Your lights don&#x27;t show up, a routine didn&#x27;t run, the infrared doesn&#x27;t respond, the app didn&#x27;t understand you. What to check first for each one in DoSync.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve", "description": "Una cámara IP sirve para más que mirar: puede prender una luz, avisarte solo si ve a una persona o decirte que llegó un camión al portón. Cómo armarlo, cuánto cuesta y adónde va la foto.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/camara-ip-como-sensor-de-movimiento/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve", "description": "Una cámara IP sirve para más que mirar: puede prender una luz, avisarte solo si ve a una persona o decirte que llegó un camión al portón. Cómo armarlo, cuánto cuesta y adónde va la foto.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/camara-ip-como-sensor-de-movimiento/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -44,7 +44,7 @@
 <h1>Tu cámara IP como sensor de movimiento: rutinas que reaccionan a lo que ve</h1>
 <p class="lead">La mayoría de las cámaras IP ya detectan movimiento. DoSync lee ese aviso y lo usa como cualquier otro sensor: para prender algo, para avisarte, o para no hacer nada si fue el viento. En una casa, un local, un depósito o un campo, la idea es la misma.</p>
 
-<h2>Qué necesitas</h2>
+<h2 id="que-necesitas">Qué necesitas</h2>
 <ul>
   <li><strong>Una cámara con ONVIF</strong> en tu red. ONVIF es un estándar común que soportan la mayoría de las cámaras IP: si aparece en la caja, el manual o la app de tu cámara, sirve. En algunas viene apagado, o usa un usuario propio que se crea en la app o la página de la cámara.</li>
   <li><strong>El usuario y la contraseña de la cámara.</strong> No siempre es la de la etiqueta ni la de tu cuenta en la app de la marca: si DoSync te dice que son incorrectos, ponle una contraseña propia al aparato desde la app o la página de la cámara y usa esa. Muchas cámaras bloquean el usuario un rato después de varios intentos fallidos.</li>
@@ -55,7 +55,7 @@
 <p><strong>Pruébala:</strong> muévete frente a la cámara y mira su tarjeta en DoSync: tiene que decir <em>Movimiento</em>. Si no cambia, la cámara no está mandando sus avisos; el editor de rutinas también lo dice en rojo al elegirla.</p>
 <p>El aviso de <strong>persona</strong> solo aparece si la cámara lo manda por ONVIF; muchas lo muestran en su propia app, pero por ONVIF mandan solo "movimiento". DoSync ofrece <em>vea a una persona</em> recién cuando la cámara avisó alguna. Las cámaras que solo van por la nube de su marca (Ring, Wyze, Blink, Arlo y parecidas) no le hablan a DoSync en tu red. Las Google Nest avisan movimiento con tu cuenta de Google, pero el hub no puede mirar su foto.</p>
 
-<h2>Cinco ideas para combinar</h2>
+<h2 id="cinco-ideas-para-combinar">Cinco ideas para combinar</h2>
 <p><strong>1. La luz del pasillo de noche.</strong> <em>+ Nueva rutina → Cuando un aparato cambie</em> → la cámara → <strong>detecte movimiento</strong>. En <em>Solo si…</em>, toca <strong>+ Un horario</strong>: de 22:00 a 06:00 (con la hora del lugar, aunque estés de viaje). Escena: la luz del pasillo al 20 %.</p>
 <p><strong>2. Movimiento que dura, no algo que pasa.</strong> El mismo disparador, y en <em>Que siga así</em> elige <strong>3 min seguidos</strong>. Filtra una sombra o las luces de un auto que pasa. El viento en las ramas también dura: para eso, usa <em>lo que ve una cámara</em> (más abajo).</p>
 <p><strong>3. El local después de cerrar.</strong> Movimiento, <em>solo si</em> entre las 21:00 y las 08:00 <em>y</em> <strong>no hay nadie</strong>. Aviso con el sonido <em>sirena</em>. DoSync sabe si hay gente por los teléfonos con DoSync vinculados al hub, no por la cámara: alguien sin la app no cuenta, y quien sale sin su teléfono lo confunde. En las rutinas con cámara, un teléfono apagado o sin señal cuenta como <em>Fuera</em>, así que puede llegarte un aviso de más. Al llegar, el hub tarda un par de minutos en saberlo: termina el horario un poco antes de abrir.</p>
@@ -63,7 +63,7 @@
 <p><strong>5. El perro se metió en el jardín.</strong> Movimiento, <em>solo si</em> la cámara ve <strong>un animal</strong>. Escena: prender el riego un minuto, o solo un aviso.</p>
 <p>El botón <em>+ O cuando otro aparato…</em> deja que una sola rutina vigile varias cámaras o sensores a la vez. Si además pides <em>lo que ve una cámara</em>, el hub mira la foto de la cámara que se movió.</p>
 
-<h2>Mirar la foto antes de avisar</h2>
+<h2 id="mirar-la-foto-antes-de-avisar">Mirar la foto antes de avisar</h2>
 <p>El viento mueve las ramas, y una cámara que solo detecta movimiento también te avisa por eso. Con un hub, la rutina puede pedir <strong>"solo si la cámara ve una persona"</strong> (o un animal, o un vehículo). El hub escucha los avisos de la cámara todo el tiempo y, cuando llega el movimiento, saca una foto en uno o dos segundos y la mira:</p>
 <ul>
   <li><strong>Con el detector de personas del hub:</strong> corre en el mismo hub, sin internet y sin costo. En una Raspberry Pi o una PC, actívalo en <em>Ajustes → Hub DoSync → Instalar el detector de personas</em> (unos 18 MB, una sola vez). Un teléfono que hace de hub ya lo trae.</li>
@@ -72,10 +72,10 @@
 <p>Si en la foto no está lo que buscabas, no hay aviso. Eso filtra las ramas y las sombras, pero tiene un costo: una persona muy lejos, de espaldas, a contraluz o borrosa de noche puede no aparecer, y entonces tampoco hay aviso. Si el movimiento sigue, el hub vuelve a mirar cada minuto. Cuando no se puede saber, el aviso lo dice: si la foto salió negra o pareja ("¿la cámara está tapada o girada?"), si el detector dudó y no hay IA, o si la IA no contestó claro. Si el hub no puede mirar (sin IA ni detector, la cámara no dio la foto, o llegó al tope del día de la IA), eliges tú: <strong>avisar igual</strong> (lo recomendado) o <strong>no avisar</strong>.</p>
 <p>Para lo que no te puedes perder, no uses este filtro: usa el aviso de persona de la propia cámara si lo manda, o avisa con cada movimiento en el horario que importa.</p>
 
-<h2>De noche y lejos</h2>
+<h2 id="de-noche-y-lejos">De noche y lejos</h2>
 <p>Con infrarrojo, la foto sale en blanco y negro y la luz alcanza menos. A más de 8 o 10 metros, al detector le cuesta ver a una persona, sobre todo con una cámara de lente ancha. Ubica la cámara para que lo que te importa pase cerca, o suma una luz con sensor. Las telarañas o la lluvia delante del infrarrojo generan movimiento toda la noche: límpiala, o achica la zona de detección en la app de la cámara.</p>
 
-<h2>Cuida la cámara</h2>
+<h2 id="cuida-la-camara">Cuida la cámara</h2>
 <ul>
   <li>Si la cámara lo permite, crea un usuario para DoSync que no sea el administrador.</li>
   <li>Una contraseña propia para cada cámara, que no uses en otro lado.</li>
@@ -85,23 +85,23 @@
 </ul>
 <p>Si una cámara con rutinas deja de mandar sus avisos por más de 10 minutos (cambió la contraseña, se apagó ONVIF, su reloj quedó corrido), el hub te avisa: hasta que vuelva, esas rutinas no van a saltar.</p>
 
-<h2>Cuánto cuesta</h2>
+<h2 id="cuanto-cuesta">Cuánto cuesta</h2>
 <p>Con el detector, nada. Con tu propia clave de IA, cada foto se cobra como un mensaje con imagen (el hub la achica a 1280 px antes de mandarla). Para una cámara que salta 100 veces por día, va de centavos a unos pocos dólares por mes, según el proveedor y el modelo. Instala primero el detector: la IA solo mira las fotos donde el detector no está seguro. Sin detector, con viento, el hub mira una foto por minuto mientras dure el movimiento, y el tope del día se gasta rápido. Con la suscripción de IA de la versión de Google Play, cada foto usa un crédito. En los dos casos, pon un tope por día (100, 300 o 1000 fotos) en la tarjeta del hub; ahí también ves cuántas miró hoy. El tope es de la IA: el detector sigue mirando.</p>
 
-<h2>Adónde va la foto</h2>
+<h2 id="adonde-va-la-foto">Adónde va la foto</h2>
 <p>El hub guarda solo la foto de lo que avisa, no la de cada rama: en una Raspberry o una PC, 7 días y como mucho 300 fotos; en un teléfono que hace de hub, las últimas 20, hasta que se reinicia. Por ahora la app no la muestra: el aviso dice lo que se vio. Con el detector o con Ollama en una computadora del lugar, la foto no sale de ahí. Con una IA en la nube, va a ese proveedor. El hub no saca fotos si ninguna rutina lo pide.</p>
 
-<h2>Preguntas comunes</h2>
+<h2 id="preguntas-comunes">Preguntas comunes</h2>
 <ul>
   <li><strong>Sin internet en el lugar:</strong> el detector y las rutinas siguen andando; los avisos te llegan cuando vuelve internet, o al momento si estás en el WiFi del lugar.</li>
   <li><strong>Una cámara que gira sola</strong> (patrulla o seguimiento) detecta movimiento al moverse, y la foto puede salir de otro lado: apaga la patrulla, o usa <em>lo que ve una cámara</em>.</li>
   <li><strong>Con mascotas:</strong> un perro o un gato no cuentan como persona; en un patio con mascotas, elige solo <em>una persona</em>.</li>
   <li><strong>Cuánto tarda:</strong> con hub, la foto sale apenas la cámara avisa. Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en medio minuto, más o menos; los demás, en unos dos.</li>
 </ul>
-<h2>Con qué lo probé</h2>
+<h2 id="con-que-lo-probe">Con qué lo probé</h2>
 <p>Probé cada paso de esta guía (conectarla, la foto, moverla, sus avisos de movimiento y las rutinas que los usan) con una cámara Imou, modelo IPC-K7CP-3H1WE. La menciono solo para que sepas con qué se probó: no es una recomendación, no tengo relación con la marca ni recibo nada por nombrarla. Cualquier cámara con ONVIF debería andar igual, aunque cada marca llama distinto a sus menús.</p>
 
-<h2>Seguridad, privacidad y responsabilidad</h2>
+<h2 id="seguridad-privacidad-y-responsabilidad">Seguridad, privacidad y responsabilidad</h2>
 <ul>
   <li><strong>No es una alarma.</strong> DoSync no reemplaza una alarma ni un servicio de monitoreo. Sus avisos dependen de que haya luz, WiFi e internet en el lugar, de que la cámara mande sus avisos, y de tu teléfono: si alguien corta la luz, tapa la cámara o la desconecta, el aviso puede llegar tarde o no llegar. DoSync tampoco graba: para tener la grabación, usa la tarjeta de memoria o el grabador de la cámara. Si necesitas proteger un lugar en serio, úsalo junto a una alarma.</li>
   <li><strong>Tus contraseñas.</strong> El usuario y la contraseña de la cámara se guardan en el almacenamiento seguro del teléfono (el Keystore de Android), no en el respaldo, y solo viajan a la cámara por tu red y, si usas uno, a tu hub por un enlace cifrado. No van a ningún servidor mío.</li>
@@ -118,6 +118,7 @@
 <h2>Te puede servir</h2>
 <ul class="list compact"><li><a href="/guides/cerraduras-portones-y-puertas/"><b>Cerraduras, portones y puertas</b><span>Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-una-app/"><b>Smart Life, WiZ, Shelly y Hue en una app</b><span>¿Cuatro marcas, cuatro apps? DoSync las junta en una pantalla y las manejas diciendo lo que quieres. Cómo agregar cada una.</span></a></li><li><a href="/guides/controlar-la-tele-desde-el-celular/"><b>La tele desde el celular</b><span>Samsung, LG, Sony, Philips, Android TV, Roku y Fire TV por WiFi, y cualquier tele con control por infrarrojo. Volumen, apps, entradas, escribir en el buscador y prenderla.</span></a></li></ul>
 <a class="all-link" href="/guides/?lang=es">Ver todas las guías →</a>
+<aside class="contact"><h2>¿No encontraste lo que buscabas?</h2><p>Escríbeme y te respondo yo, que hago DoSync. Cuéntame qué teléfono tienes y qué aparato quieres usar.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escribir a rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

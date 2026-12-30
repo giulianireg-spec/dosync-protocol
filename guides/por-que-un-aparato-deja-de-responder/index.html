@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Por qué un aparato inteligente deja de responder: el aparato, la luz, el WiFi o internet", "description": "Cuando una cámara, un sensor o una cerradura dejan de responder, DoSync te dice por qué si puede saberlo: solo ese aparato, todo un sector, el WiFi, internet o la luz. Y avisos de cortes de luz y de internet.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/por-que-un-aparato-deja-de-responder/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Por qué un aparato inteligente deja de responder: el aparato, la luz, el WiFi o internet", "description": "Cuando una cámara, un sensor o una cerradura dejan de responder, DoSync te dice por qué si puede saberlo: solo ese aparato, todo un sector, el WiFi, internet o la luz. Y avisos de cortes de luz y de internet.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/por-que-un-aparato-deja-de-responder/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -44,7 +44,7 @@
 <h1>Por qué un aparato inteligente deja de responder: el aparato, la luz, el WiFi o internet</h1>
 <p class="lead">"La cámara dejó de responder" preocupa. "La cámara dejó de responder: el resto del lugar responde, probablemente la desenchufaron" es algo con lo que puedes hacer algo. DoSync averigua cuál es preguntándole a todo lo demás.</p>
 
-<h2>Cómo lo averigua</h2>
+<h2 id="como-lo-averigua">Cómo lo averigua</h2>
 <p>Cuando una rutina te avisa que un aparato dejó de responder, el hub (o tu teléfono, cuando está en el WiFi del lugar) revisa enseguida:</p>
 <ul>
   <li>si responde el <strong>router</strong>;</li>
@@ -54,7 +54,7 @@
   <li>y, en un teléfono que hace de hub, si sigue <strong>enchufado</strong>.</li>
 </ul>
 
-<h2>Qué dice el aviso</h2>
+<h2 id="que-dice-el-aviso">Qué dice el aviso</h2>
 <ul>
   <li><strong>"El resto del lugar responde: lo desenchufaron, se quedó sin pila o quedó lejos del WiFi."</strong> Se cayó solo ese aparato.</li>
   <li><strong>"El resto responde y su pila estaba baja: probablemente se quedó sin pila."</strong></li>
@@ -65,16 +65,16 @@
   <li><strong>"Se cortó la luz en el lugar."</strong> Solo puede saberlo un teléfono que hace de hub, enchufado a la pared.</li>
 </ul>
 
-<h2>Avisos de luz, internet y WiFi</h2>
+<h2 id="avisos-de-luz-internet-y-wifi">Avisos de luz, internet y WiFi</h2>
 <p>No son aparatos, pero las rutinas pueden vigilarlos. <em>+ Nueva rutina → Cuando un aparato cambie</em>, y al final de la lista: <strong>Internet</strong>, <strong>El WiFi</strong> y, si el hub es un teléfono, <strong>La luz del lugar</strong>. Por ejemplo, <em>cuando se corte la luz</em> → aviso con el sonido <em>alarma</em>; o <em>cuando vuelva internet</em> → un aviso normal.</p>
 <p class="note">Los avisos de internet y WiFi tardan uno o dos minutos: DoSync revisa dos veces antes de avisarte, así unos segundos sin señal no te despiertan de noche.</p>
 <p>También sirven como <em>solo si…</em>: "cuando el freezer pase de −15°, <em>solo si hay luz</em>", para que no te avise dos veces por el mismo corte.</p>
 <p class="note">Saber de la luz requiere un teléfono que hace de hub, enchufado: una Raspberry Pi o una PC no saben si andan con la luz de la red o con una UPS. Y si el router no tiene batería, un corte de luz también corta internet: el aviso te llega cuando el hub vuelve a tener internet.</p>
 
-<h2>Si el que se apagó fue el hub</h2>
+<h2 id="si-el-que-se-apago-fue-el-hub">Si el que se apagó fue el hub</h2>
 <p>Cuando el hub vuelve después de estar apagado más de 10 minutos, te lo cuenta: <strong>"El hub estuvo apagado. De 03:10 a 04:25: probablemente se cortó la luz, o lo desenchufaron."</strong> Para enterarte <em>mientras</em> está apagado, activa <em>Avisarme si se pierde contacto con la casa</em> en <em>Ajustes → Hub DoSync</em>: mira <a href="../avisos-de-seguridad-cuando-no-estas/">avisos cuando no estás</a>.</p>
 
-<h2>Bueno saber</h2>
+<h2 id="bueno-saber">Bueno saber</h2>
 <ul>
   <li>Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en medio minuto, más o menos; los demás, en unos dos.</li>
   <li>La explicación es la más probable, no una certeza: una cámara que se reinició por una actualización se ve igual que una que desenchufaron.</li>
@@ -88,6 +88,7 @@
 <h2>Te puede servir</h2>
 <ul class="list compact"><li><a href="/guides/telefono-viejo-hub-domotica/"><b>Un teléfono viejo como hub</b><span>Dale una segunda vida al teléfono del cajón: enchufado en casa, maneja tus luces, el aire y los enchufes aunque no estés. Sin comprar nada y sin servidor.</span></a></li><li><a href="/guides/avisos-de-seguridad-cuando-no-estas/"><b>Avisos cuando no estás</b><span>Que te avise si la casa se queda sin luz o sin internet, si una cámara de seguridad se desconecta, o si la puerta se abre con la llave puesta. Qué cubre cada aviso y qué no.</span></a></li><li><a href="/guides/problemas-y-soluciones-casa-inteligente/"><b>Problemas y soluciones</b><span>No aparecen tus luces, una rutina no corrió, el infrarrojo no responde, la app no te entendió. Qué revisar primero en cada caso en DoSync.</span></a></li></ul>
 <a class="all-link" href="/guides/?lang=es">Ver todas las guías →</a>
+<aside class="contact"><h2>¿No encontraste lo que buscabas?</h2><p>Escríbeme y te respondo yo, que hago DoSync. Cuéntame qué teléfono tienes y qué aparato quieres usar.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escribir a rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

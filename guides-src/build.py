@@ -113,7 +113,12 @@ T = {
          'help_h': 'Something not working?', 'help_p': 'What to check first when a device does not show up, a routine did not run or the app did not understand you.',
          'help_btn': 'Problems and fixes', 'topics': 'Topics', 'start_sec': 'Start here', 'related': 'You may also need',
          'see_all': 'See all the guides', 'video': 'How it looks in the app (no sound)', 'voice_video': 'How it works (with voice)',
-         'video_alt': 'Video: {title}. Your browser can\'t play it here: <a href="{src}">download it</a>.', 'lead': 'How to run your home with DoSync, step by step. Start with the first five; the rest you read when you need them.'},
+         'video_alt': 'Video: {title}. Your browser can\'t play it here: <a href="{src}">download it</a>.', 'lead': 'How to run your home with DoSync, step by step. Start with the first five; the rest you read when you need them.',
+         'search_label': 'Search the guides', 'search_ph': 'For example: Xiaomi, the AC, a routine that did not run',
+         'no_hits': 'I found nothing with that. <a href="mailto:rgiuliani@dosync.dev?subject=DoSync">Write to me</a> and I\'ll help you.',
+         'contact_h': "Didn't find what you were looking for?",
+         'contact_p': "Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.",
+         'contact_btn': 'Email rgiuliani@dosync.dev'},
   'es': {'protocol': 'Protocolo', 'concepts': 'Conceptos', 'guides': 'Guías', 'guide': 'Guía', 'min': 'min de lectura',
          'all': 'Todas las guías', 'more': 'Más guías', 'skip': 'Ir al contenido',
          'cta_h': 'Prueba DoSync, gratis', 'cta_p': 'Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.',
@@ -126,7 +131,12 @@ T = {
          'help_h': '¿Algo no funciona?', 'help_p': 'Qué revisar primero cuando un aparato no aparece, una rutina no corrió o la app no te entendió.',
          'help_btn': 'Problemas y soluciones', 'topics': 'Temas', 'start_sec': 'Empieza aquí', 'related': 'Te puede servir',
          'see_all': 'Ver todas las guías', 'video': 'Así se ve en la app (sin sonido)', 'voice_video': 'Cómo funciona (con voz)',
-         'video_alt': 'Video: {title}. Tu navegador no puede mostrarlo aquí: <a href="{src}">descárgalo</a>.', 'lead': 'Cómo manejar tu casa con DoSync, paso a paso. Empieza por las cinco primeras; las demás, cuando las necesites.'},
+         'video_alt': 'Video: {title}. Tu navegador no puede mostrarlo aquí: <a href="{src}">descárgalo</a>.', 'lead': 'Cómo manejar tu casa con DoSync, paso a paso. Empieza por las cinco primeras; las demás, cuando las necesites.',
+         'search_label': 'Buscar en las guías', 'search_ph': 'Por ejemplo: Xiaomi, el aire, una rutina que no corrió',
+         'no_hits': 'No encontré nada con eso. <a href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escríbeme</a> y te ayudo.',
+         'contact_h': '¿No encontraste lo que buscabas?',
+         'contact_p': 'Escríbeme y te respondo yo, que hago DoSync. Cuéntame qué teléfono tienes y qué aparato quieres usar.',
+         'contact_btn': 'Escribir a rgiuliani@dosync.dev'},
 }
 
 CSS = r'''
@@ -232,6 +242,16 @@ ol.path small{display:block;font-size:12px;font-weight:600;color:var(--faint);ma
 .next b::after{content:" →"}
 .next span{display:block;font-size:15px;color:var(--muted);line-height:1.55}
 .all-link{display:inline-block;margin-top:16px;font-weight:600}
+.search{margin:26px 0 0}
+.search label{display:block;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
+.search input{width:100%;font:500 17px var(--font);color:var(--text);background:var(--plate);border:none;border-bottom:3px solid var(--edge);border-radius:6px;padding:14px 16px;-webkit-appearance:none;appearance:none}
+.search input:focus{outline:3px solid var(--pilot);outline-offset:2px}
+.search .list span{-webkit-line-clamp:3}
+.search mark{background:color-mix(in srgb,var(--pilot) 30%,transparent);color:inherit;border-radius:2px}
+.search .none{margin:14px 0 0;font-size:15px}
+.contact{margin:44px 0 0;background:var(--plate);border-left:5px solid var(--pilot);border-radius:6px;padding:20px 22px}
+.contact h2{font-size:20px;margin:0 0 4px}
+.contact p{font-size:15px;margin:0 0 14px}
 footer{margin-top:72px;padding:40px 0;background:var(--ink)}
 .footer-inner{max-width:1100px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
 .footer-links{display:flex;gap:24px;flex-wrap:wrap}
@@ -351,6 +371,118 @@ def video(g, lang):
     return tag, ld
 
 
+def slugify(text):
+    import unicodedata
+    t = unicodedata.normalize('NFD', html.unescape(re.sub(r'<[^>]+>', '', text))).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-')[:60] or 'seccion'
+
+
+def with_ids(body):
+    """Each <h2> without an id gets one from its text, so the search can send you to that part."""
+    taken = set(re.findall(r'id="([^"]+)"', body))
+
+    def one(m):
+        base = slugify(m.group(1))
+        i, sid = 2, base
+        while sid in taken:
+            sid, i = f'{base}-{i}', i + 1
+        taken.add(sid)
+        return f'<h2 id="{sid}">{m.group(1)}</h2>'
+    return re.sub(r'<h2>(.*?)</h2>', one, body, flags=re.S)
+
+
+def contact(lang, attrs=''):
+    t = T[lang]
+    return (f'<aside class="contact"{attrs}><h2>{t["contact_h"]}</h2><p>{t["contact_p"]}</p>'
+            f'<a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">{t["contact_btn"]}</a></aside>\n')
+
+
+def plain(fragment):
+    text = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<!--.*?-->', '', fragment, flags=re.S)))
+    return re.sub(r'\s+', ' ', text).strip()
+
+
+def search_index():
+    """guides/search.json: one entry per part of each guide (the opening, then each <h2>), in both languages."""
+    out = []
+    for g in GUIDES:
+        for lang in ('en', 'es'):
+            d = g[lang]
+            url = f'/guides/{d["slug"]}/'
+            parts = re.split(r'(<h2 id="[^"]+">.*?</h2>)', with_ids(d['body'].strip()), flags=re.S)
+            out.append({'l': lang, 'u': url, 'g': d['short'], 'h': '', 'x': plain(d['desc'] + ' ' + parts[0])})
+            for i in range(1, len(parts) - 1, 2):
+                m = re.match(r'<h2 id="([^"]+)">(.*?)</h2>', parts[i], flags=re.S)
+                out.append({'l': lang, 'u': f'{url}#{m.group(1)}', 'g': d['short'], 'h': plain(m.group(2)), 'x': plain(parts[i + 1])})
+    return json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+
+
+# The search on the index: it loads guides/search.json the first time you type, and looks only in the
+# language you are reading. Every word has to be there (accents don't matter).
+SEARCH_JS = r'''<script>
+(function () {
+  var box = document.getElementById('q'), hits = document.getElementById('hits'), none = document.getElementById('nohits');
+  if (!box) return;
+  var root = document.documentElement, data = null, loading = null;
+  var ph = { es: box.getAttribute('data-ph-es'), en: box.getAttribute('data-ph-en') };
+  var lang = function () { return root.getAttribute('data-lang') === 'es' ? 'es' : 'en'; };
+  var setPh = function () { box.placeholder = ph[lang()]; };
+  setPh();
+  new MutationObserver(function () { setPh(); run(); }).observe(root, { attributes: true, attributeFilter: ['data-lang'] });
+  var fold = function (s) { var o = ''; for (var i = 0; i < s.length; i++) o += s[i].normalize('NFD').charAt(0).toLowerCase(); return o; };
+  var load = function () {
+    if (!loading) loading = fetch('/guides/search.json').then(function (r) { return r.json(); }).then(function (list) {
+      data = list.map(function (e) { e.ng = fold(e.g); e.nh = fold(e.h); e.nx = fold(e.x); return e; }); run();
+    }).catch(function () { loading = null; });
+    return loading;
+  };
+  var mark = function (el, text, words) {
+    var n = fold(text), i = 0;
+    while (i < text.length) {
+      var at = -1, len = 0;
+      words.forEach(function (w) { var j = n.indexOf(w, i); if (j >= 0 && (at < 0 || j < at)) { at = j; len = w.length; } });
+      if (at < 0) { el.appendChild(document.createTextNode(text.slice(i))); break; }
+      el.appendChild(document.createTextNode(text.slice(i, at)));
+      var m = document.createElement('mark'); m.textContent = text.slice(at, at + len); el.appendChild(m);
+      i = at + len;
+    }
+  };
+  var run = function () {
+    var q = fold(box.value).split(/[^a-z0-9]+/).filter(function (w) { return w.length > 1; });
+    hits.textContent = ''; none.hidden = true;
+    if (!q.length) return;
+    if (!data) { load(); return; }
+    var l = lang(), found = [];
+    data.forEach(function (e) {
+      if (e.l !== l) return;
+      var all = e.ng + ' ' + e.nh + ' ' + e.nx, score = 0;
+      for (var k = 0; k < q.length; k++) {
+        var w = q[k];
+        if (all.indexOf(w) < 0) return;
+        score += (e.ng.indexOf(w) >= 0 ? 6 : 0) + (e.nh.indexOf(w) >= 0 ? 4 : 0) + Math.min(3, e.nx.split(w).length - 1);
+      }
+      found.push({ e: e, s: score });
+    });
+    found.sort(function (a, b) { return b.s - a.s; });
+    found.slice(0, 8).forEach(function (f) {
+      var e = f.e, li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), sp = document.createElement('span');
+      a.href = e.u;
+      mark(b, e.h ? e.g + ' · ' + e.h : e.g, q);
+      // El fragmento, alrededor de la palabra buscada más rara en esa parte ("xiaomi", no "rutina").
+      var at = -1, few = 1e9; q.forEach(function (w) { var c = e.nx.split(w).length - 1; if (c > 0 && c < few) { few = c; at = e.nx.indexOf(w); } });
+      var from = Math.max(0, at - 60), snip = (from ? '… ' : '') + e.x.slice(from, from + 200) + (from + 200 < e.x.length ? ' …' : '');
+      mark(sp, snip, q);
+      a.appendChild(b); a.appendChild(sp); li.appendChild(a); hits.appendChild(li);
+    });
+    none.hidden = found.length > 0;
+  };
+  box.addEventListener('focus', load);
+  box.addEventListener('input', run);
+})();
+</script>
+'''
+
+
 def guide_page(g, lang):
     other = 'es' if lang == 'en' else 'en'
     d, o, t = g[lang], g[other], T[lang]
@@ -379,7 +511,7 @@ def guide_page(g, lang):
     more = ''.join(card(BY_KEY[k], lang, minutes=False) for k in related(key))
     eyebrow = (t['step'].format(n=PATH.index(key) + 1, total=len(PATH)) if key in PATH else t['guide'])
     crumb = f'<a href="/guides/{q}">{t["guides"]}</a> › <a href="/guides/{q}#{section_id(key)}">{section_name(key, lang)}</a>'
-    body = d['body'].strip()
+    body = with_ids(d['body'].strip())
     if demo:
         # Right after the lead paragraph: what the guide is about, then what it looks like.
         cut = body.index('</p>') + len('</p>') if body.startswith('<p class="lead">') else 0
@@ -411,7 +543,7 @@ def guide_page(g, lang):
 <h2>{t["related"]}</h2>
 <ul class="list compact">{more}</ul>
 <a class="all-link" href="/guides/{q}">{t["see_all"]} →</a>
-</main>
+{contact(lang)}</main>
 ''' + footer(lang))
 
 
@@ -457,6 +589,12 @@ def index_page():
 <h1 lang="en">Guides</h1><h1 lang="es">Guías</h1>
 <p class="lead" lang="en">{T["en"]["lead"]}</p>
 <p class="lead" lang="es">{T["es"]["lead"]}</p>
+<div class="search" role="search">
+<label for="q"><span lang="en">{T["en"]["search_label"]}</span><span lang="es">{T["es"]["search_label"]}</span></label>
+<input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" data-ph-en="{html.escape(T["en"]["search_ph"])}" data-ph-es="{html.escape(T["es"]["search_ph"])}" placeholder="{html.escape(T["en"]["search_ph"])}">
+<ul id="hits" class="list compact" aria-live="polite"></ul>
+<p id="nohits" class="none" hidden><span lang="en">{T["en"]["no_hits"]}</span><span lang="es">{T["es"]["no_hits"]}</span></p>
+</div>
 {both(chips)}
 <section id="start" class="path-box">{both(path)}</section>
 <aside id="help" class="callout">{both(help_box)}</aside>
@@ -465,7 +603,7 @@ def index_page():
   <p lang="en">{T["en"]["cta_p"]}</p><p lang="es">{T["es"]["cta_p"]}</p>
   <div class="btns"><a class="btn primary" href="{PLAY.format(key="indice")}"><span lang="en">{T["en"]["cta_btn"]}</span><span lang="es">{T["es"]["cta_btn"]}</span></a><a class="btn" href="/app/"><span lang="en">{T["en"]["cta_more"]}</span><span lang="es">{T["es"]["cta_more"]}</span></a></div>
 </aside>
-</main>
+{contact('en', ' lang="en"')}{contact('es', ' lang="es"')}</main>
 '''
     foot = footer('en')
     foot = foot.replace('>Guides</a>', '><span lang="es">Guías</span><span lang="en">Guides</span></a>')
@@ -488,7 +626,7 @@ def index_page():
 })();
 </script>
 ''' % (json.dumps(T['es']['idx_title']), json.dumps(T['en']['idx_title']))
-    return page + foot.replace('</body>', lang_js + '</body>')
+    return page + foot.replace('</body>', lang_js + SEARCH_JS + '</body>')
 
 
 def sitemap():
@@ -510,6 +648,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, 'guides.css'), 'w', encoding='utf-8').write(CSS.strip() + '\n')
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(index_page())
+    open(os.path.join(OUT, 'search.json'), 'w', encoding='utf-8').write(search_index())
     for g in GUIDES:
         for lang in ('en', 'es'):
             d = os.path.join(OUT, g[lang]['slug'])

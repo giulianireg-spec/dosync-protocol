@@ -100,6 +100,16 @@ ol.path small{display:block;font-size:12px;font-weight:600;color:var(--faint);ma
 .next b::after{content:" →"}
 .next span{display:block;font-size:15px;color:var(--muted);line-height:1.55}
 .all-link{display:inline-block;margin-top:16px;font-weight:600}
+.search{margin:26px 0 0}
+.search label{display:block;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
+.search input{width:100%;font:500 17px var(--font);color:var(--text);background:var(--plate);border:none;border-bottom:3px solid var(--edge);border-radius:6px;padding:14px 16px;-webkit-appearance:none;appearance:none}
+.search input:focus{outline:3px solid var(--pilot);outline-offset:2px}
+.search .list span{-webkit-line-clamp:3}
+.search mark{background:color-mix(in srgb,var(--pilot) 30%,transparent);color:inherit;border-radius:2px}
+.search .none{margin:14px 0 0;font-size:15px}
+.contact{margin:44px 0 0;background:var(--plate);border-left:5px solid var(--pilot);border-radius:6px;padding:20px 22px}
+.contact h2{font-size:20px;margin:0 0 4px}
+.contact p{font-size:15px;margin:0 0 14px}
 footer{margin-top:72px;padding:40px 0;background:var(--ink)}
 .footer-inner{max-width:1100px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
 .footer-links{display:flex;gap:24px;flex-wrap:wrap}

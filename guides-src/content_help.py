@@ -672,7 +672,7 @@ GUIDES_HELP = [
 
 <h2>Step by step</h2>
 <ol class="steps">
-  <li><strong>Install the hub.</strong> In the Raspberry Pi's terminal (or over SSH), paste:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>It takes a couple of minutes. It checks DoSync's signature before installing anything, and leaves it starting by itself.</li>
+  <li><strong>Install the hub.</strong> In the Raspberry Pi's terminal (or over SSH), paste:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>It takes a couple of minutes. It checks DoSync's signature before installing anything, and leaves it starting by itself. If it asks for a password (it does on Ubuntu), it's the one for your user on that computer, the one you log in with; nothing shows while you type it, and that's normal.</li>
   <li><strong>Link your phone.</strong> When it finishes, it shows a QR code. On the same Wi-Fi, point your phone's camera at it, or type the 16-character code in <em>Settings → DoSync hub → Link a hub</em>. It works once, for 10 minutes; for another one: <code>sudo dosync-hub vincular</code></li>
   <li><strong>Hand your devices over:</strong> <em>Settings → DoSync hub → Choose which devices the hub controls</em>.</li>
   <li><strong>Try it from outside:</strong> turn off your phone's Wi-Fi and turn on a light. The order goes through an encrypted relay, with no ports to open on your router.</li>
@@ -697,11 +697,21 @@ GUIDES_HELP = [
 <ul>
   <li>It updates itself, only with versions signed by DoSync. If a new one doesn't start, it goes back to the previous one.</li>
   <li>To check that it's working: <code>sudo dosync-hub estado</code></li>
-  <li>If someone has physical access to the Raspberry Pi, they could read its memory card. Keep it inside the house.</li>
+  <li>If someone has physical access to the Raspberry Pi, they could read its memory card. Keep it inside the house, and if you lose it, see below.</li>
   <li>If it doesn't start, run the installer again. If you installed it on or after 15 December 2026 and before version 0.4.0, you need to: those versions crashed at start and couldn't update themselves. Your data stays as it was.</li>
   <li>An AI agent that speaks MCP (like Claude Desktop) can use the hub's devices over SSH, with <code>sudo dosync-hub mcp</code>. What's sensitive, like opening a gate, waits for you to confirm it in the app. How to set it up is in the full guide.</li>
   <li>All the commands, and how to uninstall it, are in the <a href="{HUB_GUIDE_EN}">full guide on GitHub</a>.</li>
 </ul>
+
+<h2 id="lost">If you lose the hub or give it away</h2>
+<p>The hub's data isn't encrypted on its memory card. Nobody can read it over the network, but whoever has the card in their hands can. If the hub is stolen or lost:</p>
+<ul>
+  <li>Change the AI key you gave it for the cameras: delete it on your AI provider's page and create a new one.</li>
+  <li>Change the password of the brand accounts you gave the hub (Smart Life or Tuya, for example), and the access keys if you created any for DoSync.</li>
+  <li>Change the cameras' passwords.</li>
+  <li>On your phone, <em>Settings → DoSync hub → <strong>Unlink the hub</strong></em>.</li>
+</ul>
+<p>Before you give it away or sell it, erase its data: uninstall the hub (the commands are in the full guide) or format the memory card. If the hub is a phone, on that phone: <em>Settings → DoSync hub → <strong>Turn off and erase everything</strong></em>.</p>
 ''',
     },
     'es': {
@@ -738,7 +748,7 @@ GUIDES_HELP = [
 
 <h2>Paso a paso</h2>
 <ol class="steps">
-  <li><strong>Instala el hub.</strong> En la terminal de la Raspberry Pi (o por SSH), pega:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>Tarda un par de minutos. Comprueba la firma de DoSync antes de instalar nada, y queda arrancando solo.</li>
+  <li><strong>Instala el hub.</strong> En la terminal de la Raspberry Pi (o por SSH), pega:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>Tarda un par de minutos. Comprueba la firma de DoSync antes de instalar nada, y queda arrancando solo. Si te pide una contraseña (en Ubuntu pasa), es la de tu usuario en esa computadora, la que usas para entrar; mientras la escribes no se ve nada, y es normal.</li>
   <li><strong>Vincula tu teléfono.</strong> Al terminar muestra un QR. En el mismo WiFi, apúntale con la cámara del teléfono, o escribe el código de 16 caracteres en <em>Ajustes → Hub DoSync → Vincular un hub</em>. Sirve una vez, por 10 minutos; para pedir otro: <code>sudo dosync-hub vincular</code></li>
   <li><strong>Pásale tus aparatos:</strong> <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>.</li>
   <li><strong>Pruébalo desde afuera:</strong> apaga el WiFi del teléfono y prende una luz. La orden va por un relevo cifrado, sin abrir puertos en el router.</li>
@@ -763,11 +773,21 @@ GUIDES_HELP = [
 <ul>
   <li>Se actualiza solo, siempre con versiones firmadas por DoSync. Si una nueva no arranca, vuelve a la anterior.</li>
   <li>Para ver si está funcionando: <code>sudo dosync-hub estado</code></li>
-  <li>Quien tenga la Raspberry Pi en la mano podría leer su tarjeta de memoria. Déjala adentro de la casa.</li>
+  <li>Quien tenga la Raspberry Pi en la mano podría leer su tarjeta de memoria. Déjala adentro de la casa, y si la pierdes, mira abajo.</li>
   <li>Si no arranca, vuelve a correr el instalador. Si lo instalaste desde el 15 de diciembre de 2026 y antes de la versión 0.4.0, hace falta: esas versiones se caían al arrancar y no podían actualizarse solas. Tus datos quedan como estaban.</li>
   <li>Un agente de IA que entiende MCP (como Claude Desktop) puede usar los aparatos del hub por SSH, con <code>sudo dosync-hub mcp</code>. Lo delicado, como abrir un portón, espera que lo confirmes en la app. Cómo configurarlo está en la guía completa.</li>
   <li>Todos los comandos, y cómo desinstalarlo, están en la <a href="{HUB_GUIDE_ES}">guía completa en GitHub</a>.</li>
 </ul>
+
+<h2 id="perdido">Si pierdes el hub o lo regalas</h2>
+<p>Los datos del hub no están cifrados en su tarjeta de memoria. Por la red nadie puede leerlos, pero quien tenga la tarjeta en la mano, sí. Si te roban el hub o lo pierdes:</p>
+<ul>
+  <li>Cambia la clave de la IA que le pasaste para las cámaras: bórrala en la página de tu proveedor de IA y crea otra.</li>
+  <li>Cambia la contraseña de las cuentas de marcas que le pasaste al hub (Smart Life o Tuya, por ejemplo), y las claves de acceso si creaste alguna para DoSync.</li>
+  <li>Cambia las contraseñas de las cámaras.</li>
+  <li>En tu teléfono, <em>Ajustes → Hub DoSync → <strong>Desvincular el hub</strong></em>.</li>
+</ul>
+<p>Antes de regalarlo o venderlo, borra sus datos: desinstala el hub (los comandos están en la guía completa) o formatea la tarjeta de memoria. Si el hub es un teléfono, en ese teléfono: <em>Ajustes → Hub DoSync → <strong>Apagar y borrar todo</strong></em>.</p>
 ''',
     },
   },

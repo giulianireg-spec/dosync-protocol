@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart locks, gates and garage doors: control them from your phone without surprises", "description": "How DoSync handles what lets people in: it always asks before opening, also in routines and scenes. Who can open, and how to set up a gate on a relay.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/smart-locks-gates-garage-doors/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Locks, gates and garage doors", "description": "How DoSync handles what lets people in: it always asks before opening, also in routines and scenes. Who can open, and how to set up a gate on a relay.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/doors-en.jpg", "contentUrl": "https://dosync.dev/guides/video/doors-en.mp4", "uploadDate": "2026-12-28"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart locks, gates and garage doors: control them from your phone without surprises", "description": "How DoSync handles what lets people in: it always asks before opening, also in routines and scenes. Who can open, and how to set up a gate on a relay.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/smart-locks-gates-garage-doors/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Locks, gates and garage doors", "description": "How DoSync handles what lets people in: it always asks before opening, also in routines and scenes. Who can open, and how to set up a gate on a relay.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/doors-en.jpg", "contentUrl": "https://dosync.dev/guides/video/doors-en.mp4", "uploadDate": "2026-12-30"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,7 +44,7 @@
 <h1>Smart locks, gates and garage doors: control them from your phone without surprises</h1>
 <p class="lead">A light that turns on by mistake is a nuisance. A gate that opens by mistake is a problem. That's why DoSync treats anything that lets people in differently: <strong>it asks before opening, always</strong>.</p>
 <figure class="demo"><video controls muted playsinline preload="none" width="720" height="1280" poster="/guides/video/doors-en.jpg"><source src="/guides/video/doors-en.mp4" type="video/mp4">Video: Locks, gates and garage doors. Your browser can't play it here: <a href="/guides/video/doors-en.mp4">download it</a>.</video><figcaption>How it looks in the app (no sound)</figcaption></figure>
-<h2>What asks and what doesn't</h2>
+<h2 id="what-asks-and-what-doesn-t">What asks and what doesn't</h2>
 <ul>
   <li><strong>It asks:</strong> unlocking a lock, opening a gate or a garage door, disarming an alarm.</li>
   <li><strong>It doesn't ask:</strong> locking, closing, stopping, arming. The safe side goes straight through.</li>
@@ -52,14 +52,14 @@
 </ul>
 <p>The request shows up on the Home tab as <em>Waiting for your confirmation</em>. It expires after 15 minutes: a door you asked for at 7 doesn't open at 7:30.</p>
 
-<h2>Which ones you can connect</h2>
+<h2 id="which-ones-you-can-connect">Which ones you can connect</h2>
 <ul>
   <li><strong>Locks:</strong> Nuki, tedee, SwitchBot, and the ones you have in Home Assistant, SmartThings or Zigbee2MQTT.</li>
   <li><strong>Garage doors and gates:</strong> Tailwind, Somfy TaHoma, any motor you control with a relay (Shelly, Sonoff, Tasmota, Smart Life), and the ones with a radio remote, through a Broadlink with radio: <a href="../broadlink-learn-any-remote/">how to teach it the remote</a>.</li>
 </ul>
 <p>Look up the brand (Nuki, Shelly, Sonoff…) in <em>Devices → Add a device</em>.</p>
 
-<h2>A gate on a relay: one thing to check</h2>
+<h2 id="a-gate-on-a-relay-one-thing-to-check">A gate on a relay: one thing to check</h2>
 <p>A Shelly wired to the gate's motor looks like a plug to the app. DoSync goes by its name: if it says "gate", "garage", "door" or similar, it asks before doing anything. If you named it "Relay 1", it can't know.</p>
 <ol class="steps">
   <li>Open its card under <em>My devices</em>.</li>
@@ -68,20 +68,20 @@
 </ol>
 <p class="note">If the same pulse opens and closes the gate, the app doesn't know which of the two it's going to do, so it asks both times. To know whether it's open, add a <a href="../door-motion-temperature-sensors/">door sensor</a>.</p>
 
-<h2>In scenes and routines</h2>
+<h2 id="in-scenes-and-routines">In scenes and routines</h2>
 <ul>
   <li>"Night" can <strong>lock</strong> the door by itself: that doesn't ask.</li>
   <li>If a scene includes opening, everything else is done and the opening waits for you.</li>
   <li>A routine that opens at a certain time doesn't open: it sends you a notice, and you confirm in the app. It's on purpose: an order nobody is looking at doesn't open your house.</li>
 </ul>
 
-<h2>Other people at home</h2>
+<h2 id="other-people-at-home">Other people at home</h2>
 <p>With a <a href="../old-phone-smart-home-hub/">hub</a>, each linked phone is an <em>owner</em> or a <em>member</em>. A member can't unlock or open until an owner turns on <em>Can unlock locks and gates and disarm the alarm</em> for their phone. And only owners see who did what.</p>
 
-<h2>If someone picks up your phone</h2>
+<h2 id="if-someone-picks-up-your-phone">If someone picks up your phone</h2>
 <p>Turn on <em>Settings → Security</em>: DoSync asks for your fingerprint, your face or a PIN before showing your home. <a href="../widget-quick-settings-app-lock/">How to set it up</a>.</p>
 
-<h2>Good to know</h2>
+<h2 id="good-to-know">Good to know</h2>
 <ul>
   <li>Want to be warned when a door opens? It's in <a href="../smart-home-alerts-while-away/">alerts while you're away</a>.</li>
   <li>Keep a physical key. No app works without power or internet everywhere.</li>
@@ -96,6 +96,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/smart-life-wiz-shelly-hue-one-app/"><b>Smart Life, WiZ, Shelly and Hue in one app</b><span>Four brands, four apps? DoSync puts them together on one screen and lets you control them in plain words. How to add each one.</span></a></li><li><a href="/guides/control-tv-from-phone/"><b>Your TV from your phone</b><span>Samsung, LG, Sony, Philips, Android TV, Roku and Fire TV over Wi-Fi, and any TV with a remote by infrared. Volume, apps, inputs, typing a search, and turning it on.</span></a></li><li><a href="/guides/control-air-conditioner-from-phone/"><b>Your AC from your phone (infrared)</b><span>If your phone has an infrared emitter, it&#x27;s already a remote for your AC: 288 models from 111 brands, and you can say &quot;set the bedroom AC to 22&quot;.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

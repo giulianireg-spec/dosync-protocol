@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Turn an old Android phone into your smart home hub", "description": "Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/old-phone-smart-home-hub/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Turn an old Android phone into your smart home hub", "description": "Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/old-phone-smart-home-hub/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,7 +44,7 @@
 <h1>Turn an old Android phone into your smart home hub</h1>
 <p class="lead">That phone in the drawer has Wi-Fi, Bluetooth, often an infrared emitter and its own battery. Plugged in at home, it can run your smart home while you're out, and your everyday phone controls it from anywhere.</p>
 
-<h2>What a hub does</h2>
+<h2 id="what-a-hub-does">What a hub does</h2>
 <p>With DoSync, your phone is already the hub: it talks to your devices directly over your Wi-Fi. The catch is that when you leave home with it, the routines and the devices that only answer on your network go with you. A hub is a device that <strong>stays home</strong> and does that job all the time.</p>
 <ul>
   <li>Routines run on time even when your phone is out.</li>
@@ -52,7 +52,7 @@
   <li>Several phones (yours, your partner's) share the same devices.</li>
 </ul>
 
-<h2>Why an old phone and not a Raspberry Pi</h2>
+<h2 id="why-an-old-phone-and-not-a-raspberry-pi">Why an old phone and not a Raspberry Pi</h2>
 <ul>
   <li><strong>You don't buy anything.</strong> You use a phone you already have.</li>
   <li><strong>It installs like any app.</strong> No terminal, no commands.</li>
@@ -60,7 +60,7 @@
   <li><strong>It has its own battery,</strong> so a short power cut doesn't take it down (as long as your router has power too).</li>
 </ul>
 
-<h2>What you need</h2>
+<h2 id="what-you-need">What you need</h2>
 <ul>
   <li>A phone with <strong>Android 8 or newer</strong>. A cracked screen or a tired battery is fine: it will always be plugged in.</li>
   <li>Its charger, in an outlet where the Wi-Fi is good.</li>
@@ -68,7 +68,7 @@
 </ul>
 <p class="note">If the phone still has your personal stuff, factory reset it first and use it only as a hub.</p>
 
-<h2>Step by step</h2>
+<h2 id="step-by-step">Step by step</h2>
 <ol class="steps">
   <li><strong>Install DoSync on the old phone</strong> from Google Play (or the APK from GitHub, which doesn't need a Google account).</li>
   <li><strong>Turn on hub mode:</strong> Settings → DoSync hub → This phone as a hub → <em>Use as hub</em>. Allow notifications, and set DoSync to <em>Unrestricted</em> in the battery settings the app opens. Otherwise Android may put the hub to sleep.</li>
@@ -80,12 +80,13 @@
 
 <p>Some brands (Xiaomi, Samsung, Huawei, OPPO, vivo, Motorola) need one more battery permission so the hub isn't killed. The full guide lists each one: <a href="https://github.com/giulianireg-spec/dosync-app-beta/blob/main/hub/README.md">DoSync hub guide on GitHub</a>.</p>
 
-<h2>Good to know</h2>
+<h2 id="good-to-know">Good to know</h2>
 <ul>
   <li>It works on recent Android versions too: testers run it as a hub on Android 17 and as the second phone on LineageOS.</li>
   <li>Leave it plugged in. If the phone can limit charging to 80%, turn that on: it's kinder to the battery.</li>
   <li>It stops answering or the phone doesn't find it? <a href="../smart-home-troubleshooting/#hub">What to check</a>.</li>
   <li>To stop, tap <em>Stop using as hub</em>. You can keep the linked phones for later or erase everything.</li>
+  <li>If you lose it or give it away: <a href="../dosync-hub-raspberry-pi/#lost">what to change and how to erase it</a>.</li>
 </ul>
 </article>
 <aside class="cta">
@@ -96,6 +97,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/smart-home-alerts-while-away/"><b>Alerts while you are away</b><span>Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it&#x27;s locked. What each alert covers, and what it doesn&#x27;t.</span></a></li><li><a href="/guides/why-a-smart-device-stopped-responding/"><b>When something stops responding</b><span>When a camera, a sensor or a lock stops responding, DoSync tells you why if it can: only that device, a whole area, the Wi-Fi, the internet or the power. And alerts for power and internet cuts.</span></a></li><li><a href="/guides/smart-home-troubleshooting/"><b>Problems and fixes</b><span>Your lights don&#x27;t show up, a routine didn&#x27;t run, the infrared doesn&#x27;t respond, the app didn&#x27;t understand you. What to check first for each one in DoSync.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

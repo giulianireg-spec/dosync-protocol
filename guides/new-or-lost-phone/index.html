@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "New phone or lost phone: what happens to your smart home", "description": "How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/new-or-lost-phone/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "New phone or lost phone", "description": "How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/phone-en.jpg", "contentUrl": "https://dosync.dev/guides/video/phone-en.mp4", "uploadDate": "2026-12-28"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "New phone or lost phone: what happens to your smart home", "description": "How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/new-or-lost-phone/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "New phone or lost phone", "description": "How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/phone-en.jpg", "contentUrl": "https://dosync.dev/guides/video/phone-en.mp4", "uploadDate": "2026-12-30"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,13 +44,13 @@
 <h1>New phone or lost phone: what happens to your smart home</h1>
 <p class="lead">DoSync keeps your home on your phone, not on a server of ours. That means nobody else has your data, and also that the phone matters. Here's what to do when you change it, and when you lose it.</p>
 <figure class="demo"><video controls muted playsinline preload="none" width="720" height="1280" poster="/guides/video/phone-en.jpg"><source src="/guides/video/phone-en.mp4" type="video/mp4">Video: New phone or lost phone. Your browser can't play it here: <a href="/guides/video/phone-en.mp4">download it</a>.</video><figcaption>How it looks in the app (no sound)</figcaption></figure>
-<h2>Before anything happens: two minutes</h2>
+<h2 id="before-anything-happens-two-minutes">Before anything happens: two minutes</h2>
 <ul>
   <li><strong>A backup:</strong> <em>Settings → Homes → Move this home to another phone → Create backup</em>. Save the text and the password somewhere other than the phone. One per home. The copies the phone saves on its own aren't enough: they stay on it. <a href="../several-homes-and-backup/">Step by step</a>.</li>
   <li><strong>The app lock:</strong> <em>Settings → Security</em>. With your fingerprint or a PIN, whoever finds your phone unlocked can't control your home. <a href="../widget-quick-settings-app-lock/">How it works</a>.</li>
 </ul>
 
-<h2>If you're changing phones</h2>
+<h2 id="if-you-re-changing-phones">If you're changing phones</h2>
 <ol class="steps">
   <li>On the old one, create the backup.</li>
   <li>On the new one, install DoSync and go to <em>Settings → Homes → Move this home to another phone → Restore</em>. Paste the text and type the password.</li>
@@ -60,7 +60,7 @@
 <p class="note">Did you use the phone's own infrared? If the new one doesn't have it, those remotes won't work on it: you need a <a href="../broadlink-learn-any-remote/">Broadlink</a>.</p>
 <p>And the old phone, if it still works, can stay at home <a href="../old-phone-smart-home-hub/">as a hub</a>.</p>
 
-<h2>If you lost it</h2>
+<h2 id="if-you-lost-it">If you lost it</h2>
 <ol class="steps">
   <li><strong>Lock or erase it</strong> with Google's Find My Device, as you would for anything else on the phone.</li>
   <li><strong>Take it off the hub,</strong> if you have one. From another linked phone that's an owner: <em>Settings → DoSync hub → Linked phones → Remove</em>.</li>
@@ -68,17 +68,17 @@
   <li><strong>On the new phone,</strong> restore the backup, link the hub again and reconnect the accounts whose password or token you changed.</li>
 </ol>
 
-<h2>The hub, in detail</h2>
+<h2 id="the-hub-in-detail">The hub, in detail</h2>
 <ul>
   <li>The hub keeps working without your phone: devices, routines and alerts stay as they were.</li>
   <li>The routines the lost phone had passed to the hub keep running while it stays linked. When you remove it, they stop; they come back when you link the new phone as an owner, with the backup restored.</li>
   <li>Was the lost phone the only owner? On a hub phone, open DoSync on that phone and tap <em>Make owner</em> under another phone, or <em>Forget this phone</em> under the lost one. On a Raspberry Pi, <code>sudo dosync-hub teléfonos</code> lists the phones and <code>sudo dosync-hub dueño 2</code> makes number 2 an owner. <a href="../dosync-hub-raspberry-pi/">The Pi guide</a>.</li>
 </ul>
 
-<h2>And the people you invited?</h2>
+<h2 id="and-the-people-you-invited">And the people you invited?</h2>
 <p>Nothing changes for them: an invitation is a copy, and it stays on their phone. An invitation nobody used expires after 7 days. <a href="../share-smart-home-with-family/">Sharing your home</a>.</p>
 
-<h2>Without a backup</h2>
+<h2 id="without-a-backup">Without a backup</h2>
 <p>You start over on the new phone: search your Wi-Fi again, connect your accounts and write your scenes and routines. If you have a hub, the devices it controls come back when you link the phone again.</p>
 </article>
 <aside class="cta">
@@ -89,6 +89,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/is-dosync-safe-privacy-security/"><b>Security and privacy</b><span>What stays on your phone, what always asks for confirmation, how the hub and remote access are encrypted, what happens with camera photos, and what DoSync can&#x27;t protect.</span></a></li><li><a href="/guides/share-smart-home-with-family/"><b>Your home for the whole family</b><span>Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.</span></a></li><li><a href="/guides/several-homes-and-backup/"><b>Several homes and backups</b><span>Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

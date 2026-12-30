@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cerraduras, portones y puertas: manéjalos desde el celular sin sorpresas", "description": "Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/cerraduras-portones-y-puertas/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Cerraduras, portones y puertas", "description": "Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.", "inLanguage": "es", "thumbnailUrl": "https://dosync.dev/guides/video/doors-es.jpg", "contentUrl": "https://dosync.dev/guides/video/doors-es.mp4", "uploadDate": "2026-12-28"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cerraduras, portones y puertas: manéjalos desde el celular sin sorpresas", "description": "Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/cerraduras-portones-y-puertas/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Cerraduras, portones y puertas", "description": "Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.", "inLanguage": "es", "thumbnailUrl": "https://dosync.dev/guides/video/doors-es.jpg", "contentUrl": "https://dosync.dev/guides/video/doors-es.mp4", "uploadDate": "2026-12-30"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -44,7 +44,7 @@
 <h1>Cerraduras, portones y puertas: manéjalos desde el celular sin sorpresas</h1>
 <p class="lead">Una luz que se prende por error molesta. Un portón que se abre por error es un problema. Por eso DoSync trata distinto a todo lo que deja entrar a alguien: <strong>pregunta antes de abrir, siempre</strong>.</p>
 <figure class="demo"><video controls muted playsinline preload="none" width="720" height="1280" poster="/guides/video/doors-es.jpg"><source src="/guides/video/doors-es.mp4" type="video/mp4">Video: Cerraduras, portones y puertas. Tu navegador no puede mostrarlo aquí: <a href="/guides/video/doors-es.mp4">descárgalo</a>.</video><figcaption>Así se ve en la app (sin sonido)</figcaption></figure>
-<h2>Qué pregunta y qué no</h2>
+<h2 id="que-pregunta-y-que-no">Qué pregunta y qué no</h2>
 <ul>
   <li><strong>Pregunta:</strong> destrabar una cerradura, abrir un portón o un garage, desarmar una alarma.</li>
   <li><strong>No pregunta:</strong> cerrar, trabar, detener, armar. Lo seguro pasa directo.</li>
@@ -52,14 +52,14 @@
 </ul>
 <p>El pedido aparece en la pestaña Casa como <em>Esperando tu confirmación</em>. Vence a los 15 minutos: una puerta que pediste a las 7 no se abre a las 7:30.</p>
 
-<h2>Cuáles puedes conectar</h2>
+<h2 id="cuales-puedes-conectar">Cuáles puedes conectar</h2>
 <ul>
   <li><strong>Cerraduras:</strong> Nuki, tedee, SwitchBot, y las que tengas en Home Assistant, SmartThings o Zigbee2MQTT.</li>
   <li><strong>Portones y garages:</strong> Tailwind, Somfy TaHoma, cualquier motor que manejes con un relé (Shelly, Sonoff, Tasmota, Smart Life), y los de control remoto de radio, con un Broadlink con radio: <a href="../broadlink-aprender-cualquier-control/">cómo enseñarle el control</a>.</li>
 </ul>
 <p>Busca la marca (Nuki, Shelly, Sonoff…) en <em>Aparatos → Agregar un aparato</em>.</p>
 
-<h2>Un portón con un relé: algo para revisar</h2>
+<h2 id="un-porton-con-un-rele-algo-para-revisar">Un portón con un relé: algo para revisar</h2>
 <p>Un Shelly conectado al motor del portón es un enchufe para la app. DoSync se guía por el nombre: si dice "portón", "garage", "puerta" o algo parecido, pregunta antes de hacer nada. Si le pusiste "Relé 1", no puede saberlo.</p>
 <ol class="steps">
   <li>Abre su tarjeta en <em>Mis aparatos</em>.</li>
@@ -68,20 +68,20 @@
 </ol>
 <p class="note">Si el mismo pulso abre y cierra el portón, la app no sabe cuál de las dos va a hacer, así que pregunta siempre. Para saber si está abierto, suma un <a href="../sensores-puerta-movimiento-temperatura/">sensor de puerta</a>.</p>
 
-<h2>En escenas y rutinas</h2>
+<h2 id="en-escenas-y-rutinas">En escenas y rutinas</h2>
 <ul>
   <li>"Noche" puede <strong>cerrar con llave</strong> sola: eso no pregunta.</li>
   <li>Si una escena incluye abrir algo, hace todo lo demás y esa parte te espera.</li>
   <li>Una rutina que abre a cierta hora no abre: te manda un aviso y lo confirmas en la app. Es a propósito: una orden que nadie está mirando no abre tu casa.</li>
 </ul>
 
-<h2>Las demás personas de la casa</h2>
+<h2 id="las-demas-personas-de-la-casa">Las demás personas de la casa</h2>
 <p>Con un <a href="../telefono-viejo-hub-domotica/">hub</a>, cada teléfono vinculado es <em>dueño</em> o <em>miembro</em>. Un miembro no puede destrabar ni abrir hasta que un dueño activa <em>Puede abrir cerraduras, portones y desarmar la alarma</em> para su teléfono. Y solo los dueños ven quién hizo qué.</p>
 
-<h2>Si alguien agarra tu teléfono</h2>
+<h2 id="si-alguien-agarra-tu-telefono">Si alguien agarra tu teléfono</h2>
 <p>Activa <em>Ajustes → Seguridad</em>: DoSync pide tu huella, tu cara o un PIN antes de mostrar tu casa. <a href="../widget-ajustes-rapidos-y-bloqueo/">Cómo activarlo</a>.</p>
 
-<h2>Bueno saber</h2>
+<h2 id="bueno-saber">Bueno saber</h2>
 <ul>
   <li>¿Quieres que te avise cuando se abre una puerta? Está en <a href="../avisos-de-seguridad-cuando-no-estas/">avisos cuando no estás</a>.</li>
   <li>Guarda una llave de las de siempre. Sin luz o sin internet, ninguna app te garantiza abrir.</li>
@@ -96,6 +96,7 @@
 <h2>Te puede servir</h2>
 <ul class="list compact"><li><a href="/guides/smart-life-wiz-shelly-hue-una-app/"><b>Smart Life, WiZ, Shelly y Hue en una app</b><span>¿Cuatro marcas, cuatro apps? DoSync las junta en una pantalla y las manejas diciendo lo que quieres. Cómo agregar cada una.</span></a></li><li><a href="/guides/controlar-la-tele-desde-el-celular/"><b>La tele desde el celular</b><span>Samsung, LG, Sony, Philips, Android TV, Roku y Fire TV por WiFi, y cualquier tele con control por infrarrojo. Volumen, apps, entradas, escribir en el buscador y prenderla.</span></a></li><li><a href="/guides/controlar-aire-acondicionado-desde-el-celular/"><b>El aire desde el celular (infrarrojo)</b><span>Si tu teléfono tiene emisor infrarrojo, ya es el control de tu aire: 288 modelos de 111 marcas, y puedes decir &quot;pon el aire del cuarto en 22&quot;.</span></a></li></ul>
 <a class="all-link" href="/guides/?lang=es">Ver todas las guías →</a>
+<aside class="contact"><h2>¿No encontraste lo que buscabas?</h2><p>Escríbeme y te respondo yo, que hago DoSync. Cuéntame qué teléfono tienes y qué aparato quieres usar.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escribir a rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

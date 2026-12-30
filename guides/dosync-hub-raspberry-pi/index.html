@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "DoSync hub on a Raspberry Pi: install it with one command", "description": "A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/dosync-hub-raspberry-pi/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "DoSync hub on a Raspberry Pi: install it with one command", "description": "A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/dosync-hub-raspberry-pi/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,7 +44,7 @@
 <h1>DoSync hub on a Raspberry Pi: install it with one command</h1>
 <p class="lead">You don't need a hub to use DoSync. But if you have a Raspberry Pi or an old computer that's always on, it can control your devices when the phone isn't home: it runs the routines and answers you from outside. It's free and optional.</p>
 
-<h2>Raspberry Pi or old phone?</h2>
+<h2 id="raspberry-pi-or-old-phone">Raspberry Pi or old phone?</h2>
 <div class="compare">
   <div class="card"><h3>Raspberry Pi or computer</h3><ul>
     <li>Always on, connected by cable if you want</li>
@@ -60,29 +60,29 @@
   </ul></div>
 </div>
 
-<h2>What you need</h2>
+<h2 id="what-you-need">What you need</h2>
 <ul>
   <li>A <strong>Raspberry Pi 3, 4 or 5</strong> with the <strong>64-bit</strong> Raspberry Pi OS, or any computer with Debian, Ubuntu or another Linux with systemd.</li>
   <li>That it's on the same network as your devices.</li>
   <li>The DoSync app on your phone.</li>
 </ul>
 
-<h2>Step by step</h2>
+<h2 id="step-by-step">Step by step</h2>
 <ol class="steps">
-  <li><strong>Install the hub.</strong> In the Raspberry Pi's terminal (or over SSH), paste:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>It takes a couple of minutes. It checks DoSync's signature before installing anything, and leaves it starting by itself.</li>
+  <li><strong>Install the hub.</strong> In the Raspberry Pi's terminal (or over SSH), paste:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>It takes a couple of minutes. It checks DoSync's signature before installing anything, and leaves it starting by itself. If it asks for a password (it does on Ubuntu), it's the one for your user on that computer, the one you log in with; nothing shows while you type it, and that's normal.</li>
   <li><strong>Link your phone.</strong> When it finishes, it shows a QR code. On the same Wi-Fi, point your phone's camera at it, or type the 16-character code in <em>Settings → DoSync hub → Link a hub</em>. It works once, for 10 minutes; for another one: <code>sudo dosync-hub vincular</code></li>
   <li><strong>Hand your devices over:</strong> <em>Settings → DoSync hub → Choose which devices the hub controls</em>.</li>
   <li><strong>Try it from outside:</strong> turn off your phone's Wi-Fi and turn on a light. The order goes through an encrypted relay, with no ports to open on your router.</li>
 </ol>
 
-<h2>Who does what</h2>
+<h2 id="who-does-what">Who does what</h2>
 <p>The first phone you link is the <strong>owner</strong>: it chooses which devices the hub controls and hands it the routines. The next ones are <strong>members</strong>: they use the devices, and need your permission to open a lock or a gate. You can change it in <em>Settings → DoSync hub</em>.</p>
 <p>To link another phone, you don't need the terminal: on an owner phone, <em>Settings → DoSync hub → <strong>Link another phone</strong></em>, choose owner or member, and the other phone scans the QR. The code works once.</p>
 
-<h2>Matter devices</h2>
+<h2 id="matter-devices">Matter devices</h2>
 <p>In <em>Settings → DoSync hub</em>, tap <strong>Add a Matter device</strong> and type its 11-digit code. It works for Matter over Wi-Fi; Matter over Thread isn't supported yet.</p>
 
-<h2>Zigbee devices</h2>
+<h2 id="zigbee-devices">Zigbee devices</h2>
 <p>With a Zigbee USB adapter (dongle) plugged into the hub, the hub runs its own Zigbee network, without Home Assistant or any other app. It knows thousands of models, Tuya's Zigbee devices included.</p>
 <ol class="steps">
   <li>In <em>Settings → DoSync hub</em>, tap <strong>Use the Zigbee dongle</strong>. If the dongle already had a network (from Home Assistant, for example), it's erased and those devices have to be added again.</li>
@@ -90,15 +90,25 @@
 </ol>
 <p>Zigbee sensors report at once and set off routines without waiting. If you try it, tell us how it went: <a href="mailto:rgiuliani@dosync.dev">rgiuliani@dosync.dev</a>.</p>
 
-<h2>Good to know</h2>
+<h2 id="good-to-know">Good to know</h2>
 <ul>
   <li>It updates itself, only with versions signed by DoSync. If a new one doesn't start, it goes back to the previous one.</li>
   <li>To check that it's working: <code>sudo dosync-hub estado</code></li>
-  <li>If someone has physical access to the Raspberry Pi, they could read its memory card. Keep it inside the house.</li>
+  <li>If someone has physical access to the Raspberry Pi, they could read its memory card. Keep it inside the house, and if you lose it, see below.</li>
   <li>If it doesn't start, run the installer again. If you installed it on or after 15 December 2026 and before version 0.4.0, you need to: those versions crashed at start and couldn't update themselves. Your data stays as it was.</li>
   <li>An AI agent that speaks MCP (like Claude Desktop) can use the hub's devices over SSH, with <code>sudo dosync-hub mcp</code>. What's sensitive, like opening a gate, waits for you to confirm it in the app. How to set it up is in the full guide.</li>
   <li>All the commands, and how to uninstall it, are in the <a href="https://github.com/giulianireg-spec/dosync-app-beta/blob/main/hub/README.md">full guide on GitHub</a>.</li>
 </ul>
+
+<h2 id="lost">If you lose the hub or give it away</h2>
+<p>The hub's data isn't encrypted on its memory card. Nobody can read it over the network, but whoever has the card in their hands can. If the hub is stolen or lost:</p>
+<ul>
+  <li>Change the AI key you gave it for the cameras: delete it on your AI provider's page and create a new one.</li>
+  <li>Change the password of the brand accounts you gave the hub (Smart Life or Tuya, for example), and the access keys if you created any for DoSync.</li>
+  <li>Change the cameras' passwords.</li>
+  <li>On your phone, <em>Settings → DoSync hub → <strong>Unlink the hub</strong></em>.</li>
+</ul>
+<p>Before you give it away or sell it, erase its data: uninstall the hub (the commands are in the full guide) or format the memory card. If the hub is a phone, on that phone: <em>Settings → DoSync hub → <strong>Turn off and erase everything</strong></em>.</p>
 </article>
 <aside class="cta">
   <h2>Try DoSync, free</h2>
@@ -108,6 +118,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/smart-home-local-ai-ollama/"><b>Your home with a local AI (Ollama)</b><span>&quot;I&#x27;m going to bed&quot;, &quot;I&#x27;m hot&quot;: free-form phrases understood by a model running on your own computer. Your commands never leave home.</span></a></li><li><a href="/guides/home-assistant-alternative-on-your-phone/"><b>A Home Assistant alternative, no server</b><span>Control your lights, AC and plugs in plain words, with your phone as the hub.</span></a></li><li><a href="/guides/connect-home-assistant-to-dosync/"><b>Connect Home Assistant</b><span>Control what you have in Home Assistant by saying what you want, next to the rest of your devices. The token, what comes along and what stays there.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

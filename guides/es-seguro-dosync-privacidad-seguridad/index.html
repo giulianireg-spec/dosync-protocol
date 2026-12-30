@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "¿Es seguro DoSync? Cómo protege tu casa, tus cámaras y tus datos", "description": "Qué se queda en tu teléfono, qué pide siempre confirmación, cómo se cifran el hub y el acceso desde afuera, qué pasa con las fotos de las cámaras y qué no puede proteger DoSync.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/es-seguro-dosync-privacidad-seguridad/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "¿Es seguro DoSync? Cómo protege tu casa, tus cámaras y tus datos", "description": "Qué se queda en tu teléfono, qué pide siempre confirmación, cómo se cifran el hub y el acceso desde afuera, qué pasa con las fotos de las cámaras y qué no puede proteger DoSync.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/es-seguro-dosync-privacidad-seguridad/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -44,14 +44,14 @@
 <h1>¿Es seguro DoSync? Cómo protege tu casa, tus cámaras y tus datos</h1>
 <p class="lead">DoSync maneja cosas que importan: la puerta, el portón, las cámaras. Esta página cuenta qué hace la app para protegerlas, qué sale de tu teléfono y qué no, y qué cosas no puede proteger. La app es de código cerrado; el <a href="/">protocolo en el que se basa</a> es abierto.</p>
 
-<h2>Lo que se queda en tu teléfono</h2>
+<h2 id="lo-que-se-queda-en-tu-telefono">Lo que se queda en tu teléfono</h2>
 <ul>
   <li><strong>Tus aparatos, escenas, rutinas e historial</strong> se guardan solo en tu teléfono.</li>
   <li><strong>Las contraseñas y claves</strong> de tus aparatos, tus cuentas de marcas y tu IA se guardan cifradas en el almacenamiento seguro de Android. Solo viajan hacia el aparato o el servicio al que pertenecen.</li>
   <li><strong>No hay cuenta de DoSync.</strong> No hay un servidor nuestro con la lista de tus aparatos, y la app no recopila datos de uso.</li>
 </ul>
 
-<h2>Lo que siempre pide confirmación</h2>
+<h2 id="lo-que-siempre-pide-confirmacion">Lo que siempre pide confirmación</h2>
 <p>Algunas acciones esperan que una persona diga que sí, venga la orden de donde venga: un botón, una orden escrita, una rutina o una IA.</p>
 <ul>
   <li><strong>Abrir una cerradura,</strong> en cualquier aparato.</li>
@@ -61,10 +61,10 @@
 </ul>
 <p>Puedes quitarle la confirmación a un aparato en particular, pero la IA no puede: aunque una IA "decida" abrir la puerta, la app igual te pregunta. Lo mismo un agente de IA conectado al hub por MCP: lo que hace queda en el historial como "Agente (MCP)", y lo delicado te espera. Y puedes bloquear la app con la huella, el rostro o el PIN del teléfono, o con un PIN propio de DoSync.</p>
 
-<h2>El historial</h2>
+<h2 id="el-historial">El historial</h2>
 <p>Cada acción queda anotada, con quién la pidió y qué pasó. Cada registro guarda una huella (hash) del anterior: si alguien borra o cambia uno del medio, la app lo detecta. No resiste a alguien que reescriba el historial completo dentro de tu teléfono, y no pretende hacerlo.</p>
 
-<h2>El hub y el acceso desde afuera</h2>
+<h2 id="el-hub-y-el-acceso-desde-afuera">El hub y el acceso desde afuera</h2>
 <ul>
   <li><strong>Cifrado de punta a punta.</strong> Entre tu teléfono y el hub va todo cifrado con Noise, el mismo esquema que usa ESPHome. La primera vez se vinculan con un código de un solo uso (el QR que muestra el hub); después, cada teléfono recibe su propia clave, que queda en su almacenamiento seguro.</li>
   <li><strong>El relevo para usarlo desde afuera solo ve bytes que no puede leer.</strong> No hace falta abrir puertos del router. El hub firma un desafío al conectarse, para que nadie más pueda hacerse pasar por él.</li>
@@ -72,7 +72,7 @@
   <li><strong>El catálogo de adaptadores</strong> que baja la app y <strong>el detector de personas</strong> del hub también van firmados. Aun con una firma válida, un adaptador solo puede hablar con la red de tu casa.</li>
 </ul>
 
-<h2>Las cámaras</h2>
+<h2 id="las-camaras">Las cámaras</h2>
 <ul>
   <li><strong>El usuario y la contraseña de la cámara</strong> se guardan cifrados y solo se mandan a esa misma cámara.</li>
   <li><strong>"Avisar solo si ve a una persona":</strong> la foto la revisa primero un detector que corre en el hub, sin internet. Si configuraste una IA, la foto también va a esa IA, con un tope diario.</li>
@@ -80,13 +80,13 @@
   <li><strong>DoSync no graba video y no reemplaza una alarma.</strong> Más en la <a href="../camara-ip-como-sensor-de-movimiento/">guía de cámaras</a>.</li>
 </ul>
 
-<h2>Los servidores de DoSync (los dos son opcionales)</h2>
+<h2 id="los-servidores-de-dosync-los-dos-son-opcionales">Los servidores de DoSync (los dos son opcionales)</h2>
 <ul>
   <li><strong>La suscripción de IA de la app</strong> reenvía tu orden y una lista resumida de tus aparatos a la IA, y no guarda órdenes, respuestas ni fotos. Guarda un identificador de tu suscripción de Google Play y los créditos que te quedan. Para frenar abusos, cuenta los pedidos por conexión con una huella de tu dirección de internet (no la dirección), y la borra a las pocas horas.</li>
   <li><strong>El relevo del hub</strong> solo pasa bytes cifrados.</li>
 </ul>
 
-<h2>Lo que DoSync no puede proteger</h2>
+<h2 id="lo-que-dosync-no-puede-proteger">Lo que DoSync no puede proteger</h2>
 <ul>
   <li><strong>Un teléfono desbloqueado y sin el bloqueo de la app:</strong> quien lo tenga en la mano maneja la casa.</li>
   <li><strong>Muchos aparatos de la red local hablan sin cifrar,</strong> porque así los hizo su fabricante. Cualquiera conectado a tu WiFi puede hablarles, con o sin DoSync. Protege tu WiFi con una buena contraseña y, si puedes, deja una red aparte para invitados.</li>
@@ -94,7 +94,7 @@
   <li><strong>La IA en la nube que elijas</strong> recibe lo que le mandas. La rige la política de privacidad de ese proveedor.</li>
 </ul>
 
-<h2>Cómo reportar un problema de seguridad</h2>
+<h2 id="como-reportar-un-problema-de-seguridad">Cómo reportar un problema de seguridad</h2>
 <p>Escríbeme a <a href="mailto:rgiuliani@dosync.dev?subject=Seguridad">rgiuliani@dosync.dev</a> con el asunto "Seguridad". Contesto en 7 días como máximo. Te pido que no lo publiques hasta que esté arreglado; te cuento cuándo sale el arreglo y, si quieres, te nombro en las notas de la versión.</p>
 </article>
 <aside class="cta">
@@ -105,6 +105,7 @@
 <h2>Te puede servir</h2>
 <ul class="list compact"><li><a href="/guides/compartir-casa-inteligente-con-la-familia/"><b>Tu casa para toda la familia</b><span>Invita a alguien a tu hogar con un código de un solo uso, o vincula varios teléfonos al mismo hub para que todos manejen los mismos aparatos. Sin cuentas ni contraseñas compartidas.</span></a></li><li><a href="/guides/varias-casas-y-respaldo/"><b>Varias casas y respaldo</b><span>Tu casa y la casa de la playa en una app, cada una con sus aparatos, rutinas y su propia hora. Y cómo pasar todo a un teléfono nuevo con un respaldo cifrado.</span></a></li><li><a href="/guides/cambiar-o-perder-el-telefono/"><b>Teléfono nuevo o perdido</b><span>Cómo pasar tu casa a un teléfono nuevo, y qué hacer si pierdes el tuyo: el bloqueo de la app, el hub, tus cuentas y el token de Home Assistant.</span></a></li></ul>
 <a class="all-link" href="/guides/?lang=es">Ver todas las guías →</a>
+<aside class="contact"><h2>¿No encontraste lo que buscabas?</h2><p>Escríbeme y te respondo yo, que hago DoSync. Cuéntame qué teléfono tienes y qué aparato quieres usar.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escribir a rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

@@ -64,6 +64,7 @@ GUIDES = [
   <li>Leave it plugged in. If the phone can limit charging to 80%, turn that on: it's kinder to the battery.</li>
   <li>It stops answering or the phone doesn't find it? <a href="../smart-home-troubleshooting/#hub">What to check</a>.</li>
   <li>To stop, tap <em>Stop using as hub</em>. You can keep the linked phones for later or erase everything.</li>
+  <li>If you lose it or give it away: <a href="../dosync-hub-raspberry-pi/#lost">what to change and how to erase it</a>.</li>
 </ul>
 ''',
     },
@@ -118,6 +119,7 @@ GUIDES = [
   <li>Déjalo enchufado. Si el teléfono puede cargar solo hasta el 80 %, actívalo: cuida la batería.</li>
   <li>¿Deja de responder o el teléfono no lo encuentra? <a href="../problemas-y-soluciones-casa-inteligente/#hub">Qué revisar</a>.</li>
   <li>Para dejar de usarlo, toca <em>Dejar de usar como hub</em>. Puedes guardar los teléfonos vinculados para más adelante o borrar todo.</li>
+  <li>Si lo pierdes o lo regalas: <a href="../hub-dosync-raspberry-pi/#perdido">qué cambiar y cómo borrarlo</a>.</li>
 </ul>
 ''',
     },

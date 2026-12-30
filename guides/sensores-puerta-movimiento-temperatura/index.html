@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Sensores de puerta, movimiento y temperatura: cuáles comprar y cómo usarlos", "description": "Los sensores hacen útiles a las rutinas: el aire se apaga si abres la ventana, te avisa si se calienta el refrigerador. Cuáles funcionan con DoSync y cómo conectarlos.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/sensores-puerta-movimiento-temperatura/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Sensores de puerta, movimiento y temperatura: cuáles comprar y cómo usarlos", "description": "Los sensores hacen útiles a las rutinas: el aire se apaga si abres la ventana, te avisa si se calienta el refrigerador. Cuáles funcionan con DoSync y cómo conectarlos.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/sensores-puerta-movimiento-temperatura/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -44,7 +44,7 @@
 <h1>Sensores de puerta, movimiento y temperatura: cuáles comprar y cómo usarlos</h1>
 <p class="lead">Un sensor no hace nada por sí solo: le cuenta a tu casa lo que está pasando. Se abrió una ventana, pasó alguien, se está calentando el refrigerador. Con eso, una rutina puede actuar o avisarte.</p>
 
-<h2>Qué miden</h2>
+<h2 id="que-miden">Qué miden</h2>
 <ul>
   <li><strong>Puerta o ventana:</strong> se abre o se cierra.</li>
   <li><strong>Movimiento:</strong> lo detecta, o deja de detectarlo.</li>
@@ -53,7 +53,7 @@
   <li><strong>CO₂</strong> y <strong>consumo</strong>, en los aparatos que los miden.</li>
 </ul>
 
-<h2>Cuáles funcionan con DoSync</h2>
+<h2 id="cuales-funcionan-con-dosync">Cuáles funcionan con DoSync</h2>
 <h3>Shelly BLU: lo más simple</h3>
 <p>Bluetooth, sin hub y sin cuenta. Hay de puerta, de movimiento, y de temperatura y humedad. Toca <em>Aparatos → Buscar todo en mi WiFi</em> con el sensor cerca del teléfono, y permite los dispositivos cercanos (Bluetooth) cuando Android lo pida. Deja apagado el cifrado del sensor: cifrado, DoSync no puede leerlo.</p>
 <p class="note">El Bluetooth llega a unos metros. Si el teléfono sale de casa, nadie escucha al sensor: para eso, deja un <a href="../telefono-viejo-hub-domotica/">teléfono viejo como hub</a>.</p>
@@ -69,7 +69,7 @@
 
 <p>Los sensores WiFi a pila (Tuya, Shelly Door/Window) duermen casi todo el tiempo y no le contestan al teléfono, así que DoSync no puede leerlos directo. Si los tienes en tu Home Assistant, vienen con el resto.</p>
 
-<h2>Cuatro rutinas para empezar</h2>
+<h2 id="cuatro-rutinas-para-empezar">Cuatro rutinas para empezar</h2>
 <p>Todas en <em>+ Nueva rutina → Cuando un aparato cambie</em>:</p>
 <ol class="steps">
   <li><strong>Ventana abierta, aire apagado:</strong> el sensor de la ventana <em>se abra</em> → una escena que apaga el aire.</li>
@@ -79,7 +79,7 @@
 </ol>
 <p>En <em>Solo si…</em> las afinas: la luz del pasillo, solo si otra luz está apagada (<strong>+ Un aparato</strong>), o solo entre las 22:00 y las 07:00 (<strong>+ Un horario</strong>). Y en <em>Que siga así</em>, el movimiento tiene que durar unos minutos antes de que la rutina se haga.</p>
 
-<h2>Bueno saber</h2>
+<h2 id="bueno-saber">Bueno saber</h2>
 <ul>
   <li>DoSync no reemplaza una alarma ni un servicio de monitoreo: sus avisos dependen de que haya luz, WiFi e internet en el lugar y de tu teléfono.</li>
   <li>DoSync revisa los sensores cada medio minuto, más o menos: no es instantáneo. Para prender una luz al pasar, un sensor conectado directo a la luz responde más rápido.</li>
@@ -96,6 +96,7 @@
 <h2>Te puede servir</h2>
 <ul class="list compact"><li><a href="/guides/camara-ip-como-sensor-de-movimiento/"><b>La cámara como sensor</b><span>Una cámara IP sirve para más que mirar: puede prender una luz, avisarte solo si ve a una persona o decirte que llegó un camión al portón. Cómo armarlo, cuánto cuesta y adónde va la foto.</span></a></li><li><a href="/guides/cerraduras-portones-y-puertas/"><b>Cerraduras, portones y puertas</b><span>Cómo trata DoSync lo que deja entrar a alguien: siempre pregunta antes de abrir, también en rutinas y escenas. Quién puede abrir, y cómo armar un portón con un relé.</span></a></li><li><a href="/guides/smart-life-wiz-shelly-hue-una-app/"><b>Smart Life, WiZ, Shelly y Hue en una app</b><span>¿Cuatro marcas, cuatro apps? DoSync las junta en una pantalla y las manejas diciendo lo que quieres. Cómo agregar cada una.</span></a></li></ul>
 <a class="all-link" href="/guides/?lang=es">Ver todas las guías →</a>
+<aside class="contact"><h2>¿No encontraste lo que buscabas?</h2><p>Escríbeme y te respondo yo, que hago DoSync. Cuéntame qué teléfono tienes y qué aparato quieres usar.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escribir a rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

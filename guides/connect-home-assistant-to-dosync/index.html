@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Connect Home Assistant to DoSync, step by step", "description": "Control what you have in Home Assistant by saying what you want, next to the rest of your devices. The token, what comes along and what stays there.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/connect-home-assistant-to-dosync/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Connect Home Assistant to DoSync, step by step", "description": "Control what you have in Home Assistant by saying what you want, next to the rest of your devices. The token, what comes along and what stays there.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/connect-home-assistant-to-dosync/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,7 +44,7 @@
 <h1>Connect Home Assistant to DoSync, step by step</h1>
 <p class="lead">If you already run Home Assistant, you don't have to choose. DoSync connects to it and puts its devices on the same screen as the rest, so you can control them by saying what you want. Your Home Assistant stays exactly as it is.</p>
 
-<h2>Step by step</h2>
+<h2 id="step-by-step">Step by step</h2>
 <ol class="steps">
   <li><strong>Create a token.</strong> In Home Assistant, tap your user at the bottom left → <em>Security</em> → <em>Long-lived access tokens</em> → <em>Create token</em>. Copy it: it's shown only once.</li>
   <li><strong>Find its address.</strong> It's the one you type in the browser, with the port, for example <code>http://192.168.1.10:8123</code>. If you use Nabu Casa, its https address works too, also away from home.</li>
@@ -53,7 +53,7 @@
   <li><strong>Put each one in its room.</strong> Rooms don't come along, and with them <span class="say">turn off everything in the living room</span> reaches Home Assistant's devices too.</li>
 </ol>
 
-<h2>What comes along</h2>
+<h2 id="what-comes-along">What comes along</h2>
 <ul>
   <li>Lights, switches, fans, blinds and garage doors, locks, thermostats and ACs, media players and vacuums.</li>
   <li>Your Home Assistant scenes and scripts, to start them from their card in DoSync.</li>
@@ -61,14 +61,14 @@
   <li>Lists, numbers and buttons you created there.</li>
 </ul>
 
-<h2>What stays in Home Assistant</h2>
+<h2 id="what-stays-in-home-assistant">What stays in Home Assistant</h2>
 <ul>
   <li>Automations and dashboards: they keep running and showing there.</li>
   <li>Cameras and alarm panels.</li>
   <li>Energy history and graphs.</li>
 </ul>
 
-<h2>Good to know</h2>
+<h2 id="good-to-know">Good to know</h2>
 <ul>
   <li>Did you add devices later? Tap <em>Find new devices</em> on the Home Assistant account.</li>
   <li>Opening a lock or a garage door <a href="../smart-locks-gates-garage-doors/">asks you to confirm</a> in DoSync, even if Home Assistant doesn't ask.</li>
@@ -86,6 +86,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/dosync-hub-raspberry-pi/"><b>The hub on a Raspberry Pi</b><span>A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.</span></a></li><li><a href="/guides/smart-home-local-ai-ollama/"><b>Your home with a local AI (Ollama)</b><span>&quot;I&#x27;m going to bed&quot;, &quot;I&#x27;m hot&quot;: free-form phrases understood by a model running on your own computer. Your commands never leave home.</span></a></li><li><a href="/guides/home-assistant-alternative-on-your-phone/"><b>A Home Assistant alternative, no server</b><span>Control your lights, AC and plugs in plain words, with your phone as the hub.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

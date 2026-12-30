@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is DoSync safe? How it protects your home, your cameras and your data", "description": "What stays on your phone, what always asks for confirmation, how the hub and remote access are encrypted, what happens with camera photos, and what DoSync can't protect.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/is-dosync-safe-privacy-security/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is DoSync safe? How it protects your home, your cameras and your data", "description": "What stays on your phone, what always asks for confirmation, how the hub and remote access are encrypted, what happens with camera photos, and what DoSync can't protect.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/is-dosync-safe-privacy-security/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,14 +44,14 @@
 <h1>Is DoSync safe? How it protects your home, your cameras and your data</h1>
 <p class="lead">DoSync handles things that matter: the door, the gate, the cameras. This page explains what the app does to protect them, what leaves your phone and what doesn't, and what it can't protect. The app is closed source; the <a href="/">protocol it's built on</a> is open.</p>
 
-<h2>What stays on your phone</h2>
+<h2 id="what-stays-on-your-phone">What stays on your phone</h2>
 <ul>
   <li><strong>Your devices, scenes, routines and history</strong> are stored only on your phone.</li>
   <li><strong>Passwords and keys</strong> for your devices, brand accounts and AI are stored encrypted in Android's secure storage. They only travel to the device or service they belong to.</li>
   <li><strong>There's no DoSync account.</strong> There's no server of ours with a list of your devices, and the app collects no usage data.</li>
 </ul>
 
-<h2>What always asks for confirmation</h2>
+<h2 id="what-always-asks-for-confirmation">What always asks for confirmation</h2>
 <p>Some actions wait for a person to say yes, wherever the command comes from: a button, a typed command, a routine or an AI.</p>
 <ul>
   <li><strong>Unlocking a lock,</strong> on any device.</li>
@@ -61,10 +61,10 @@
 </ul>
 <p>You can remove the confirmation for a specific device, but an AI can't. Even if an AI "decides" to open the door, the app still asks you. The same goes for an AI agent connected to the hub over MCP: what it does shows up in the history as "Agent (MCP)", and what's sensitive waits for you. And you can lock the app with your phone's fingerprint, face or PIN, or with a DoSync PIN.</p>
 
-<h2>The history</h2>
+<h2 id="the-history">The history</h2>
 <p>Every action is logged, with who asked for it and what happened. Each entry keeps a fingerprint (hash) of the one before it: if someone deletes or edits an entry in the middle, the app notices. It can't stop someone who rewrites the whole history on your phone, and it doesn't claim to.</p>
 
-<h2>The hub and remote access</h2>
+<h2 id="the-hub-and-remote-access">The hub and remote access</h2>
 <ul>
   <li><strong>End-to-end encrypted.</strong> Everything between your phone and the hub is encrypted with Noise, the same scheme ESPHome uses. The first time they pair with a one-time code (the QR the hub shows); after that each phone gets its own key, kept in its secure storage.</li>
   <li><strong>The relay for remote access only sees bytes it can't read.</strong> You don't need to open router ports. The hub signs a challenge when it connects, so no one else can pose as your hub.</li>
@@ -72,7 +72,7 @@
   <li><strong>The adapter catalog</strong> the app downloads and <strong>the hub's person detector</strong> are signed too. Even with a valid signature, an adapter can only talk to your home network.</li>
 </ul>
 
-<h2>Cameras</h2>
+<h2 id="cameras">Cameras</h2>
 <ul>
   <li><strong>The camera's username and password</strong> are stored encrypted and only sent to that same camera.</li>
   <li><strong>"Alert only when it sees a person":</strong> a detector on the hub checks the photo first, offline. If you set up an AI, the photo also goes to that AI, with a daily cap.</li>
@@ -80,13 +80,13 @@
   <li><strong>DoSync doesn't record video and isn't a replacement for an alarm.</strong> More in the <a href="../security-camera-as-motion-sensor/">camera guide</a>.</li>
 </ul>
 
-<h2>DoSync's servers (both optional)</h2>
+<h2 id="dosync-s-servers-both-optional">DoSync's servers (both optional)</h2>
 <ul>
   <li><strong>The app's AI subscription</strong> forwards your command and a short list of your devices to the AI, and keeps no commands, answers or photos. It stores an identifier for your Google Play subscription and how many credits you have left. To stop abuse it counts requests per connection using a fingerprint of your internet address (not the address itself), and deletes it after a few hours.</li>
   <li><strong>The hub relay</strong> only passes encrypted bytes.</li>
 </ul>
 
-<h2>What DoSync can't protect</h2>
+<h2 id="what-dosync-can-t-protect">What DoSync can't protect</h2>
 <ul>
   <li><strong>An unlocked phone without the app lock:</strong> whoever holds it controls the home.</li>
   <li><strong>Many local devices talk without encryption,</strong> because that's how their maker built them. Anyone on your Wi-Fi can talk to them, with or without DoSync. Protect your Wi-Fi with a strong password and, if you can, keep a separate network for guests.</li>
@@ -94,7 +94,7 @@
   <li><strong>The cloud AI you choose</strong> receives what you send it. That provider's privacy policy applies.</li>
 </ul>
 
-<h2>How to report a security issue</h2>
+<h2 id="how-to-report-a-security-issue">How to report a security issue</h2>
 <p>Email <a href="mailto:rgiuliani@dosync.dev?subject=Security">rgiuliani@dosync.dev</a> with the subject "Security". I'll reply within 7 days. Please don't publish it until it's fixed; I'll let you know when the fix ships and, if you like, credit you in the release notes.</p>
 </article>
 <aside class="cta">
@@ -105,6 +105,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/share-smart-home-with-family/"><b>Your home for the whole family</b><span>Invite someone to your home with a one-time code, or link several phones to the same hub so everyone controls the same devices. No accounts, no passwords to share.</span></a></li><li><a href="/guides/several-homes-and-backup/"><b>Several homes and backups</b><span>Your house and the beach house in one app, each with its own devices, routines and clock. And how to move everything to a new phone with an encrypted backup.</span></a></li><li><a href="/guides/new-or-lost-phone/"><b>New phone or lost phone</b><span>How to move your home to a new phone, and what to do if you lose yours: the app lock, the hub, your accounts and the Home Assistant token.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">

@@ -41,6 +41,12 @@
 <h1 lang="en">Guides</h1><h1 lang="es">Guías</h1>
 <p class="lead" lang="en">How to run your home with DoSync, step by step. Start with the first five; the rest you read when you need them.</p>
 <p class="lead" lang="es">Cómo manejar tu casa con DoSync, paso a paso. Empieza por las cinco primeras; las demás, cuando las necesites.</p>
+<div class="search" role="search">
+<label for="q"><span lang="en">Search the guides</span><span lang="es">Buscar en las guías</span></label>
+<input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" data-ph-en="For example: Xiaomi, the AC, a routine that did not run" data-ph-es="Por ejemplo: Xiaomi, el aire, una rutina que no corrió" placeholder="For example: Xiaomi, the AC, a routine that did not run">
+<ul id="hits" class="list compact" aria-live="polite"></ul>
+<p id="nohits" class="none" hidden><span lang="en">I found nothing with that. <a href="mailto:rgiuliani@dosync.dev?subject=DoSync">Write to me</a> and I'll help you.</span><span lang="es">No encontré nada con eso. <a href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escríbeme</a> y te ayudo.</span></p>
+</div>
 <div class="chips" role="navigation" lang="en" aria-label="Topics"><a href="#start">Start here</a><a href="#daily">Every day</a><a href="#devices">Your devices</a><a href="#away">When you&#x27;re away</a><a href="#family">Family, homes and phones</a><a href="#advanced">Going further (optional)</a><a href="#help">Something not working?</a></div><div class="chips" role="navigation" lang="es" aria-label="Temas"><a href="#start">Empieza aquí</a><a href="#daily">Para todos los días</a><a href="#devices">Tus aparatos</a><a href="#away">Cuando no estás en casa</a><a href="#family">Familia, casas y teléfonos</a><a href="#advanced">Para ir más allá (opcional)</a><a href="#help">¿Algo no funciona?</a></div>
 <section id="start" class="path-box"><div lang="en"><h2>New here? Start here</h2><p>Five short guides, in order. That's all you need to run your home.</p><ol class="path"><li><a href="/guides/home-automation-with-your-phone/"><b>Home automation with your phone: start here</b><span>Start a smart home with what you already have: your phone, your Wi-Fi and the remotes in the drawer. What you can control, what you need and where to begin.</span><small>3 min read</small></a></li><li><a href="/guides/getting-started-with-dosync/"><b>Getting started</b><span>Where to begin after installing DoSync: find your devices, give them a name and a place, give your first order and make your first scene.</span><small>3 min read</small></a></li><li><a href="/guides/how-to-name-your-smart-devices/"><b>How to name your devices</b><span>Most &quot;I didn&#x27;t understand&quot; come from a name. Six rules for naming your lights, plugs and gates, with examples we tested.</span><small>3 min read</small></a></li><li><a href="/guides/what-to-say-without-ai/"><b>What you can say without AI</b><span>Lights, AC, TV, blinds, vacuum and questions: the phrases DoSync understands on the phone itself, free and offline, and the ones that need an AI.</span><small>3 min read</small></a></li><li><a href="/guides/smart-home-scenes-and-routines-explained/"><b>Scenes and routines, explained</b><span>A scene is several things at once (&quot;night&quot;); a routine runs a scene by itself: at a time, at sunset, when you get home or when a device changes. How to set them up in DoSync.</span><small>4 min read</small></a></li></ol><p class="path-total">16 min in all</p></div><div lang="es"><h2>¿Primera vez? Empieza aquí</h2><p>Cinco guías cortas, en orden. Con eso ya manejas tu casa.</p><ol class="path"><li><a href="/guides/domotica-con-el-celular/"><b>Domótica con el celular: empieza aquí</b><span>Empieza tu casa inteligente con lo que ya tienes: el celular, el WiFi y los controles remotos del cajón. Qué puedes manejar, qué necesitas y por dónde empezar.</span><small>3 min de lectura</small></a></li><li><a href="/guides/primeros-pasos-con-dosync/"><b>Primeros pasos</b><span>Por dónde empezar después de instalar DoSync: buscar tus aparatos, ponerles nombre y lugar, darles la primera orden y armar tu primera escena.</span><small>3 min de lectura</small></a></li><li><a href="/guides/como-nombrar-tus-aparatos/"><b>Cómo nombrar tus aparatos</b><span>Casi todos los &quot;no entendí&quot; vienen de un nombre. Seis reglas para nombrar tus luces, enchufes y portones, con ejemplos que probamos.</span><small>3 min de lectura</small></a></li><li><a href="/guides/que-decirle-sin-ia/"><b>Qué le puedes decir sin IA</b><span>Luces, aire, tele, persianas, aspiradora y preguntas: las frases que DoSync entiende en el mismo teléfono, gratis y sin internet, y las que necesitan una IA.</span><small>3 min de lectura</small></a></li><li><a href="/guides/escenas-y-rutinas-explicado-facil/"><b>Escenas y rutinas, explicado fácil</b><span>Una escena es varias cosas a la vez (&quot;noche&quot;); una rutina hace una escena sola: a una hora, al atardecer, al llegar a casa o cuando cambia un aparato. Cómo armarlas en DoSync.</span><small>4 min de lectura</small></a></li></ol><p class="path-total">16 min en total</p></div></section>
 <aside id="help" class="callout"><div lang="en" class="callout-in"><div><h2>Something not working?</h2><p>What to check first when a device does not show up, a routine did not run or the app did not understand you.</p></div><a class="btn solid" href="/guides/smart-home-troubleshooting/">Problems and fixes →</a></div><div lang="es" class="callout-in"><div><h2>¿Algo no funciona?</h2><p>Qué revisar primero cuando un aparato no aparece, una rutina no corrió o la app no te entendió.</p></div><a class="btn solid" href="/guides/problemas-y-soluciones-casa-inteligente/">Problemas y soluciones →</a></div></aside>
@@ -54,6 +60,8 @@
   <p lang="en">A free Android app for your lights, ACs, TVs and appliances, in your own words. No account of ours, no extra hardware: your phone is the hub.</p><p lang="es">Una app gratis para Android para tus luces, aires, teles y electrodomésticos, diciendo lo que quieres. Sin cuenta nuestra y sin comprar nada: tu teléfono es el hub.</p>
   <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=dev.dosync.app&amp;referrer=utm_source%3Ddosync.dev%26utm_medium%3Dweb%26utm_campaign%3Dguia-indice"><span lang="en">Get it on Google Play</span><span lang="es">Bajarla de Google Play</span></a><a class="btn" href="/app/"><span lang="en">More about the app</span><span lang="es">Más sobre la app</span></a></div>
 </aside>
+<aside class="contact" lang="en"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
+<aside class="contact" lang="es"><h2>¿No encontraste lo que buscabas?</h2><p>Escríbeme y te respondo yo, que hago DoSync. Cuéntame qué teléfono tienes y qué aparato quieres usar.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Escribir a rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">
@@ -80,6 +88,67 @@
   };
   pick(new URLSearchParams(location.search).get('lang') === 'es' ? 'es' : 'en');
   document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.addEventListener('click', function () { pick(b.getAttribute('data-set-lang'), true); }); });
+})();
+</script>
+<script>
+(function () {
+  var box = document.getElementById('q'), hits = document.getElementById('hits'), none = document.getElementById('nohits');
+  if (!box) return;
+  var root = document.documentElement, data = null, loading = null;
+  var ph = { es: box.getAttribute('data-ph-es'), en: box.getAttribute('data-ph-en') };
+  var lang = function () { return root.getAttribute('data-lang') === 'es' ? 'es' : 'en'; };
+  var setPh = function () { box.placeholder = ph[lang()]; };
+  setPh();
+  new MutationObserver(function () { setPh(); run(); }).observe(root, { attributes: true, attributeFilter: ['data-lang'] });
+  var fold = function (s) { var o = ''; for (var i = 0; i < s.length; i++) o += s[i].normalize('NFD').charAt(0).toLowerCase(); return o; };
+  var load = function () {
+    if (!loading) loading = fetch('/guides/search.json').then(function (r) { return r.json(); }).then(function (list) {
+      data = list.map(function (e) { e.ng = fold(e.g); e.nh = fold(e.h); e.nx = fold(e.x); return e; }); run();
+    }).catch(function () { loading = null; });
+    return loading;
+  };
+  var mark = function (el, text, words) {
+    var n = fold(text), i = 0;
+    while (i < text.length) {
+      var at = -1, len = 0;
+      words.forEach(function (w) { var j = n.indexOf(w, i); if (j >= 0 && (at < 0 || j < at)) { at = j; len = w.length; } });
+      if (at < 0) { el.appendChild(document.createTextNode(text.slice(i))); break; }
+      el.appendChild(document.createTextNode(text.slice(i, at)));
+      var m = document.createElement('mark'); m.textContent = text.slice(at, at + len); el.appendChild(m);
+      i = at + len;
+    }
+  };
+  var run = function () {
+    var q = fold(box.value).split(/[^a-z0-9]+/).filter(function (w) { return w.length > 1; });
+    hits.textContent = ''; none.hidden = true;
+    if (!q.length) return;
+    if (!data) { load(); return; }
+    var l = lang(), found = [];
+    data.forEach(function (e) {
+      if (e.l !== l) return;
+      var all = e.ng + ' ' + e.nh + ' ' + e.nx, score = 0;
+      for (var k = 0; k < q.length; k++) {
+        var w = q[k];
+        if (all.indexOf(w) < 0) return;
+        score += (e.ng.indexOf(w) >= 0 ? 6 : 0) + (e.nh.indexOf(w) >= 0 ? 4 : 0) + Math.min(3, e.nx.split(w).length - 1);
+      }
+      found.push({ e: e, s: score });
+    });
+    found.sort(function (a, b) { return b.s - a.s; });
+    found.slice(0, 8).forEach(function (f) {
+      var e = f.e, li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), sp = document.createElement('span');
+      a.href = e.u;
+      mark(b, e.h ? e.g + ' · ' + e.h : e.g, q);
+      // El fragmento, alrededor de la palabra buscada más rara en esa parte ("xiaomi", no "rutina").
+      var at = -1, few = 1e9; q.forEach(function (w) { var c = e.nx.split(w).length - 1; if (c > 0 && c < few) { few = c; at = e.nx.indexOf(w); } });
+      var from = Math.max(0, at - 60), snip = (from ? '… ' : '') + e.x.slice(from, from + 200) + (from + 200 < e.x.length ? ' …' : '');
+      mark(sp, snip, q);
+      a.appendChild(b); a.appendChild(sp); li.appendChild(a); hits.appendChild(li);
+    });
+    none.hidden = found.length > 0;
+  };
+  box.addEventListener('focus', load);
+  box.addEventListener('input', run);
 })();
 </script>
 </body>

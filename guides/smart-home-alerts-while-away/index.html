@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home alerts while you are away: power cuts, cameras and doors", "description": "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-28", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-alerts-while-away/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Alerts while you are away", "description": "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/security-en.jpg", "contentUrl": "https://dosync.dev/guides/video/security-en.mp4", "uploadDate": "2026-12-28"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home alerts while you are away: power cuts, cameras and doors", "description": "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-alerts-while-away/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Alerts while you are away", "description": "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/security-en.jpg", "contentUrl": "https://dosync.dev/guides/video/security-en.mp4", "uploadDate": "2026-12-30"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -44,20 +44,20 @@
 <h1>Smart home alerts while you are away: power cuts, cameras and doors</h1>
 <p class="lead">The alerts that matter most are the ones you get when you're <em>not</em> home. Here are three you can set up in DoSync today, and an honest note on what each one can and can't tell you.</p>
 <figure class="demo"><video controls muted playsinline preload="none" width="720" height="1280" poster="/guides/video/security-en.jpg"><source src="/guides/video/security-en.mp4" type="video/mp4">Video: Alerts while you are away. Your browser can't play it here: <a href="/guides/video/security-en.mp4">download it</a>.</video><figcaption>How it looks in the app (no sound)</figcaption></figure>
-<h2>First: you need a hub at home</h2>
+<h2 id="first-you-need-a-hub-at-home">First: you need a hub at home</h2>
 <p>When you're out, your phone can't see the devices on your home network. Something has to stay home and watch: a <a href="../old-phone-smart-home-hub/">DoSync hub</a> (an old phone or a Raspberry Pi) using the encrypted relay. Its alerts reach your phone wherever you are: those with the <em>alarm</em> or <em>siren</em> sound in about half a minute; the others, in about two.</p>
 
-<h2>1. Your home lost power or internet</h2>
+<h2 id="1-your-home-lost-power-or-internet">1. Your home lost power or internet</h2>
 <p>This one isn't a routine: it's a switch. On your everyday phone, <em>Settings → DoSync hub</em>, turn on <strong>Alert me if contact with home is lost</strong>. Choose after how many minutes (5, 15 or 30) and the sound.</p>
 <p>If the hub stops answering, your phone notices it from outside and alerts you: "Not responding since 14:32. It may be a power or internet outage at home". And another alert when contact is back.</p>
 <p>If you use DoSync to watch over the place, set it to <strong>5 minutes</strong>: during a power or internet cut it's the only alert that reaches you in time, because the hub has no way out. To keep the other alerts going during a cut, plug the router and the hub (and the camera, if you like) into a small UPS: with the router and the hub on the same unbacked outlet, a cut silences everything.</p>
 <p class="note">It can't tell a power cut from an internet cut: in both cases the house goes silent. And if your router and hub both stay up on batteries during a power cut, nothing goes silent, so there's no alert.</p>
 
-<h2>2. A security camera went offline</h2>
+<h2 id="2-a-security-camera-went-offline">2. A security camera went offline</h2>
 <p>A routine with no scene: <em>+ New routine → When a device changes</em> → the camera → <strong>stops responding for 5 min</strong>, and change the 5 to 10 in the field below. Turn on <em>Alert me with a sound</em>, with a message like "Check the yard camera". With the <em>alarm</em> sound it plays even on silent.</p>
 <p>Hand the camera over to the hub (<em>Settings → DoSync hub → Choose which devices the hub controls</em>) so the hub checks it while you're away. Without a hub, your phone only checks it while it's on your home Wi-Fi.</p>
 
-<h2>3. The door opened while it was locked</h2>
+<h2 id="3-the-door-opened-while-it-was-locked">3. The door opened while it was locked</h2>
 <p>Smart locks report whether they're locked or not, but none tells DoSync "someone forced me". What you can catch is something that should never happen: <strong>the door opening while the lock is locked</strong>.</p>
 <ol class="steps">
   <li><em>+ New routine → When a device changes</em> → the door's sensor → <strong>opens</strong>.</li>
@@ -66,7 +66,7 @@
 </ol>
 <p>You need a door/window sensor on that door (Zigbee, Shelly BLU, SwitchBot or Home Assistant) and a lock that reports its state. A simpler version, without the door sensor: alert when the lock <strong>opens</strong>, and you'll hear about every unlock while you're out.</p>
 
-<h2>Good to know</h2>
+<h2 id="good-to-know">Good to know</h2>
 <ul>
   <li>DoSync doesn't replace an alarm or a monitoring service: nobody watches your alerts but you, and they depend on there being power, Wi-Fi and internet at the place, and on your phone. If someone cuts the power or unplugs a device, the alert may come late or not at all. If you need to protect a place seriously, use it alongside an alarm.</li>
   <li>Alerts with the <em>alarm</em> or <em>siren</em> sound play even with the phone on silent, and repeat until you open them. They don't play in "Do not disturb".</li>
@@ -82,6 +82,7 @@
 <h2>You may also need</h2>
 <ul class="list compact"><li><a href="/guides/why-a-smart-device-stopped-responding/"><b>When something stops responding</b><span>When a camera, a sensor or a lock stops responding, DoSync tells you why if it can: only that device, a whole area, the Wi-Fi, the internet or the power. And alerts for power and internet cuts.</span></a></li><li><a href="/guides/old-phone-smart-home-hub/"><b>An old phone as your hub</b><span>Give the phone in your drawer a second life: plugged in at home, it controls your lights, AC and plugs while you are away. No extra hardware, no server.</span></a></li><li><a href="/guides/smart-home-troubleshooting/"><b>Problems and fixes</b><span>Your lights don&#x27;t show up, a routine didn&#x27;t run, the infrared doesn&#x27;t respond, the app didn&#x27;t understand you. What to check first for each one in DoSync.</span></a></li></ul>
 <a class="all-link" href="/guides/">See all the guides →</a>
+<aside class="contact"><h2>Didn't find what you were looking for?</h2><p>Write to me and I'll answer myself; I make DoSync. Tell me which phone you have and which device you want to use.</p><a class="btn solid" href="mailto:rgiuliani@dosync.dev?subject=DoSync">Email rgiuliani@dosync.dev</a></aside>
 </main>
 <footer>
   <div class="footer-inner">
