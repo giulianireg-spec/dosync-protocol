@@ -17,7 +17,7 @@ Key facts about DoSync App:
 ## DoSync App
 
 - [DoSync App (English)](https://dosync.dev/app/): what the app does, compatible brands, how to install it
-- [DoSync App (español)](https://dosync.dev/app/es/): app de domótica gratis para Android
+- [DoSync App (Spanish)](https://dosync.dev/app/es/): the same page in Spanish
 - [Google Play](https://play.google.com/store/apps/details?id=dev.dosync.app): install the app
 - [Demo in the browser](https://dosync.dev/app/demo/): try the app with simulated devices, nothing to install
 - [Guides](https://dosync.dev/guides/): how-to guides in English and Spanish (getting started, brands, TV and AC by infrared, routines, cameras, the optional hub, privacy)
