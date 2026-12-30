@@ -82,19 +82,19 @@ jobs:
           tags: dosync:smoke
       - name: Smoke test — starts, prints a token, serves the dashboard and WoT discovery
         run: |
-          docker run -d --name smoke -p 47290:47200 dosync:smoke
-          for i in $(seq 1 40); do curl -sf -o /dev/null http://127.0.0.1:47290/.well-known/wot && break; sleep 1; done
-          curl -sf http://127.0.0.1:47290/.well-known/wot | grep -q ThingDirectory
-          curl -sf http://127.0.0.1:47290/ | grep -q "openGovernance()"
-          code=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:47290/v1/devices)
+          docker run -d --name smoke -p 17290:47200 dosync:smoke
+          for i in $(seq 1 40); do curl -sf -o /dev/null http://127.0.0.1:17290/.well-known/wot && break; sleep 1; done
+          curl -sf http://127.0.0.1:17290/.well-known/wot | grep -q ThingDirectory
+          curl -sf http://127.0.0.1:17290/ | grep -q "openGovernance()"
+          code=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:17290/v1/devices)
           test "$code" = "401" || { echo "auth must be on by default, got $code"; docker logs smoke; exit 1; }
           docker logs smoke 2>&1 | grep -A3 -i "token" | head -5
           docker exec smoke dosync-mcp --help > /dev/null
           echo '{"auth_required": true, "operator_token": "smoke-operator-token", "configuration_credential": "operator"}' > /tmp/options.json
           docker rm -f smoke
           # As a Home Assistant add-on: options from /data/options.json
-          docker run -d --name addon -p 47291:47200 -v /tmp/options.json:/data/options.json:ro dosync:smoke
-          for i in $(seq 1 40); do curl -sf -o /dev/null http://127.0.0.1:47291/.well-known/wot && break; sleep 1; done
+          docker run -d --name addon -p 17291:47200 -v /tmp/options.json:/data/options.json:ro dosync:smoke
+          for i in $(seq 1 40); do curl -sf -o /dev/null http://127.0.0.1:17291/.well-known/wot && break; sleep 1; done
           docker logs addon 2>&1 | grep -q "Home Assistant add-on" || { docker logs addon; exit 1; }
           docker rm -f addon
 
