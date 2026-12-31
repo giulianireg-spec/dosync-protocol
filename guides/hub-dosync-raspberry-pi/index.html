@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hub DoSync en una Raspberry Pi: instálalo con un comando", "description": "Una computadora chica que queda en casa, corre tus rutinas y te responde desde donde estés. Qué necesitas, el comando y cómo vincular tus teléfonos.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/hub-dosync-raspberry-pi/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hub DoSync en una Raspberry Pi: instálalo con un comando", "description": "Una computadora chica que queda en casa, corre tus rutinas y te responde desde donde estés. Qué necesitas, el comando y cómo vincular tus teléfonos.", "inLanguage": "es", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-31", "mainEntityOfPage": "https://dosync.dev/guides/hub-dosync-raspberry-pi/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ir al contenido</a>
@@ -71,7 +71,7 @@
 <ol class="steps">
   <li><strong>Instala el hub.</strong> En la terminal de la Raspberry Pi (o por SSH), pega:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>Tarda un par de minutos. Comprueba la firma de DoSync antes de instalar nada, y queda arrancando solo. Si te pide una contraseña (en Ubuntu pasa), es la de tu usuario en esa computadora, la que usas para entrar; mientras la escribes no se ve nada, y es normal.</li>
   <li><strong>Vincula tu teléfono.</strong> Al terminar muestra un QR. En el mismo WiFi, apúntale con la cámara del teléfono, o escribe el código de 16 caracteres en <em>Ajustes → Hub DoSync → Vincular un hub</em>. Sirve una vez, por 10 minutos; para pedir otro: <code>sudo dosync-hub vincular</code></li>
-  <li><strong>Pásale tus aparatos:</strong> <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>.</li>
+  <li><strong>Pásale los aparatos que ya tienes:</strong> <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>. Lo que agregues desde entonces pasa solo al hub.</li>
   <li><strong>Pruébalo desde afuera:</strong> apaga el WiFi del teléfono y prende una luz. La orden va por un relevo cifrado, sin abrir puertos en el router.</li>
 </ol>
 

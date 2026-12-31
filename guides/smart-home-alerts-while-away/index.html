@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home alerts while you are away: power cuts, cameras and doors", "description": "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-alerts-while-away/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Alerts while you are away", "description": "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/security-en.jpg", "contentUrl": "https://dosync.dev/guides/video/security-en.mp4", "uploadDate": "2026-12-30"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Smart home alerts while you are away: power cuts, cameras and doors", "description": "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-31", "mainEntityOfPage": "https://dosync.dev/guides/smart-home-alerts-while-away/", "image": "https://dosync.dev/app/img/og.png", "video": {"@type": "VideoObject", "name": "Alerts while you are away", "description": "Get an alert if your home loses power or internet, if a security camera goes offline, or if the door opens while it's locked. What each alert covers, and what it doesn't.", "inLanguage": "en", "thumbnailUrl": "https://dosync.dev/guides/video/security-en.jpg", "contentUrl": "https://dosync.dev/guides/video/security-en.mp4", "uploadDate": "2026-12-31"}}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -55,7 +55,7 @@
 
 <h2 id="2-a-security-camera-went-offline">2. A security camera went offline</h2>
 <p>A routine with no scene: <em>+ New routine → When a device changes</em> → the camera → <strong>stops responding for 5 min</strong>, and change the 5 to 10 in the field below. Turn on <em>Alert me with a sound</em>, with a message like "Check the yard camera". With the <em>alarm</em> sound it plays even on silent.</p>
-<p>Hand the camera over to the hub (<em>Settings → DoSync hub → Choose which devices the hub controls</em>) so the hub checks it while you're away. Without a hub, your phone only checks it while it's on your home Wi-Fi.</p>
+<p>The camera has to be on the hub (if you added it before you had one, hand it over in <em>Settings → DoSync hub → Choose which devices the hub controls</em>) so the hub checks it while you're away. Without a hub, your phone only checks it while it's on your home Wi-Fi.</p>
 
 <h2 id="3-the-door-opened-while-it-was-locked">3. The door opened while it was locked</h2>
 <p>Smart locks report whether they're locked or not, but none tells DoSync "someone forced me". What you can catch is something that should never happen: <strong>the door opening while the lock is locked</strong>.</p>
@@ -69,7 +69,8 @@
 <h2 id="good-to-know">Good to know</h2>
 <ul>
   <li>DoSync doesn't replace an alarm or a monitoring service: nobody watches your alerts but you, and they depend on there being power, Wi-Fi and internet at the place, and on your phone. If someone cuts the power or unplugs a device, the alert may come late or not at all. If you need to protect a place seriously, use it alongside an alarm.</li>
-  <li>Alerts with the <em>alarm</em> or <em>siren</em> sound play even with the phone on silent, and repeat until you open them. They don't play in "Do not disturb".</li>
+  <li>Alerts with the <em>alarm</em> or <em>siren</em> sound play even with the phone on silent, and get louder until you attend to them: on the notification, <strong>View</strong> opens the alert and <strong>Silence</strong> stops the sound. They may not play in "Do not disturb". The other sounds play once.</li>
+  <li>When you open one of those alerts you can call emergency services (it opens the phone with the number already typed; it never calls on its own), sound a siren if you have one, or mark it as a <em>false alarm</em>.</li>
   <li>Every alert is kept in the <em>History</em> tab, under <em>Alerts</em>.</li>
 </ul>
 <p>More ideas: <a href="../10-smart-home-routines-to-copy/">10 routines you can copy</a>.</p>

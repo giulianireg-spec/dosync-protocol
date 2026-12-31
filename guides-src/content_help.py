@@ -680,7 +680,7 @@ GUIDES_HELP = [
 <ol class="steps">
   <li><strong>Install the hub.</strong> In the Raspberry Pi's terminal (or over SSH), paste:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>It takes a couple of minutes. It checks DoSync's signature before installing anything, and leaves it starting by itself. If it asks for a password (it does on Ubuntu), it's the one for your user on that computer, the one you log in with; nothing shows while you type it, and that's normal.</li>
   <li><strong>Link your phone.</strong> When it finishes, it shows a QR code. On the same Wi-Fi, point your phone's camera at it, or type the 16-character code in <em>Settings → DoSync hub → Link a hub</em>. It works once, for 10 minutes; for another one: <code>sudo dosync-hub vincular</code></li>
-  <li><strong>Hand your devices over:</strong> <em>Settings → DoSync hub → Choose which devices the hub controls</em>.</li>
+  <li><strong>Hand over the devices you already have:</strong> <em>Settings → DoSync hub → Choose which devices the hub controls</em>. What you add from then on goes to the hub by itself.</li>
   <li><strong>Try it from outside:</strong> turn off your phone's Wi-Fi and turn on a light. The order goes through an encrypted relay, with no ports to open on your router.</li>
 </ol>
 
@@ -765,7 +765,7 @@ GUIDES_HELP = [
 <ol class="steps">
   <li><strong>Instala el hub.</strong> En la terminal de la Raspberry Pi (o por SSH), pega:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>Tarda un par de minutos. Comprueba la firma de DoSync antes de instalar nada, y queda arrancando solo. Si te pide una contraseña (en Ubuntu pasa), es la de tu usuario en esa computadora, la que usas para entrar; mientras la escribes no se ve nada, y es normal.</li>
   <li><strong>Vincula tu teléfono.</strong> Al terminar muestra un QR. En el mismo WiFi, apúntale con la cámara del teléfono, o escribe el código de 16 caracteres en <em>Ajustes → Hub DoSync → Vincular un hub</em>. Sirve una vez, por 10 minutos; para pedir otro: <code>sudo dosync-hub vincular</code></li>
-  <li><strong>Pásale tus aparatos:</strong> <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>.</li>
+  <li><strong>Pásale los aparatos que ya tienes:</strong> <em>Ajustes → Hub DoSync → Elegir qué aparatos maneja el hub</em>. Lo que agregues desde entonces pasa solo al hub.</li>
   <li><strong>Pruébalo desde afuera:</strong> apaga el WiFi del teléfono y prende una luz. La orden va por un relevo cifrado, sin abrir puertos en el router.</li>
 </ol>
 

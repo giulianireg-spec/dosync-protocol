@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/guides/guides.css">
 <link rel="stylesheet" href="/nav-menu.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "DoSync hub on a Raspberry Pi: install it with one command", "description": "A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-30", "mainEntityOfPage": "https://dosync.dev/guides/dosync-hub-raspberry-pi/", "image": "https://dosync.dev/app/img/og.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "DoSync hub on a Raspberry Pi: install it with one command", "description": "A small computer that stays home, runs your routines and answers you from anywhere. What you need, the install command and how to link your phones.", "inLanguage": "en", "author": {"@type": "Person", "name": "Rodrigo Giuliani"}, "publisher": {"@type": "Organization", "name": "DoSync", "url": "https://dosync.dev"}, "dateModified": "2026-12-31", "mainEntityOfPage": "https://dosync.dev/guides/dosync-hub-raspberry-pi/", "image": "https://dosync.dev/app/img/og.png"}</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -71,7 +71,7 @@
 <ol class="steps">
   <li><strong>Install the hub.</strong> In the Raspberry Pi's terminal (or over SSH), paste:<br><code>curl -fsSL https://raw.githubusercontent.com/giulianireg-spec/dosync-app-beta/main/hub/install.sh | sudo sh</code><br>It takes a couple of minutes. It checks DoSync's signature before installing anything, and leaves it starting by itself. If it asks for a password (it does on Ubuntu), it's the one for your user on that computer, the one you log in with; nothing shows while you type it, and that's normal.</li>
   <li><strong>Link your phone.</strong> When it finishes, it shows a QR code. On the same Wi-Fi, point your phone's camera at it, or type the 16-character code in <em>Settings → DoSync hub → Link a hub</em>. It works once, for 10 minutes; for another one: <code>sudo dosync-hub vincular</code></li>
-  <li><strong>Hand your devices over:</strong> <em>Settings → DoSync hub → Choose which devices the hub controls</em>.</li>
+  <li><strong>Hand over the devices you already have:</strong> <em>Settings → DoSync hub → Choose which devices the hub controls</em>. What you add from then on goes to the hub by itself.</li>
   <li><strong>Try it from outside:</strong> turn off your phone's Wi-Fi and turn on a light. The order goes through an encrypted relay, with no ports to open on your router.</li>
 </ol>
 
