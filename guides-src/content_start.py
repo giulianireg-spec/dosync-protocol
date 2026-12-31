@@ -62,7 +62,7 @@ GUIDES_START = [
 
 <h2 id="home">What shows up on Home by itself</h2>
 <ul>
-  <li><strong>Favorites:</strong> with six devices or more, what you use the most goes to the top on its own, up to four. To decide it yourself, open the device and, under <em>In favorites</em>, choose <strong>Always</strong> or <strong>Never</strong>.</li>
+  <li><strong>Favorites:</strong> with six devices or more, what you use the most goes to the top on its own, up to four. To decide it yourself, tap the device on Home and, under <em>In favorites</em>, choose <strong>Always</strong> or <strong>Never</strong>.</li>
   <li><strong>Energy:</strong> if a device measures its power use (many smart plugs do), Home shows how much is being used now. Tap it to see more. With a hub you also get today against yesterday, the last 7 days and what used the most.</li>
 </ul>
 
@@ -127,7 +127,7 @@ GUIDES_START = [
 
 <h2 id="casa">Lo que aparece solo en Casa</h2>
 <ul>
-  <li><strong>Favoritos:</strong> con seis aparatos o más, lo que más usas sube solo arriba de todo, hasta cuatro. Para decidirlo tú, abre el aparato y, en <em>En favoritos</em>, elige <strong>Siempre</strong> o <strong>Nunca</strong>.</li>
+  <li><strong>Favoritos:</strong> con seis aparatos o más, lo que más usas sube solo arriba de todo, hasta cuatro. Para decidirlo tú, toca el aparato en Casa y, en <em>En favoritos</em>, elige <strong>Siempre</strong> o <strong>Nunca</strong>.</li>
   <li><strong>Energía:</strong> si algún aparato mide su consumo (muchos enchufes inteligentes lo hacen), Casa muestra cuánto se está gastando ahora. Tócalo para ver más. Con un hub también tienes hoy contra ayer, los últimos 7 días y qué gastó más.</li>
 </ul>
 
