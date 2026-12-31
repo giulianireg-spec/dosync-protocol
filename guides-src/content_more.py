@@ -270,7 +270,7 @@ GUIDES_MORE = [
 <p class="lead">The alerts that matter most are the ones you get when you're <em>not</em> home. Here are three you can set up in DoSync today, and an honest note on what each one can and can't tell you.</p>
 
 <h2>First: you need a hub at home</h2>
-<p>When you're out, your phone can't see the devices on your home network. Something has to stay home and watch: a <a href="../old-phone-smart-home-hub/">DoSync hub</a> (an old phone or a Raspberry Pi) using the encrypted relay. Its alerts reach your phone wherever you are: those with the <em>alarm</em> or <em>siren</em> sound in about half a minute; the others, in about two.</p>
+<p>When you're out, your phone can't see the devices on your home network. Something has to stay home and watch: a <a href="../old-phone-smart-home-hub/">DoSync hub</a> (an old phone or a Raspberry Pi) using the encrypted relay. Its alerts reach your phone wherever you are: those with the <em>alarm</em> or <em>siren</em> sound in about a minute; the others, in about two.</p>
 
 <h2>1. Your home lost power or internet</h2>
 <p>This one isn't a routine: it's a switch. On your everyday phone, <em>Settings → DoSync hub</em>, turn on <strong>Alert me if contact with home is lost</strong>. Choose after how many minutes (5, 15 or 30) and the sound.</p>
@@ -297,6 +297,7 @@ GUIDES_MORE = [
   <li>Alerts with the <em>alarm</em> or <em>siren</em> sound play even with the phone on silent, and get louder until you attend to them: on the notification, <strong>View</strong> opens the alert and <strong>Silence</strong> stops the sound. They may not play in "Do not disturb". The other sounds play once.</li>
   <li>When you open one of those alerts you can call emergency services (it opens the phone with the number already typed; it never calls on its own), sound a siren if you have one, or mark it as a <em>false alarm</em>.</li>
   <li>Every alert is kept in the <em>History</em> tab, under <em>Alerts</em>.</li>
+  <li>If several phones are linked to the hub, the alert reaches all of them, and each one can <a href="../share-smart-home-with-family/#alerts">turn off the ones it doesn't want</a>.</li>
 </ul>
 <p>More ideas: <a href="{RECIPES_EN}">10 routines you can copy</a>.</p>
 ''',
@@ -311,7 +312,7 @@ GUIDES_MORE = [
 <p class="lead">Los avisos que más importan son los que te llegan cuando <em>no</em> estás en casa. Aquí van tres que puedes armar hoy en DoSync, con una nota honesta sobre qué te puede decir cada uno y qué no.</p>
 
 <h2>Primero: necesitas un hub en casa</h2>
-<p>Cuando estás afuera, tu teléfono no ve los aparatos de la red de tu casa. Algo tiene que quedarse vigilando: un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a> (un teléfono viejo o una Raspberry Pi) con el relevo cifrado. Sus avisos te llegan donde estés: los de sonido <em>alarma</em> o <em>sirena</em>, en medio minuto, más o menos; los demás, en unos dos.</p>
+<p>Cuando estás afuera, tu teléfono no ve los aparatos de la red de tu casa. Algo tiene que quedarse vigilando: un <a href="../telefono-viejo-hub-domotica/">hub DoSync</a> (un teléfono viejo o una Raspberry Pi) con el relevo cifrado. Sus avisos te llegan donde estés: los de sonido <em>alarma</em> o <em>sirena</em>, en un minuto, más o menos; los demás, en unos dos.</p>
 
 <h2>1. La casa se quedó sin luz o sin internet</h2>
 <p>Este no es una rutina: es un interruptor. En tu teléfono de siempre, <em>Ajustes → Hub DoSync</em>, activa <strong>Avisarme si se pierde contacto con la casa</strong>. Elige después de cuántos minutos (5, 15 o 30) y el sonido.</p>
@@ -338,6 +339,7 @@ GUIDES_MORE = [
   <li>Los avisos con sonido <em>alarma</em> o <em>sirena</em> suenan aunque el teléfono esté en silencio, y suben de volumen hasta que los atiendas: en la notificación, <strong>Ver</strong> abre el aviso y <strong>Silenciar</strong> corta el sonido. En "No molestar" pueden no sonar. Los demás sonidos suenan una vez.</li>
   <li>Al abrir uno de esos avisos puedes llamar a emergencias (abre el teléfono con el número ya escrito; nunca llama solo), hacer sonar una sirena si tienes, o marcarlo como <em>falsa alarma</em>.</li>
   <li>Todos los avisos quedan en la pestaña <em>Historial</em>, en <em>Avisos</em>.</li>
+  <li>Si hay varios teléfonos vinculados al hub, el aviso les llega a todos, y cada uno puede <a href="../compartir-casa-inteligente-con-la-familia/#avisos">apagar los que no quiera</a>.</li>
 </ul>
 <p>Más ideas: <a href="{RECIPES_ES}">10 rutinas para copiar</a>.</p>
 ''',
@@ -423,7 +425,7 @@ GUIDES_MORE = [
   <li><strong>No internet at the place:</strong> the detector and the routines keep working; alerts reach you when the internet is back, or right away if you're on the place's Wi-Fi.</li>
   <li><strong>A camera that turns by itself</strong> (patrol or tracking) detects motion when it moves, and the photo may show somewhere else: turn that off in its app, above all if you marked a zone.</li>
   <li><strong>With pets:</strong> a dog or a cat doesn't count as a person; in a yard with pets, choose only <em>a person</em>.</li>
-  <li><strong>How long it takes:</strong> with a hub, the photo is taken as soon as the camera reports. Alerts with the <em>alarm</em> or <em>siren</em> sound reach your phone in about half a minute; the others, in about two.</li>
+  <li><strong>How long it takes:</strong> with a hub, the photo is taken as soon as the camera reports. Alerts with the <em>alarm</em> or <em>siren</em> sound reach your phone in about a minute; the others, in about two.</li>
 </ul>
 <h2>What I tested it with</h2>
 <p>I tested every step of this guide (connecting it, the photo, moving it, its motion alerts and the routines that use them) with an Imou camera, model IPC-K7CP-3H1WE. I mention it only so you know what it was tried on: it's not a recommendation, I have no relationship with the brand and I get nothing for naming it. Any camera with ONVIF should work the same way, although each brand names its menus differently.</p>
@@ -514,7 +516,7 @@ GUIDES_MORE = [
   <li><strong>Sin internet en el lugar:</strong> el detector y las rutinas siguen andando; los avisos te llegan cuando vuelve internet, o al momento si estás en el WiFi del lugar.</li>
   <li><strong>Una cámara que gira sola</strong> (patrulla o seguimiento) detecta movimiento al moverse, y la foto puede salir de otro lado: apágalo en su app, sobre todo si marcaste una zona.</li>
   <li><strong>Con mascotas:</strong> un perro o un gato no cuentan como persona; en un patio con mascotas, elige solo <em>una persona</em>.</li>
-  <li><strong>Cuánto tarda:</strong> con hub, la foto sale apenas la cámara avisa. Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en medio minuto, más o menos; los demás, en unos dos.</li>
+  <li><strong>Cuánto tarda:</strong> con hub, la foto sale apenas la cámara avisa. Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en un minuto, más o menos; los demás, en unos dos.</li>
 </ul>
 <h2>Con qué lo probé</h2>
 <p>Probé cada paso de esta guía (conectarla, la foto, moverla, sus avisos de movimiento y las rutinas que los usan) con una cámara Imou, modelo IPC-K7CP-3H1WE. La menciono solo para que sepas con qué se probó: no es una recomendación, no tengo relación con la marca ni recibo nada por nombrarla. Cualquier cámara con ONVIF debería andar igual, aunque cada marca llama distinto a sus menús.</p>
@@ -575,7 +577,7 @@ GUIDES_MORE = [
 
 <h2>Good to know</h2>
 <ul>
-  <li>Alerts with the <em>alarm</em> or <em>siren</em> sound reach your phone in about half a minute; the others, in about two.</li>
+  <li>Alerts with the <em>alarm</em> or <em>siren</em> sound reach your phone in about a minute; the others, in about two.</li>
   <li>The explanation is a best guess, not a certainty: a camera that rebooted for an update looks like one that was unplugged.</li>
 </ul>
 ''',
@@ -621,7 +623,7 @@ GUIDES_MORE = [
 
 <h2>Bueno saber</h2>
 <ul>
-  <li>Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en medio minuto, más o menos; los demás, en unos dos.</li>
+  <li>Los avisos con sonido <em>alarma</em> o <em>sirena</em> llegan a tu teléfono en un minuto, más o menos; los demás, en unos dos.</li>
   <li>La explicación es la más probable, no una certeza: una cámara que se reinició por una actualización se ve igual que una que desenchufaron.</li>
 </ul>
 ''',
@@ -664,6 +666,22 @@ GUIDES_MORE = [
   <li>You choose who is an <em>owner</em> and who is a <em>member</em>. Members use the devices but need your permission to open a lock or a gate, and you can unlink their phone whenever you want.</li>
   <li>Routines whose devices are all on the hub run there, so they don't depend on whose phone is home.</li>
 </ul>
+
+<h3 id="alerts">Who gets the alerts, and how to turn some off</h3>
+<p>A routine with an alert is made once, by an owner, and runs on the hub. The alert reaches <strong>every linked phone</strong>, even if that phone has no routines of its own and the app is closed: with the <em>alarm</em> or <em>siren</em> sound in about a minute; the others, in about two.</p>
+<p>If one doesn't matter to you, turn it off on your phone:</p>
+<ol class="steps">
+  <li>Tap the notification, or find the alert in <em>History</em>, under <em>Alerts</em>, and open it.</li>
+  <li>Tap <strong>Don't alert me about this on this phone anymore</strong>.</li>
+</ol>
+<ul>
+  <li>It only changes your phone. The routine keeps running and the others still get the alert.</li>
+  <li>To turn it back on: <em>Settings → DoSync hub</em>, under <strong>Alerts you turned off on this phone</strong>.</li>
+  <li>On the phone that made the routine this button doesn't appear: there you pause it or change its sound in <em>Routines</em>, for everyone.</li>
+  <li>The hub's own alerts (it was off, or a camera stopped sending its alerts) can't be turned off this way.</li>
+  <li>If your phone doesn't alert you, or alerts you late, check that DoSync has permission to send notifications and set its battery to <em>unrestricted</em>: otherwise Android puts it to sleep to save battery. In <em>Settings → DoSync hub</em> the app tells you if something is missing. While it's linked to a hub you'll see its persistent notification: that's what looks for the alerts.</li>
+</ul>
+<p class="note">To open the photo of a camera alert, a member needs the owner's permission: <em>Settings → DoSync hub</em>, on that phone's row, <strong>Can unlock locks and gates and disarm the alarm</strong>.</p>
 
 <h3 id="rooms">Only some rooms, or only for a while</h3>
 <p>When you link a member, the app asks <strong>What can they control?</strong> (the whole home, or <em>these rooms</em>) and <strong>Until when?</strong> (always, one day, one week or one month). It suits a guest, or someone who only needs their own room:</p>
@@ -721,6 +739,22 @@ GUIDES_MORE = [
   <li>Tú eliges quién es <em>dueño</em> y quién <em>miembro</em>. Los miembros usan los aparatos, pero necesitan tu permiso para abrir una cerradura o un portón, y puedes desvincular su teléfono cuando quieras.</li>
   <li>Las rutinas cuyos aparatos están todos en el hub corren ahí, así que no dependen de qué teléfono esté en casa.</li>
 </ul>
+
+<h3 id="avisos">A quién le llegan los avisos, y cómo apagar alguno</h3>
+<p>Una rutina con aviso se crea una sola vez, desde el teléfono de un dueño, y la corre el hub. El aviso llega a <strong>todos los teléfonos vinculados</strong>, aunque ese teléfono no tenga rutinas propias y la app esté cerrada: con el sonido <em>alarma</em> o <em>sirena</em>, en un minuto, más o menos; los demás, en unos dos.</p>
+<p>Si alguno no te interesa, apágalo en tu teléfono:</p>
+<ol class="steps">
+  <li>Toca la notificación, o busca el aviso en <em>Historial</em>, en <em>Avisos</em>, y ábrelo.</li>
+  <li>Toca <strong>No avisarme más de esto en este teléfono</strong>.</li>
+</ol>
+<ul>
+  <li>Cambia solo tu teléfono. La rutina sigue corriendo y a los demás les sigue llegando.</li>
+  <li>Para volver a prenderlo: <em>Ajustes → Hub DoSync</em>, en <strong>Avisos que apagaste en este teléfono</strong>.</li>
+  <li>En el teléfono que creó la rutina ese botón no aparece: ahí se pausa o se le cambia el sonido en <em>Rutinas</em>, para todos.</li>
+  <li>Los avisos del propio hub (estuvo apagado, o una cámara dejó de mandar los suyos) no se apagan así.</li>
+  <li>Si tu teléfono no te avisa, o avisa tarde, revisa que DoSync tenga permiso para mandar notificaciones y déjalo <em>sin restricciones</em> de batería: si no, Android lo duerme para ahorrar. En <em>Ajustes → Hub DoSync</em> la app te dice si falta algo. Mientras esté vinculado a un hub, ves su notificación fija: es la que busca los avisos.</li>
+</ul>
+<p class="note">Para abrir la foto del aviso de una cámara, un miembro necesita permiso del dueño: <em>Ajustes → Hub DoSync</em>, en la fila de ese teléfono, <strong>Puede abrir cerraduras, portones y desarmar la alarma</strong>.</p>
 
 <h3 id="cuartos">Solo algunos cuartos, o solo por un tiempo</h3>
 <p>Al vincular a un miembro, la app pregunta <strong>¿Qué puede manejar?</strong> (toda la casa, o <em>estos cuartos</em>) y <strong>¿Hasta cuándo?</strong> (siempre, un día, una semana o un mes). Sirve para un invitado, o para alguien que solo necesita su cuarto:</p>
